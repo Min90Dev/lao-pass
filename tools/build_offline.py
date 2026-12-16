@@ -2,7 +2,7 @@
 """라오 패스 오프라인판: 앱의 11개 학습 화면과 홈을 HTML 파일 하나로 묶어요.
 
 python3 tools/build_offline.py                                  -> offline/lao-pass-offline.html
-python3 tools/build_offline.py pwa/index.html --pwa             -> 아이폰·아이패드용 웹 앱
+python3 tools/build_offline.py docs/index.html --pwa            -> 아이폰·아이패드용 웹 앱
 python3 tools/build_offline.py android/assets/index.html --apk  -> 안드로이드 앱 화면
 """
 import json, re, sys, pathlib
