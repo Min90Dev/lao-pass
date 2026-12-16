@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라오스어 단계별 코스</title>
+<style>
+:root{--bg:#f6f4ef;--surface:#ffffff;--surface2:#f0ede6;--ink:#1d1b26;--muted:#6b6878;--line:#e3dfd5;--accent:#0f766e;--accent-ink:#ffffff;--gold:#b7791f;--l1:#15803d;--l2:#1d4ed8;--l3:#7e22ce;--danger:#b91c1c;--shadow:0 1px 2px rgba(20,18,30,.06),0 8px 24px rgba(20,18,30,.06)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121118;--surface:#1b1a23;--surface2:#24222e;--ink:#ecebf2;--muted:#a3a0b2;--line:#2f2d3a;--accent:#2dd4bf;--accent-ink:#06201d;--gold:#f0b44c;--l1:#4ade80;--l2:#7aa2ff;--l3:#c58bff;--danger:#f87171;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{--bg:#121118;--surface:#1b1a23;--surface2:#24222e;--ink:#ecebf2;--muted:#a3a0b2;--line:#2f2d3a;--accent:#2dd4bf;--accent-ink:#06201d;--gold:#f0b44c;--l1:#4ade80;--l2:#7aa2ff;--l3:#c58bff;--danger:#f87171;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.lo,[lang="lo"]{font-family:"Noto Sans Lao","Noto Sans Lao UI","Phetsarath OT","Saysettha OT","Lao Sangam MN","Lao UI",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+</style>
+</head>
+<body>
+<header>
+<div style="background:linear-gradient(135deg,#0b3b38 0%,#0f766e 55%,#b7791f 140%);color:#fff;padding:40px 0 34px">
+<div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+<div style="font-weight:700;letter-spacing:.02em;font-size:15px;opacity:.95"><span class="lo" style="font-size:20px">ພາສາລາວ</span> · Lao Path</div>
+<button id="themeBtn" type="button" style="background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer">화면 테마</button>
+</div>
+<h1 style="font-size:clamp(28px,5vw,44px);line-height:1.2;margin:22px 0 10px;letter-spacing:-.02em">라오스어, 초급부터 고급까지<br>내 속도로 쌓는 단계별 코스</h1>
+<p style="margin:0;max-width:640px;opacity:.92;font-size:16px">회화·문법·어휘를 12개 유닛으로 나누고, 학습 순서와 범위는 직접 정하도록 만들었어요. 간격 반복 플래시카드와 퀴즈로 외운 단어가 오래 남게 합니다.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px">
+<a href="#plan" style="background:#fff;color:#0b3b38;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:12px">내 학습 계획 만들기</a>
+<a href="#course" style="background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35)">코스 둘러보기</a>
+<a href="#practice" style="background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35)">복습하기</a>
+</div>
+<div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font-size:13px;opacity:.9">
+<span>● 3단계 · 12유닛 + 발음편</span><span>● 핵심 어휘 160여 개</span><span>● 간격 반복(SRS)</span><span>● 진도는 이 기기에 저장</span>
+</div>
+</div>
+</div>
+</header>
+
+<style>
+main{padding:28px 0 60px}
+section{margin:0 0 36px}
+h2{font-size:24px;letter-spacing:-.01em;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:820px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
+.stat b{display:block;font-size:28px;line-height:1.1;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:9px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:5px 10px;font-size:13px;border-radius:8px}
+.btn:disabled{opacity:.4;cursor:default}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid currentColor;letter-spacing:.02em}
+.t1{color:var(--l1)}.t2{color:var(--l2)}.t3{color:var(--l3)}.t0{color:var(--gold)}
+.bar{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;width:0;transition:width .4s}
+select,input[type="date"],input[type="number"],textarea{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;max-width:100%}
+label{font-size:14px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+</style>
+<main class="wrap">
+
+<section id="dash">
+<h2>오늘의 학습</h2>
+<p class="sub">진도·연속 학습일·단어 숙련도가 자동으로 기록돼요. 기록은 이 브라우저에만 저장됩니다.</p>
+<div class="grid g4">
+<div class="card stat"><b id="sStreak">0일</b><span>연속 학습</span></div>
+<div class="card stat"><b id="sXp">0</b><span>누적 XP</span></div>
+<div class="card stat"><b id="sWords">0 / 0</b><span>익힌 단어 (숙련 4단계 이상)</span></div>
+<div class="card stat"><b id="sDone">0%</b><span>내 계획 완료율</span></div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="row" style="justify-content:space-between">
+<div><b>오늘 목표</b> <span class="muted small" id="goalTxt">0 / 30 XP</span></div>
+<label class="row small">하루 목표 XP
+<select id="goalXp"><option value="15">15 (가볍게)</option><option value="30" selected>30 (보통)</option><option value="60">60 (집중)</option><option value="100">100 (몰입)</option></select></label>
+</div>
+<div class="bar" style="margin-top:10px"><i id="goalBar"></i></div>
+<div class="row" style="margin-top:14px">
+<button class="btn" id="nextBtn" type="button">다음 학습 이어가기</button>
+<span class="muted small" id="nextTxt">계획에서 아직 끝내지 않은 첫 유닛으로 이동해요.</span>
+</div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+<div class="card"><div class="row" style="justify-content:space-between"><span class="tag t1">BASIC</span><span class="small muted" id="p1t">0%</span></div><div class="bar" style="margin-top:10px"><i id="p1" style="background:var(--l1)"></i></div></div>
+<div class="card"><div class="row" style="justify-content:space-between"><span class="tag t2">INTERMEDIATE</span><span class="small muted" id="p2t">0%</span></div><div class="bar" style="margin-top:10px"><i id="p2" style="background:var(--l2)"></i></div></div>
+<div class="card"><div class="row" style="justify-content:space-between"><span class="tag t3">ADVANCED</span><span class="small muted" id="p3t">0%</span></div><div class="bar" style="margin-top:10px"><i id="p3" style="background:var(--l3)"></i></div></div>
+</div>
+</section>
+
+<style>
+.plan-list{list-style:none;margin:0;padding:0}
+.plan-list li{display:flex;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid var(--line)}
+.plan-list li:last-child{border-bottom:0}
+.plan-list li.off{opacity:.45}
+.plan-list .t{flex:1;min-width:0}
+.plan-list .t a{color:var(--ink);text-decoration:none;font-weight:600}
+.plan-list .num{width:26px;height:26px;border-radius:50%;background:var(--surface2);display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.plan-list .num.ok{background:var(--accent);color:var(--accent-ink)}
+.presets{display:flex;gap:8px;flex-wrap:wrap}
+.eta{background:var(--surface2);border-radius:12px;padding:14px;font-size:14px}
+</style>
+<section id="plan">
+<h2>내 학습 계획</h2>
+<p class="sub">추천 코스를 고른 뒤 유닛을 빼거나 순서를 바꿔 나만의 경로를 만드세요. 주당 학습량을 넣으면 예상 완료일을 계산해 드려요.</p>
+<div class="grid g2">
+<div class="card">
+<b>1. 출발점 고르기</b>
+<p class="small muted" style="margin:4px 0 10px">추천 코스를 누르면 유닛 구성과 순서가 바뀌어요. 이후 자유롭게 수정할 수 있어요.</p>
+<div class="presets">
+<button class="btn ghost sm" type="button" data-preset="full">정규 코스 (전체 순서대로)</button>
+<button class="btn ghost sm" type="button" data-preset="travel">여행자 속성 코스</button>
+<button class="btn ghost sm" type="button" data-preset="work">업무·주재원 코스</button>
+<button class="btn ghost sm" type="button" data-preset="speak">말하기 우선 코스</button>
+</div>
+<b style="display:block;margin-top:18px">2. 유닛 구성·순서</b>
+<p class="small muted" style="margin:4px 0 6px">체크를 끄면 계획에서 빠지고, 화살표로 순서를 바꿉니다.</p>
+<ul class="plan-list" id="planList"><li class="muted small">페이지를 열면 유닛 목록이 여기에 표시돼요.</li></ul>
+</div>
+<div class="card">
+<b>3. 학습 페이스</b>
+<div class="grid" style="margin-top:10px;gap:12px">
+<label class="row" style="justify-content:space-between">하루 학습 시간
+<select id="minPerDay"><option value="10">10분</option><option value="20" selected>20분</option><option value="30">30분</option><option value="45">45분</option><option value="60">60분</option></select></label>
+<label class="row" style="justify-content:space-between">주당 학습일
+<select id="daysPerWeek"><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option></select></label>
+<label class="row" style="justify-content:space-between">목표 완료일 (선택)
+<input type="date" id="targetDate"></label>
+</div>
+<div class="eta" id="eta" style="margin-top:14px">각 유닛은 회화·문법·어휘 세 파트로 나뉘고, 한 파트에 약 15분이 걸리는 것으로 계산해요.</div>
+<b style="display:block;margin-top:18px">4. 표시 설정</b>
+<div class="grid" style="margin-top:8px;gap:8px">
+<label class="row"><input type="checkbox" id="hideKo"> 회화 번역 가리기 (듣고·읽고 뜻 떠올리기)</label>
+<label class="row"><input type="checkbox" id="hideRo"> 로마자 가리기 (라오 문자로만 읽기)</label>
+<label class="row"><input type="checkbox" id="onlyPlan"> 코스 목록에서 내 계획 유닛만 보기</label>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.level-head{display:flex;align-items:baseline;gap:10px;margin:26px 0 10px;flex-wrap:wrap}
+.level-head h3{margin:0;font-size:20px}
+details.unit{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);margin:0 0 12px;overflow:hidden}
+details.unit>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:14px;align-items:center}
+details.unit>summary::-webkit-details-marker{display:none}
+.uno{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;flex:none;background:var(--surface2)}
+.uinfo{flex:1;min-width:0}
+.uinfo b{display:block;font-size:16px}
+.uinfo span{color:var(--muted);font-size:13px}
+.ustat{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.ustat.ok{color:var(--accent)}
+.chev{transition:transform .2s;color:var(--muted)}
+details[open] .chev{transform:rotate(90deg)}
+.ubody{padding:0 18px 18px;border-top:1px solid var(--line)}
+.part{margin-top:18px}
+.part-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.part-h h4{margin:0;font-size:15px;display:flex;gap:8px;align-items:center}
+.part-h h4 em{font-style:normal;font-size:11px;font-weight:800;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:1px 6px}
+.chk{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:600;background:var(--surface2);padding:5px 10px;border-radius:999px;cursor:pointer}
+.chk input{accent-color:var(--accent)}
+.scene{font-size:13px;color:var(--muted);margin:0 0 8px}
+.dlg{display:grid;gap:10px}
+.line{display:flex;gap:10px;align-items:flex-start}
+.sp{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;background:var(--surface2)}
+.line.b .sp{background:var(--accent);color:var(--accent-ink)}
+.line p{margin:0}
+.line .lo{font-size:19px;line-height:1.55}
+.ro{color:var(--gold);font-size:13.5px;font-style:italic}
+.ko{color:var(--muted);font-size:14px}
+body.hide-ko .dlg .ko{filter:blur(5px);cursor:pointer}
+body.hide-ko .dlg .ko.show{filter:none}
+body.hide-ro .ro{display:none}
+.gp{background:var(--surface2);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.gp b{display:block;margin-bottom:4px}
+.gp p{margin:4px 0;font-size:14.5px}
+.gp ul{margin:6px 0 0;padding-left:18px;font-size:14.5px}
+.ex{margin-top:6px;padding-left:10px;border-left:3px solid var(--accent)}
+.ex .lo{font-size:17px}
+table.vocab{width:100%;border-collapse:collapse;font-size:14.5px}
+table.vocab th{text-align:left;font-size:12px;color:var(--muted);font-weight:700;padding:6px 8px;border-bottom:1px solid var(--line)}
+table.vocab td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.vocab td:first-child{font-size:18px;white-space:nowrap}
+table.vocab td:nth-child(2){color:var(--gold);font-style:italic;font-size:13.5px}
+.say{background:none;border:0;cursor:pointer;color:var(--accent);font-size:15px;padding:0 4px}
+.tip{font-size:13.5px;background:color-mix(in srgb,var(--gold) 12%,transparent);border-radius:10px;padding:10px 12px;margin-top:10px}
+.unit-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+</style>
+<section id="course">
+<h2>코스</h2>
+<p class="sub">유닛을 눌러 펼치세요. 각 유닛은 <b>회화 → 문법 → 어휘</b> 순서로 구성돼 있고, 파트를 마칠 때마다 체크하면 진도에 반영돼요.</p>
+
+<div class="level-head"><span class="tag t0">START</span><h3>발음과 문자</h3><span class="muted small">모든 단계의 기초 · 언제든 다시 보기</span></div>
+
+<details class="unit" id="u0" data-level="0" data-title="발음과 라오 문자">
+<summary><span class="uno t0">0</span><span class="uinfo"><b>발음과 라오 문자</b><span>자음 3계열 · 성조 · 모음 길이</span></span><span class="ustat" data-ustat="u0">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>개념</em>라오어는 어떤 언어인가</h4><label class="chk"><input type="checkbox" data-k="u0-conv"> 완료</label></div>
+<div class="gp"><b>한국어 화자를 위한 요약</b>
+<ul>
+<li>타이-카다이 어족. 태국어와 매우 가까워 서로 상당 부분 통해요.</li>
+<li><b>동사·명사가 변하지 않아요.</b> 시제·높임·복수는 단어를 더해 표현합니다.</li>
+<li>어순은 <b>주어-동사-목적어</b>, 꾸미는 말은 <b>뒤에</b> 와요. (ເຮືອນ<span class="lo">ໃຫຍ່</span> = 큰 집, 직역 "집 큰")</li>
+<li>단어 사이에 띄어쓰기를 하지 않고, 문장이나 구가 끝날 때 띄어요.</li>
+<li>성조가 뜻을 가릅니다. 이 코스는 비엔티안 표준 발음 기준이에요.</li>
+</ul></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문자</em>자음의 3계열</h4><label class="chk"><input type="checkbox" data-k="u0-gram"> 완료</label></div>
+<div class="gp"><b>성조를 결정하는 첫 번째 열쇠는 자음의 계열이에요</b>
+<p><b>고자음</b> <span class="lo" style="font-size:20px">ຂ ສ ຖ ຜ ຝ ຫ</span> + ຫ가 붙은 조합 <span class="lo">ໜ ໝ ຫຼ ຫງ ຫຍ ຫວ</span></p>
+<p><b>중자음</b> <span class="lo" style="font-size:20px">ກ ຈ ດ ຕ ບ ປ ຢ ອ</span></p>
+<p><b>저자음</b> <span class="lo" style="font-size:20px">ຄ ງ ຊ ຍ ທ ນ ພ ຟ ມ ຣ ລ ວ ຮ</span></p>
+<p class="small muted">성조 = 자음 계열 + 성조 부호(<span class="lo">່ ້ ໊ ໋</span>) + 음절 종류(열린 음절·긴 모음은 '생음절', 짧은 모음이나 -k/-t/-p로 끝나면 '사음절').</p></div>
+<div class="gp"><b>같은 "카"도 뜻이 달라져요</b>
+<div class="ex"><span class="lo">ຂາ</span> 다리 · <span class="lo">ຄາ</span> 걸리다 · <span class="lo">ຄ່າ</span> 값 · <span class="lo">ຂ້າ</span> 죽이다 · <span class="lo">ຄ້າ</span> 장사하다</div>
+<p class="small muted">처음에는 규칙표를 외우기보다 단어를 소리 단위로 통째로 익히고, 원어민 음성으로 흉내 내는 쉐도잉을 권해요.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>모음</em>모음의 길이와 위치</h4><label class="chk"><input type="checkbox" data-k="u0-voc"> 완료</label></div>
+<div class="gp"><b>모음은 자음의 앞·뒤·위·아래에 붙어요</b>
+<p>짧은 모음과 긴 모음이 짝을 이루고, 길이에 따라 뜻이 달라집니다.</p>
+<div class="ex"><span class="lo">ກະ / ກາ</span> (짧은 a / 긴 aa) · <span class="lo">ກິ / ກີ</span> · <span class="lo">ເກະ / ເກ</span> · <span class="lo">ໂກະ / ໂກ</span></div>
+<p class="small muted">로마자 표기는 학습용 간이 표기예요(x = ㅆ에 가까운 s, j = ㅉ, ph/th/kh = 거센소리, p/t/k = 된소리에 가까움).</p></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ພາສາ</td><td>pha-sa</td><td>언어</td></tr>
+<tr><td class="lo">ລາວ</td><td>lao</td><td>라오스 / 라오의 / 그·그녀</td></tr>
+<tr><td class="lo">ຕົວໜັງສື</td><td>tua nang-sue</td><td>글자</td></tr>
+<tr><td class="lo">ສຽງ</td><td>siang</td><td>소리 / 성조</td></tr>
+</tbody></table>
+</div>
+</div>
+</details>
+
+<div class="level-head"><span class="tag t1">BASIC</span><h3>초급 · 생존 회화</h3><span class="muted small">A1 · 유닛 1–4</span></div>
+
+<details class="unit" id="u1" data-level="1" data-title="인사와 자기소개">
+<summary><span class="uno t1">1</span><span class="uinfo"><b>인사와 자기소개</b><span>ສະບາຍດີ · 의문 조사 ບໍ່ · "~도" ກໍ</span></span><span class="ustat" data-ustat="u1">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>처음 만난 사이</h4><label class="chk"><input type="checkbox" data-k="u1-conv"> 완료</label></div>
+<p class="scene">비엔티안의 한 카페에서 민이 라오스 사람 쏨폰을 만납니다.</p>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ສະບາຍດີ!</p><p class="ro">sa-bai-dee!</p><p class="ko">안녕하세요!</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ສະບາຍດີ! ເຈົ້າສະບາຍດີບໍ່?</p><p class="ro">sa-bai-dee! jao sa-bai-dee bo?</p><p class="ko">안녕하세요! 잘 지내세요?</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຂ້ອຍສະບາຍດີ, ຂອບໃຈ. ເຈົ້າເດ?</p><p class="ro">khoy sa-bai-dee, khop jai. jao de?</p><p class="ko">잘 지내요, 고마워요. 당신은요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຂ້ອຍກໍສະບາຍດີ. ເຈົ້າຊື່ຫຍັງ?</p><p class="ro">khoy ko sa-bai-dee. jao xue nyang?</p><p class="ko">저도 잘 지내요. 이름이 뭐예요?</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຂ້ອຍຊື່ມິນ. ຂ້ອຍມາຈາກເກົາຫຼີ.</p><p class="ro">khoy xue Min. khoy ma jak kao-lee.</p><p class="ko">제 이름은 민이에요. 한국에서 왔어요.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຍິນດີທີ່ໄດ້ຮູ້ຈັກ.</p><p class="ro">nyin-dee thee dai hu-jak.</p><p class="ko">만나서 반가워요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>세 가지 핵심</h4><label class="chk"><input type="checkbox" data-k="u1-gram"> 완료</label></div>
+<div class="gp"><b>① 동사는 변하지 않는다 · 어순은 주어-동사-목적어</b>
+<p>"나 + 이름 + 민"처럼 단어를 순서대로 놓기만 하면 됩니다. ຊື່(xue)는 "이름" 또는 "이름이 ~이다"로 쓰여요.</p>
+<div class="ex"><p class="lo">ຂ້ອຍຊື່ມິນ</p><p class="ko">나는 이름이 민이다.</p></div></div>
+<div class="gp"><b>② 예/아니요 질문: 문장 끝에 ບໍ່ (bo)</b>
+<p>평서문 끝에 붙이면 의문문이 돼요. 대답은 동사를 되풀이합니다.</p>
+<div class="ex"><p class="lo">ເຈົ້າສະບາຍດີບໍ່? → ສະບາຍດີ / ບໍ່ສະບາຍ</p><p class="ko">잘 지내요? → 잘 지내요 / 몸이 안 좋아요</p></div></div>
+<div class="gp"><b>③ ເດ (de) "~는요?" · ກໍ (ko) "~도"</b>
+<p>ເດ는 상대에게 같은 질문을 되돌릴 때, ກໍ는 주어 뒤·동사 앞에 놓여 "~도 역시"를 뜻해요.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>인사 필수 단어</h4><label class="chk"><input type="checkbox" data-k="u1-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ສະບາຍດີ</td><td>sa-bai-dee</td><td>안녕하세요 / 잘 지내다</td></tr>
+<tr><td class="lo">ຂອບໃຈ</td><td>khop jai</td><td>고마워요</td></tr>
+<tr><td class="lo">ຂອບໃຈຫຼາຍໆ</td><td>khop jai lai lai</td><td>정말 고마워요</td></tr>
+<tr><td class="lo">ຂໍໂທດ</td><td>kho thot</td><td>미안해요 / 실례합니다</td></tr>
+<tr><td class="lo">ບໍ່ເປັນຫຍັງ</td><td>bo pen nyang</td><td>괜찮아요</td></tr>
+<tr><td class="lo">ແມ່ນ</td><td>maen</td><td>네, 맞아요</td></tr>
+<tr><td class="lo">ບໍ່</td><td>bo</td><td>아니요 / ~하지 않다</td></tr>
+<tr><td class="lo">ຂ້ອຍ</td><td>khoy</td><td>나, 저</td></tr>
+<tr><td class="lo">ເຈົ້າ</td><td>jao</td><td>당신 / (문장 끝) 공손 표지</td></tr>
+<tr><td class="lo">ຊື່</td><td>xue</td><td>이름 / 이름이 ~이다</td></tr>
+<tr><td class="lo">ລາກ່ອນ</td><td>la kon</td><td>안녕히 계세요 (작별)</td></tr>
+<tr><td class="lo">ພົບກັນໃໝ່</td><td>phop kan mai</td><td>또 만나요</td></tr>
+<tr><td class="lo">ເກົາຫຼີ</td><td>kao-lee</td><td>한국</td></tr>
+</tbody></table>
+<p class="tip">라오스에서는 두 손을 모아 가슴 앞에서 가볍게 고개를 숙이는 인사(<span class="lo">ນົບ</span>, 놉)와 함께 ສະບາຍດີ를 말해요.</p>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u2" data-level="1" data-title="숫자와 시장에서">
+<summary><span class="uno t1">2</span><span class="uinfo"><b>숫자와 시장에서</b><span>숫자 · 분류사 · 가격 흥정</span></span><span class="ustat" data-ustat="u2">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>얼마예요?</h4><label class="chk"><input type="checkbox" data-k="u2-conv"> 완료</label></div>
+<p class="scene">탈랏 사오(아침 시장)에서 스카프를 삽니다.</p>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ອັນນີ້ລາຄາເທົ່າໃດ?</p><p class="ro">an nee la-kha thao dai?</p><p class="ko">이거 얼마예요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ສາມສິບພັນກີບ.</p><p class="ro">sam sip phan kip.</p><p class="ko">3만 킵이에요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ແພງໂພດ! ຫຼຸດໄດ້ບໍ່?</p><p class="ro">phaeng phot! lut dai bo?</p><p class="ko">너무 비싸요! 깎아 줄 수 있어요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ໄດ້, ຊາວຫ້າພັນກີບ.</p><p class="ro">dai, xao ha phan kip.</p><p class="ko">돼요, 2만 5천 킵이요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຕົກລົງ, ເອົາອັນນີ້.</p><p class="ro">tok long, ao an nee.</p><p class="ko">좋아요, 이걸로 할게요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>숫자와 분류사</h4><label class="chk"><input type="checkbox" data-k="u2-gram"> 완료</label></div>
+<div class="gp"><b>① 숫자 1–10과 큰 수</b>
+<p><span class="lo">ໜຶ່ງ</span> neung 1 · <span class="lo">ສອງ</span> song 2 · <span class="lo">ສາມ</span> sam 3 · <span class="lo">ສີ່</span> see 4 · <span class="lo">ຫ້າ</span> ha 5 · <span class="lo">ຫົກ</span> hok 6 · <span class="lo">ເຈັດ</span> jet 7 · <span class="lo">ແປດ</span> paet 8 · <span class="lo">ເກົ້າ</span> kao 9 · <span class="lo">ສິບ</span> sip 10</p>
+<p>11 = <span class="lo">ສິບເອັດ</span> sip-et (끝자리 1은 ເອັດ) · 20 = <span class="lo">ຊາວ</span> xao · 100 <span class="lo">ຮ້ອຍ</span> hoy · 1,000 <span class="lo">ພັນ</span> phan · 10,000 <span class="lo">ໝື່ນ</span> muen · 100,000 <span class="lo">ແສນ</span> saen</p>
+<p class="small muted">라오 숫자 표기: <span class="lo">໐ ໑ ໒ ໓ ໔ ໕ ໖ ໗ ໘ ໙</span> (가격표에는 아라비아 숫자가 더 흔해요)</p></div>
+<div class="gp"><b>② 명사 + 숫자 + 분류사</b>
+<p>한국어 "망고 두 개"와 같은 순서예요. 단, 1개는 분류사 뒤에 ໜຶ່ງ을 둡니다.</p>
+<div class="ex"><p class="lo">ໝາກມ່ວງສອງໜ່ວຍ · ໝາກມ່ວງໜ່ວຍໜຶ່ງ</p><p class="ko">망고 두 개 · 망고 한 개</p></div>
+<ul><li><span class="lo">ຄົນ</span> 사람 · <span class="lo">ໂຕ</span> 동물·옷 · <span class="lo">ໜ່ວຍ</span> 과일·둥근 것 · <span class="lo">ຄັນ</span> 차량 · <span class="lo">ຫຼັງ</span> 집·건물 · <span class="lo">ອັນ</span> 일반 물건</li></ul></div>
+<div class="gp"><b>③ 지시어는 명사 뒤: ນີ້ 이 · ນັ້ນ 그 · ໂນ້ນ 저</b>
+<div class="ex"><p class="lo">ອັນນີ້ · ຄົນນັ້ນ</p><p class="ko">이것 · 그 사람</p></div>
+<p>V + ໄດ້ບໍ່? = "~할 수 있어요?" (ຫຼຸດໄດ້ບໍ່? 깎을 수 있어요?)</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>쇼핑</h4><label class="chk"><input type="checkbox" data-k="u2-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ລາຄາ</td><td>la-kha</td><td>가격</td></tr>
+<tr><td class="lo">ເທົ່າໃດ</td><td>thao dai</td><td>얼마, 몇</td></tr>
+<tr><td class="lo">ແພງ</td><td>phaeng</td><td>비싸다</td></tr>
+<tr><td class="lo">ຖືກ</td><td>thuek</td><td>싸다</td></tr>
+<tr><td class="lo">ກີບ</td><td>kip</td><td>킵 (라오스 화폐)</td></tr>
+<tr><td class="lo">ຊື້</td><td>xue</td><td>사다</td></tr>
+<tr><td class="lo">ຂາຍ</td><td>khai</td><td>팔다</td></tr>
+<tr><td class="lo">ເອົາ</td><td>ao</td><td>가져가다 / 원하다</td></tr>
+<tr><td class="lo">ຫຼຸດ</td><td>lut</td><td>깎다, 내리다</td></tr>
+<tr><td class="lo">ຕະຫຼາດ</td><td>ta-lat</td><td>시장</td></tr>
+<tr><td class="lo">ເງິນ</td><td>ngoen</td><td>돈</td></tr>
+<tr><td class="lo">ໂພດ</td><td>phot</td><td>너무 (과하게)</td></tr>
+<tr><td class="lo">ໝາກມ່ວງ</td><td>mak muang</td><td>망고</td></tr>
+</tbody></table>
+<p class="tip">시장에서는 웃으며 흥정하는 게 자연스러워요. 너무 세게 깎기보다 ຫຼຸດໄດ້ບໍ່? 정도로 부드럽게 묻는 편이 좋아요.</p>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u3" data-level="1" data-title="식당에서 주문하기">
+<summary><span class="uno t1">3</span><span class="uinfo"><b>식당에서 주문하기</b><span>ຂໍ...ແດ່ · ຢາກ · 형용사 술어</span></span><span class="ustat" data-ustat="u3">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>쌀국수 한 그릇이요</h4><label class="chk"><input type="checkbox" data-k="u3-conv"> 완료</label></div>
+<p class="scene">길거리 쌀국수집. 라오스에서는 점원을 나이에 맞는 친족 호칭으로 불러요.</p>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ເອື້ອຍ! ຂໍເມນູແດ່.</p><p class="ro">ueay! kho me-nu dae.</p><p class="ko">(언니/누나) 메뉴 좀 주세요.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຢາກກິນຫຍັງ?</p><p class="ro">yak kin nyang?</p><p class="ko">뭐 드시고 싶어요?</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຂໍເຝີຖ້ວຍໜຶ່ງ ແລະ ເຂົ້າໜຽວແດ່.</p><p class="ro">kho foe thuay neung lae khao niao dae.</p><p class="ko">쌀국수 한 그릇이랑 찹쌀밥 주세요.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ເອົາເຜັດບໍ່?</p><p class="ro">ao phet bo?</p><p class="ko">맵게 해 드릴까요?</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ເຜັດໜ້ອຍໜຶ່ງ.</p><p class="ro">phet noy neung.</p><p class="ko">조금만 맵게요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ແຊບຫຼາຍ! ໄລ່ເງິນແດ່.</p><p class="ro">saep lai! lai ngoen dae.</p><p class="ko">정말 맛있어요! 계산해 주세요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>요청·바람·묘사</h4><label class="chk"><input type="checkbox" data-k="u3-gram"> 완료</label></div>
+<div class="gp"><b>① ຂໍ + 명사/동사 + ແດ່ = "~ 주세요"</b>
+<p>ຂໍ(청하다)로 시작하고 ແດ່(좀)로 부드럽게 마무리하는 가장 쓸모 있는 패턴이에요.</p>
+<div class="ex"><p class="lo">ຂໍນ້ຳແດ່ · ຂໍເບິ່ງແດ່</p><p class="ko">물 좀 주세요 · 좀 볼게요</p></div></div>
+<div class="gp"><b>② ຢາກ + 동사 = "~하고 싶다"</b>
+<div class="ex"><p class="lo">ຂ້ອຍຢາກກິນລາບ · ບໍ່ຢາກໄປ</p><p class="ko">저는 랍을 먹고 싶어요 · 가고 싶지 않아요</p></div></div>
+<div class="gp"><b>③ 형용사가 바로 서술어 · 강조는 뒤에 ຫຼາຍ</b>
+<p>"이다" 없이 형용사만으로 문장이 됩니다. ຫຼາຍ(많이)·ແທ້(정말)는 뒤에, ໜ້ອຍໜຶ່ງ(조금)도 뒤에 와요.</p>
+<div class="ex"><p class="lo">ເຝີແຊບຫຼາຍ · ເຜັດໜ້ອຍໜຶ່ງ</p><p class="ko">쌀국수가 아주 맛있다 · 조금 맵다</p></div></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>음식과 맛</h4><label class="chk"><input type="checkbox" data-k="u3-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ກິນ</td><td>kin</td><td>먹다</td></tr>
+<tr><td class="lo">ດື່ມ</td><td>duem</td><td>마시다</td></tr>
+<tr><td class="lo">ເຂົ້າໜຽວ</td><td>khao niao</td><td>찹쌀밥</td></tr>
+<tr><td class="lo">ເຝີ</td><td>foe</td><td>쌀국수</td></tr>
+<tr><td class="lo">ລາບ</td><td>lap</td><td>랍 (다진 고기 무침)</td></tr>
+<tr><td class="lo">ນ້ຳ</td><td>nam</td><td>물</td></tr>
+<tr><td class="lo">ກາເຟ</td><td>ka-fe</td><td>커피</td></tr>
+<tr><td class="lo">ແຊບ</td><td>saep</td><td>맛있다</td></tr>
+<tr><td class="lo">ເຜັດ</td><td>phet</td><td>맵다</td></tr>
+<tr><td class="lo">ຫວານ</td><td>wan</td><td>달다</td></tr>
+<tr><td class="lo">ສົ້ມ</td><td>som</td><td>시다</td></tr>
+<tr><td class="lo">ຫິວເຂົ້າ</td><td>hio khao</td><td>배고프다</td></tr>
+<tr><td class="lo">ອີ່ມ</td><td>im</td><td>배부르다</td></tr>
+<tr><td class="lo">ໄລ່ເງິນ</td><td>lai ngoen</td><td>계산하다</td></tr>
+</tbody></table>
+<p class="tip">찹쌀밥(<span class="lo">ເຂົ້າໜຽວ</span>)은 손으로 조금씩 뭉쳐 반찬에 찍어 먹어요. 라오 사람들의 정체성 같은 음식입니다.</p>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u4" data-level="1" data-title="가족과 사람">
+<summary><span class="uno t1">4</span><span class="uinfo"><b>가족과 사람</b><span>ມີ · 소유 ຂອງ · ຢູ່ໃສ</span></span><span class="ustat" data-ustat="u4">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>형제자매 있어요?</h4><label class="chk"><input type="checkbox" data-k="u4-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ເຈົ້າມີອ້າຍເອື້ອຍນ້ອງບໍ່?</p><p class="ro">jao mee ai ueay nong bo?</p><p class="ko">형제자매 있어요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ມີ. ຂ້ອຍມີເອື້ອຍຄົນໜຶ່ງ ແລະ ນ້ອງຊາຍສອງຄົນ.</p><p class="ro">mee. khoy mee ueay khon neung lae nong xai song khon.</p><p class="ko">있어요. 언니(누나) 한 명, 남동생 두 명이 있어요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ພໍ່ແມ່ຂອງເຈົ້າຢູ່ໃສ?</p><p class="ro">pho mae khong jao yu sai?</p><p class="ko">부모님은 어디 사세요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຢູ່ວຽງຈັນ. ເຈົ້າແຕ່ງງານແລ້ວບໍ່?</p><p class="ro">yu Viang-jan. jao taeng ngan laeo bo?</p><p class="ko">비엔티안에 살아요. 결혼하셨어요?</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຍັງ. ຍັງບໍ່ທັນແຕ່ງງານ.</p><p class="ro">nyang. nyang bo than taeng ngan.</p><p class="ko">아직이요. 아직 결혼 안 했어요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>있다·의·어디</h4><label class="chk"><input type="checkbox" data-k="u4-gram"> 완료</label></div>
+<div class="gp"><b>① ມີ "있다/가지다" ↔ ບໍ່ມີ "없다"</b>
+<div class="ex"><p class="lo">ຂ້ອຍມີລູກສອງຄົນ · ບໍ່ມີເວລາ</p><p class="ko">저는 아이가 둘 있어요 · 시간이 없어요</p></div></div>
+<div class="gp"><b>② 소유: 명사 + ຂອງ + 소유자</b>
+<p>회화에서는 ຂອງ을 자주 생략해요. (ພໍ່ຂ້ອຍ = 우리 아버지)</p>
+<div class="ex"><p class="lo">ເຮືອນຂອງຂ້ອຍ · ອັນນີ້ແມ່ນຂອງໃຜ?</p><p class="ko">나의 집 · 이건 누구 거예요?</p></div></div>
+<div class="gp"><b>③ ຢູ່ "~에 있다/살다" + ໃສ "어디"</b>
+<p>친족어는 나이 기준이에요. 손위는 ອ້າຍ(형·오빠)·ເອື້ອຍ(언니·누나), 손아래는 ນ້ອງ + ຊາຍ/ສາວ. 이 호칭은 남에게도 2인칭처럼 씁니다.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>가족</h4><label class="chk"><input type="checkbox" data-k="u4-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ພໍ່</td><td>pho</td><td>아버지</td></tr>
+<tr><td class="lo">ແມ່</td><td>mae</td><td>어머니</td></tr>
+<tr><td class="lo">ອ້າຍ</td><td>ai</td><td>형, 오빠</td></tr>
+<tr><td class="lo">ເອື້ອຍ</td><td>ueay</td><td>언니, 누나</td></tr>
+<tr><td class="lo">ນ້ອງຊາຍ</td><td>nong xai</td><td>남동생</td></tr>
+<tr><td class="lo">ນ້ອງສາວ</td><td>nong sao</td><td>여동생</td></tr>
+<tr><td class="lo">ລູກ</td><td>luk</td><td>자녀</td></tr>
+<tr><td class="lo">ຜົວ</td><td>phua</td><td>남편</td></tr>
+<tr><td class="lo">ເມຍ</td><td>mia</td><td>아내</td></tr>
+<tr><td class="lo">ໝູ່</td><td>mu</td><td>친구</td></tr>
+<tr><td class="lo">ຄອບຄົວ</td><td>khop khua</td><td>가족</td></tr>
+<tr><td class="lo">ແຕ່ງງານ</td><td>taeng ngan</td><td>결혼하다</td></tr>
+<tr><td class="lo">ມີ</td><td>mee</td><td>있다, 가지다</td></tr>
+<tr><td class="lo">ຢູ່</td><td>yu</td><td>(~에) 있다, 살다</td></tr>
+</tbody></table>
+</div>
+</div>
+</details>
+
+<div class="level-head"><span class="tag t2">INTERMEDIATE</span><h3>중급 · 일상과 의견</h3><span class="muted small">A2–B1 · 유닛 5–8</span></div>
+
+<details class="unit" id="u5" data-level="2" data-title="길 찾기와 교통">
+<summary><span class="uno t2">5</span><span class="uinfo"><b>길 찾기와 교통</b><span>연속동사 · ແລ້ວ · 조건 ຖ້າ</span></span><span class="ustat" data-ustat="u5">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>탓루앙에 가는 길</h4><label class="chk"><input type="checkbox" data-k="u5-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ຂໍໂທດ, ທາດຫຼວງໄປທາງໃດ?</p><p class="ro">kho thot, That Luang pai thang dai?</p><p class="ko">실례합니다, 탓루앙은 어느 쪽으로 가요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ໄປຊື່ໆ ແລ້ວລ້ຽວຊ້າຍຢູ່ໄຟແດງ.</p><p class="ro">pai xue xue laeo liao xai yu fai daeng.</p><p class="ko">쭉 가다가 신호등에서 왼쪽으로 도세요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ໄກບໍ່?</p><p class="ro">kai bo?</p><p class="ko">멀어요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ບໍ່ໄກປານໃດ, ຍ່າງໄປປະມານສິບນາທີ.</p><p class="ro">bo kai pan dai, nyang pai pa-man sip na-thee.</p><p class="ko">별로 안 멀어요. 걸어서 10분 정도예요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຖ້າຂີ່ລົດຕຸກຕຸກ ຈະດົນບໍ່?</p><p class="ro">tha khee lot tuk-tuk ja don bo?</p><p class="ko">툭툭을 타면 오래 걸려요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ບໍ່ດົນ, ຫ້ານາທີກໍຮອດ.</p><p class="ro">bo don, ha na-thee ko hot.</p><p class="ko">금방이에요. 5분이면 도착해요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>동사 잇기와 조건</h4><label class="chk"><input type="checkbox" data-k="u5-gram"> 완료</label></div>
+<div class="gp"><b>① 연속동사: 동사를 접속사 없이 나란히</b>
+<p>방향은 ໄປ(가다)·ມາ(오다)를 뒤에 붙여 나타내요.</p>
+<div class="ex"><p class="lo">ຍ່າງໄປ · ເອົາມາ · ຂັບລົດໄປເຮັດວຽກ</p><p class="ko">걸어가다 · 가져오다 · 운전해서 일하러 가다</p></div></div>
+<div class="gp"><b>② ແລ້ວ: 동작 사이 "그리고 나서" / 문장 끝 "이미 ~했다"</b>
+<div class="ex"><p class="lo">ກິນເຂົ້າແລ້ວໄປ · ກິນແລ້ວ</p><p class="ko">밥 먹고 나서 가다 · 이미 먹었다</p></div></div>
+<div class="gp"><b>③ ຖ້າ A (ກໍ/ຈະ) B = "A하면 B"</b>
+<p>ບໍ່ ... ປານໃດ = "별로 ~하지 않다"</p>
+<div class="ex"><p class="lo">ຖ້າຝົນຕົກ ຂ້ອຍກໍບໍ່ໄປ</p><p class="ko">비가 오면 나는 안 갈래요</p></div></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>방향·교통</h4><label class="chk"><input type="checkbox" data-k="u5-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ຊ້າຍ</td><td>xai</td><td>왼쪽</td></tr>
+<tr><td class="lo">ຂວາ</td><td>khwa</td><td>오른쪽</td></tr>
+<tr><td class="lo">ຊື່ໆ</td><td>xue xue</td><td>똑바로</td></tr>
+<tr><td class="lo">ລ້ຽວ</td><td>liao</td><td>돌다, 꺾다</td></tr>
+<tr><td class="lo">ໄກ</td><td>kai</td><td>멀다</td></tr>
+<tr><td class="lo">ໃກ້</td><td>kai</td><td>가깝다</td></tr>
+<tr><td class="lo">ຍ່າງ</td><td>nyang</td><td>걷다</td></tr>
+<tr><td class="lo">ຂີ່</td><td>khee</td><td>(올라) 타다</td></tr>
+<tr><td class="lo">ລົດເມ</td><td>lot me</td><td>버스</td></tr>
+<tr><td class="lo">ສະໜາມບິນ</td><td>sa-nam bin</td><td>공항</td></tr>
+<tr><td class="lo">ໂຮງແຮມ</td><td>hong haem</td><td>호텔</td></tr>
+<tr><td class="lo">ໄຟແດງ</td><td>fai daeng</td><td>신호등</td></tr>
+<tr><td class="lo">ຮອດ</td><td>hot</td><td>도착하다</td></tr>
+<tr><td class="lo">ດົນ</td><td>don</td><td>오래 걸리다</td></tr>
+</tbody></table>
+<p class="tip">ໄກ(멀다)와 ໃກ້(가깝다)는 로마자가 같아도 모음 길이·성조가 달라요. 꼭 소리로 구분해 익히세요.</p>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u6" data-level="2" data-title="시제와 하루 일과">
+<summary><span class="uno t2">6</span><span class="uinfo"><b>시제와 하루 일과</b><span>ຈະ · ໄດ້ · ກຳລັງ · ເຄີຍ</span></span><span class="ustat" data-ustat="u6">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>어제 어디 갔다 왔어요?</h4><label class="chk"><input type="checkbox" data-k="u6-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ມື້ວານນີ້ເຈົ້າໄປໃສມາ?</p><p class="ro">mue wan nee jao pai sai ma?</p><p class="ko">어제 어디 갔다 왔어요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຂ້ອຍໄປຕະຫຼາດເຊົ້າມາ.</p><p class="ro">khoy pai ta-lat xao ma.</p><p class="ko">탈랏 사오에 갔다 왔어요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ເຈົ້າເຄີຍໄປຫຼວງພະບາງບໍ່?</p><p class="ro">jao khoei pai Luang Pha-bang bo?</p><p class="ko">루앙프라방에 가 본 적 있어요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຍັງບໍ່ເຄີຍ. ອາທິດໜ້າ ຂ້ອຍຈະໄປ.</p><p class="ro">nyang bo khoei. a-thit na khoy ja pai.</p><p class="ko">아직 없어요. 다음 주에 갈 거예요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ດຽວນີ້ເຈົ້າກຳລັງເຮັດຫຍັງ?</p><p class="ro">diao nee jao kam-lang het nyang?</p><p class="ko">지금 뭐 하고 있어요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ກຳລັງຮຽນພາສາລາວຢູ່.</p><p class="ro">kam-lang hian pha-sa lao yu.</p><p class="ko">라오어 공부하고 있어요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>시간을 표시하는 말</h4><label class="chk"><input type="checkbox" data-k="u6-gram"> 완료</label></div>
+<div class="gp"><b>① 시제 표지 한눈에</b>
+<ul>
+<li><span class="lo">ຈະ</span> + V : 미래·의지 (ຂ້ອຍຈະໄປ 갈 거예요)</li>
+<li><span class="lo">ໄດ້</span> + V : 과거 사실 (ຂ້ອຍໄດ້ໄປ 갔어요)</li>
+<li>V + <span class="lo">ແລ້ວ</span> : 완료 (ໄປແລ້ວ 이미 갔어요)</li>
+<li><span class="lo">ກຳລັງ</span> + V (+ <span class="lo">ຢູ່</span>) : 진행 (ກຳລັງກິນຢູ່ 먹는 중)</li>
+</ul>
+<p class="small muted">시간 표현(어제·내일)이 있으면 표지 없이도 시제가 분명해요. 라오어는 문맥 의존도가 높아요.</p></div>
+<div class="gp"><b>② ເຄີຍ "~한 적 있다" · ຍັງ "아직"</b>
+<div class="ex"><p class="lo">ເຄີຍກິນລາບບໍ່? — ເຄີຍ / ຍັງບໍ່ເຄີຍ</p><p class="ko">랍 먹어 봤어요? — 있어요 / 아직 없어요</p></div></div>
+<div class="gp"><b>③ 동사구 + ມາ "~하고 왔다"</b>
+<p>ໄປໃສມາ? (어디 갔다 왔어?)는 라오스에서 흔한 안부 인사이기도 해요.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>시간·일과</h4><label class="chk"><input type="checkbox" data-k="u6-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ມື້ນີ້</td><td>mue nee</td><td>오늘</td></tr>
+<tr><td class="lo">ມື້ວານນີ້</td><td>mue wan nee</td><td>어제</td></tr>
+<tr><td class="lo">ມື້ອື່ນ</td><td>mue uen</td><td>내일</td></tr>
+<tr><td class="lo">ຕອນເຊົ້າ</td><td>ton xao</td><td>아침</td></tr>
+<tr><td class="lo">ຕອນແລງ</td><td>ton laeng</td><td>저녁</td></tr>
+<tr><td class="lo">ອາທິດ</td><td>a-thit</td><td>주(週)</td></tr>
+<tr><td class="lo">ເດືອນ</td><td>duean</td><td>달, 월</td></tr>
+<tr><td class="lo">ປີ</td><td>pee</td><td>해, 년</td></tr>
+<tr><td class="lo">ດຽວນີ້</td><td>diao nee</td><td>지금</td></tr>
+<tr><td class="lo">ຮຽນ</td><td>hian</td><td>배우다, 공부하다</td></tr>
+<tr><td class="lo">ເຮັດວຽກ</td><td>het wiak</td><td>일하다</td></tr>
+<tr><td class="lo">ນອນ</td><td>non</td><td>자다</td></tr>
+<tr><td class="lo">ຕື່ນ</td><td>tuen</td><td>일어나다, 깨다</td></tr>
+<tr><td class="lo">ເຄີຍ</td><td>khoei</td><td>~한 적 있다</td></tr>
+</tbody></table>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u7" data-level="2" data-title="병원과 건강">
+<summary><span class="uno t2">7</span><span class="uinfo"><b>병원과 건강</b><span>ຕ້ອງ · 금지 ຢ່າ · ຕັ້ງແຕ່ · ລະ</span></span><span class="ustat" data-ustat="u7">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>어디가 불편하세요?</h4><label class="chk"><input type="checkbox" data-k="u7-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ເປັນຫຍັງ?</p><p class="ro">pen nyang?</p><p class="ko">어디가 안 좋으세요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ເຈັບຫົວ ແລະ ເປັນໄຂ້ ຕັ້ງແຕ່ມື້ວານນີ້.</p><p class="ro">jep hua lae pen khai tang tae mue wan nee.</p><p class="ko">어제부터 머리가 아프고 열이 나요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ໄອບໍ່?</p><p class="ro">ai bo?</p><p class="ko">기침도 해요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ໄອໜ້ອຍໜຶ່ງ.</p><p class="ro">ai noy neung.</p><p class="ko">조금 해요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ກິນຢານີ້ມື້ລະສາມເທື່ອ ຫຼັງອາຫານ.</p><p class="ro">kin ya nee mue la sam thuea lang a-han.</p><p class="ko">이 약을 하루 세 번 식후에 드세요.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຕ້ອງພັກຜ່ອນບໍ່?</p><p class="ro">tong phak phon bo?</p><p class="ko">쉬어야 하나요?</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຕ້ອງພັກຜ່ອນຫຼາຍໆ ແລະ ຢ່າດື່ມເບຍເດີ້.</p><p class="ro">tong phak phon lai lai lae ya duem bia doe.</p><p class="ko">푹 쉬셔야 하고, 맥주는 드시지 마세요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>의무·금지·빈도</h4><label class="chk"><input type="checkbox" data-k="u7-gram"> 완료</label></div>
+<div class="gp"><b>① ຕ້ອງ + V "~해야 한다" ↔ ບໍ່ຕ້ອງ "~할 필요 없다"</b>
+<div class="ex"><p class="lo">ຕ້ອງໄປໂຮງໝໍ · ບໍ່ຕ້ອງຈ່າຍ</p><p class="ko">병원에 가야 해요 · 낼 필요 없어요</p></div></div>
+<div class="gp"><b>② ຢ່າ + V "~하지 마" · 끝에 ເດີ້를 붙이면 부드럽게</b>
+<div class="ex"><p class="lo">ຢ່າລືມເດີ້</p><p class="ko">잊지 마세요~</p></div></div>
+<div class="gp"><b>③ ຕັ້ງແຕ່ "~부터" · 단위 + ລະ "~마다"</b>
+<div class="ex"><p class="lo">ມື້ລະສອງເທື່ອ · ຄົນລະອັນ</p><p class="ko">하루 두 번 · 한 사람당 하나씩</p></div>
+<p>ເປັນ은 "~이다" 외에 "(병에) 걸리다"로도 쓰여요: ເປັນໄຂ້ 열이 나다, ເປັນຫວັດ 감기에 걸리다.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>몸과 병원</h4><label class="chk"><input type="checkbox" data-k="u7-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ເຈັບ</td><td>jep</td><td>아프다</td></tr>
+<tr><td class="lo">ຫົວ</td><td>hua</td><td>머리</td></tr>
+<tr><td class="lo">ທ້ອງ</td><td>thong</td><td>배</td></tr>
+<tr><td class="lo">ແຂ້ວ</td><td>khaeo</td><td>이, 치아</td></tr>
+<tr><td class="lo">ເປັນໄຂ້</td><td>pen khai</td><td>열이 나다</td></tr>
+<tr><td class="lo">ໄອ</td><td>ai</td><td>기침하다</td></tr>
+<tr><td class="lo">ຢາ</td><td>ya</td><td>약</td></tr>
+<tr><td class="lo">ທ່ານໝໍ</td><td>than mo</td><td>의사 선생님</td></tr>
+<tr><td class="lo">ໂຮງໝໍ</td><td>hong mo</td><td>병원</td></tr>
+<tr><td class="lo">ຮ້ານຂາຍຢາ</td><td>han khai ya</td><td>약국</td></tr>
+<tr><td class="lo">ພັກຜ່ອນ</td><td>phak phon</td><td>쉬다</td></tr>
+<tr><td class="lo">ອາຫານ</td><td>a-han</td><td>음식, 식사</td></tr>
+<tr><td class="lo">ເທື່ອ</td><td>thuea</td><td>번 (횟수)</td></tr>
+<tr><td class="lo">ເມື່ອຍ</td><td>muay</td><td>피곤하다</td></tr>
+</tbody></table>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u8" data-level="2" data-title="감정과 의견 말하기">
+<summary><span class="uno t2">8</span><span class="uinfo"><b>감정과 의견 말하기</b><span>ວ່າ 인용절 · 비교 ກວ່າ · ເກີນໄປ</span></span><span class="ustat" data-ustat="u8">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>라오스는 어때요?</h4><label class="chk"><input type="checkbox" data-k="u8-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ເຈົ້າຄິດວ່າ ລາວເປັນແນວໃດ?</p><p class="ro">jao khit wa lao pen naeo dai?</p><p class="ko">라오스는 어떤 것 같아요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຂ້ອຍມັກຫຼາຍ. ຄົນລາວໃຈດີ ແລະ ອາຫານກໍແຊບ.</p><p class="ro">khoy mak lai. khon lao jai dee lae a-han ko saep.</p><p class="ko">정말 좋아요. 라오스 사람들은 친절하고 음식도 맛있어요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ແຕ່ອາກາດຮ້ອນເກີນໄປບໍ່?</p><p class="ro">tae a-kat hon koen pai bo?</p><p class="ko">그런데 날씨가 너무 덥지 않아요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ແມ່ນ, ຮ້ອນກວ່າເກົາຫຼີຫຼາຍ. ແຕ່ບໍ່ເປັນຫຍັງ, ມ່ວນດີ.</p><p class="ro">maen, hon kwa kao-lee lai. tae bo pen nyang, muan dee.</p><p class="ko">네, 한국보다 훨씬 더워요. 그래도 괜찮아요, 재미있어요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>생각 전하기와 비교</h4><label class="chk"><input type="checkbox" data-k="u8-gram"> 완료</label></div>
+<div class="gp"><b>① 동사 + ວ່າ + 문장 = "~라고 (생각하다/말하다)"</b>
+<div class="ex"><p class="lo">ຂ້ອຍຄິດວ່າ ມັນດີ · ລາວເວົ້າວ່າ ຈະມາ</p><p class="ko">좋다고 생각해요 · 그는 온다고 말했어요</p></div></div>
+<div class="gp"><b>② 비교급·최상급·동등</b>
+<ul>
+<li>A + 형용사 + <span class="lo">ກວ່າ</span> + B : A가 B보다 더 ~ (ຮ້ອນກວ່າ 더 덥다)</li>
+<li>형용사 + <span class="lo">ທີ່ສຸດ</span> : 가장 ~ (ງາມທີ່ສຸດ 가장 아름답다)</li>
+<li>형용사 + <span class="lo">ເທົ່າກັນ</span> : 똑같이 ~</li>
+</ul></div>
+<div class="gp"><b>③ 형용사 + ເກີນໄປ "지나치게 ~" · ແນວໃດ "어떻게/어떤"</b>
+<p>ໂພດ(유닛 2)보다 조금 더 표준적이고 정중한 느낌이에요.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>감정·날씨·평가</h4><label class="chk"><input type="checkbox" data-k="u8-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ມັກ</td><td>mak</td><td>좋아하다</td></tr>
+<tr><td class="lo">ຄິດ</td><td>khit</td><td>생각하다</td></tr>
+<tr><td class="lo">ເວົ້າ</td><td>wao</td><td>말하다</td></tr>
+<tr><td class="lo">ຮູ້</td><td>hu</td><td>알다</td></tr>
+<tr><td class="lo">ໃຈດີ</td><td>jai dee</td><td>친절하다, 착하다</td></tr>
+<tr><td class="lo">ດີໃຈ</td><td>dee jai</td><td>기쁘다</td></tr>
+<tr><td class="lo">ເສຍໃຈ</td><td>sia jai</td><td>슬프다, 유감이다</td></tr>
+<tr><td class="lo">ຮ້ອນ</td><td>hon</td><td>덥다, 뜨겁다</td></tr>
+<tr><td class="lo">ໜາວ</td><td>nao</td><td>춥다</td></tr>
+<tr><td class="lo">ອາກາດ</td><td>a-kat</td><td>날씨, 공기</td></tr>
+<tr><td class="lo">ງາມ</td><td>ngam</td><td>아름답다</td></tr>
+<tr><td class="lo">ມ່ວນ</td><td>muan</td><td>즐겁다, 재미있다</td></tr>
+<tr><td class="lo">ເບື່ອ</td><td>buea</td><td>지루하다, 싫증 나다</td></tr>
+<tr><td class="lo">ກວ່າ</td><td>kwa</td><td>~보다 더</td></tr>
+</tbody></table>
+<p class="tip">ໃຈ(마음)가 들어간 표현이 아주 많아요: ໃຈດີ 친절, ດີໃຈ 기쁨, ເສຍໃຈ 슬픔, ໃຈຮ້ອນ 성급함, ໃຈເຢັນ 침착함.</p>
+</div>
+</div>
+</details>
+
+<div class="level-head"><span class="tag t3">ADVANCED</span><h3>고급 · 격식과 깊이</h3><span class="muted small">B1–B2 · 유닛 9–12</span></div>
+
+<details class="unit" id="u9" data-level="3" data-title="경어와 격식체">
+<summary><span class="uno t3">9</span><span class="uinfo"><b>경어와 격식체</b><span>대명사 위계 · ເຊີນ · 문말 조사</span></span><span class="ustat" data-ustat="u9">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>공식 자리에서의 인사</h4><label class="chk"><input type="checkbox" data-k="u9-conv"> 완료</label></div>
+<p class="scene">협력 기관의 초청 행사에서 민이 인사를 합니다.</p>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ຂໍອະນຸຍາດແນະນຳຕົວ. ຂ້າພະເຈົ້າຊື່ ມິນ.</p><p class="ro">kho a-nu-nyat nae-nam tua. kha-pha-jao xue Min.</p><p class="ko">제 소개를 드리겠습니다. 저는 민이라고 합니다.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຍິນດີຕ້ອນຮັບ ທ່ານມິນ.</p><p class="ro">nyin-dee ton-hap than Min.</p><p class="ko">환영합니다, 민 님.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ຂອບໃຈທີ່ໃຫ້ກຽດເຊີນຂ້າພະເຈົ້າມາ.</p><p class="ro">khop jai thee hai kiat xoen kha-pha-jao ma.</p><p class="ko">불러 주셔서 영광입니다.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ເຊີນນັ່ງກ່ອນເດີ້. ຕ້ອງການຫຍັງ ບອກໄດ້ເລີຍ.</p><p class="ro">xoen nang kon doe. tong-kan nyang bok dai loei.</p><p class="ko">먼저 앉으세요. 필요하신 게 있으면 언제든 말씀하세요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ເຈົ້າ, ຂອບໃຈຫຼາຍໆ.</p><p class="ro">jao, khop jai lai lai.</p><p class="ko">네, 정말 감사합니다.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>높임의 체계</h4><label class="chk"><input type="checkbox" data-k="u9-gram"> 완료</label></div>
+<div class="gp"><b>① 1인칭·2인칭 대명사의 격</b>
+<ul>
+<li><span class="lo">ກູ / ມຶງ</span> : 아주 친한 사이 또는 무례한 말 (사용 주의)</li>
+<li><span class="lo">ຂ້ອຍ / ເຈົ້າ</span> : 일반적인 정중한 말</li>
+<li><span class="lo">ຂ້ານ້ອຍ</span> : 윗사람 앞에서 자신을 낮춤</li>
+<li><span class="lo">ຂ້າພະເຈົ້າ / ທ່ານ</span> : 공식 연설·문서·행사</li>
+</ul></div>
+<div class="gp"><b>② 권유와 요청의 격</b>
+<p><span class="lo">ເຊີນ</span> + V "~하십시오(권함)" · <span class="lo">ກະລຸນາ</span> + V "부디 ~해 주십시오(문어·안내문)" · <span class="lo">ຂໍ</span> + V "~해도 될까요/~하겠습니다"</p>
+<div class="ex"><p class="lo">ກະລຸນາລໍຖ້າ</p><p class="ko">잠시 기다려 주십시오</p></div></div>
+<div class="gp"><b>③ 문말 조사로 말투 조절</b>
+<ul>
+<li><span class="lo">ເຈົ້າ</span> : 대답 "네" / 문장 끝 공손 표지</li>
+<li><span class="lo">ເດີ້</span> : 부드러운 당부·권유 "~해요~"</li>
+<li><span class="lo">ເນາະ</span> : 동의 구하기 "~죠?"</li>
+<li><span class="lo">ແມ່ນບໍ່</span> : 확인 "~맞죠?"</li>
+</ul></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>격식 표현</h4><label class="chk"><input type="checkbox" data-k="u9-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ທ່ານ</td><td>than</td><td>귀하, ~님</td></tr>
+<tr><td class="lo">ຂ້າພະເຈົ້າ</td><td>kha-pha-jao</td><td>저 (공식)</td></tr>
+<tr><td class="lo">ຂ້ານ້ອຍ</td><td>kha-noy</td><td>저 (겸양)</td></tr>
+<tr><td class="lo">ເຊີນ</td><td>xoen</td><td>초대하다, 권하다</td></tr>
+<tr><td class="lo">ກະລຸນາ</td><td>ka-lu-na</td><td>부디 ~해 주십시오</td></tr>
+<tr><td class="lo">ຕ້ອນຮັບ</td><td>ton-hap</td><td>맞이하다, 환영하다</td></tr>
+<tr><td class="lo">ແນະນຳ</td><td>nae-nam</td><td>소개하다, 추천하다</td></tr>
+<tr><td class="lo">ອະນຸຍາດ</td><td>a-nu-nyat</td><td>허가하다</td></tr>
+<tr><td class="lo">ກຽດ</td><td>kiat</td><td>명예, 영광</td></tr>
+<tr><td class="lo">ນັ່ງ</td><td>nang</td><td>앉다</td></tr>
+<tr><td class="lo">ຊ່ວຍ</td><td>xuay</td><td>돕다</td></tr>
+<tr><td class="lo">ເຂົ້າໃຈ</td><td>khao jai</td><td>이해하다</td></tr>
+<tr><td class="lo">ລໍຖ້າ</td><td>lo tha</td><td>기다리다</td></tr>
+<tr><td class="lo">ຕ້ອງການ</td><td>tong-kan</td><td>필요하다, 원하다</td></tr>
+</tbody></table>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u10" data-level="3" data-title="복문과 접속 표현">
+<summary><span class="uno t3">10</span><span class="uinfo"><b>복문과 접속 표현</b><span>ເພາະວ່າ · ເຖິງວ່າ · ທີ່ 관계절 · 사역 ໃຫ້</span></span><span class="ustat" data-ustat="u10">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>왜 라오어를 배우세요?</h4><label class="chk"><input type="checkbox" data-k="u10-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ເປັນຫຍັງເຈົ້າຈຶ່ງຮຽນພາສາລາວ?</p><p class="ro">pen nyang jao jueng hian pha-sa lao?</p><p class="ko">왜 라오어를 배우세요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ເພາະວ່າຂ້ອຍຢາກເຮັດວຽກຢູ່ລາວ. ເຖິງວ່າຈະຍາກ ຂ້ອຍກໍຈະພະຍາຍາມ.</p><p class="ro">phoh wa khoy yak het wiak yu lao. thoeng wa ja nyak khoy ko ja pha-nya-nyam.</p><p class="ko">라오스에서 일하고 싶어서요. 어렵더라도 노력할 거예요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ໝູ່ທີ່ສອນເຈົ້າ ເປັນຄົນລາວບໍ່?</p><p class="ro">mu thee son jao pen khon lao bo?</p><p class="ko">가르쳐 주는 친구는 라오스 사람이에요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ແມ່ນ. ລາວໃຫ້ຂ້ອຍອ່ານໜັງສືພິມທຸກມື້.</p><p class="ro">maen. lao hai khoy an nang-sue-phim thuk mue.</p><p class="ko">네. 그 친구가 저한테 매일 신문을 읽게 해요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ສະນັ້ນ ເຈົ້າຈຶ່ງເວົ້າເກັ່ງ.</p><p class="ro">sa-nan jao jueng wao keng.</p><p class="ko">그래서 말을 잘하시는군요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>문장을 잇는 법</h4><label class="chk"><input type="checkbox" data-k="u10-gram"> 완료</label></div>
+<div class="gp"><b>① 이유와 결과</b>
+<p><span class="lo">ເພາະວ່າ</span> 왜냐하면 · <span class="lo">ສະນັ້ນ</span> 그러므로 · <span class="lo">ເປັນຫຍັງ ... ຈຶ່ງ</span> 왜 ~하는가 (ຈຶ່ງ = 그래서, 결과 강조)</p></div>
+<div class="gp"><b>② 양보·시간</b>
+<ul>
+<li><span class="lo">ເຖິງວ່າ</span> A <span class="lo">ກໍ</span> B : A이더라도 B</li>
+<li><span class="lo">ເມື່ອ</span> : ~할 때 · <span class="lo">ກ່ອນ / ຫຼັງຈາກ</span> : ~전에 / ~후에</li>
+<li><span class="lo">ຈົນກວ່າ</span> : ~할 때까지</li>
+</ul></div>
+<div class="gp"><b>③ ທີ່ 관계절 · ໃຫ້ 사역 · ຖືກ 피동</b>
+<p>수식은 명사 뒤: 명사 + ທີ່ + 절.</p>
+<div class="ex"><p class="lo">ຄົນທີ່ຂ້ອຍພົບມື້ວານ · ແມ່ໃຫ້ລູກກິນຢາ · ລາວຖືກໝາກັດ</p><p class="ko">어제 내가 만난 사람 · 엄마가 아이에게 약을 먹게 하다 · 그는 개에게 물렸다</p></div>
+<p class="small muted">ລາວ는 "라오스"뿐 아니라 3인칭 "그/그녀"로도 쓰여요. 문맥으로 구분합니다.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>접속사·학습 동사</h4><label class="chk"><input type="checkbox" data-k="u10-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ເພາະວ່າ</td><td>phoh wa</td><td>왜냐하면</td></tr>
+<tr><td class="lo">ສະນັ້ນ</td><td>sa-nan</td><td>그러므로</td></tr>
+<tr><td class="lo">ເຖິງວ່າ</td><td>thoeng wa</td><td>비록 ~일지라도</td></tr>
+<tr><td class="lo">ເມື່ອ</td><td>muea</td><td>~할 때</td></tr>
+<tr><td class="lo">ຈົນກວ່າ</td><td>jon kwa</td><td>~할 때까지</td></tr>
+<tr><td class="lo">ຍາກ</td><td>nyak</td><td>어렵다</td></tr>
+<tr><td class="lo">ງ່າຍ</td><td>ngai</td><td>쉽다</td></tr>
+<tr><td class="lo">ພະຍາຍາມ</td><td>pha-nya-nyam</td><td>노력하다</td></tr>
+<tr><td class="lo">ສອນ</td><td>son</td><td>가르치다</td></tr>
+<tr><td class="lo">ອ່ານ</td><td>an</td><td>읽다</td></tr>
+<tr><td class="lo">ຂຽນ</td><td>khian</td><td>쓰다</td></tr>
+<tr><td class="lo">ໜັງສືພິມ</td><td>nang-sue-phim</td><td>신문</td></tr>
+<tr><td class="lo">ເກັ່ງ</td><td>keng</td><td>잘하다, 능숙하다</td></tr>
+<tr><td class="lo">ທຸກ</td><td>thuk</td><td>모든, 매~</td></tr>
+</tbody></table>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u11" data-level="3" data-title="업무와 뉴스 어휘">
+<summary><span class="uno t3">11</span><span class="uinfo"><b>업무와 뉴스 어휘</b><span>ຄວນ · ອາດຈະ · 명사화 ການ/ຄວາມ</span></span><span class="ustat" data-ustat="u11">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>회의 일정 조정</h4><label class="chk"><input type="checkbox" data-k="u11-conv"> 완료</label></div>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ພວກເຮົາຄວນເລື່ອນກອງປະຊຸມໄປອາທິດໜ້າ.</p><p class="ro">phuak hao khuan luean kong pa-xum pai a-thit na.</p><p class="ko">회의를 다음 주로 미루는 게 좋겠습니다.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ເຫັນດີ. ແຕ່ກະລຸນາສົ່ງບົດລາຍງານກ່ອນວັນສຸກ.</p><p class="ro">hen dee. tae ka-lu-na song bot lai-ngan kon wan suk.</p><p class="ko">동의합니다. 다만 금요일 전에 보고서를 보내 주십시오.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ໄດ້ເລີຍ. ຂ້ອຍຈະສົ່ງທາງອີເມວ.</p><p class="ro">dai loei. khoy ja song thang ee-meo.</p><p class="ko">물론입니다. 이메일로 보내겠습니다.</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ລູກຄ້າອາດຈະມາຮ່ວມນຳ, ຄົງຈະເປັນວັນອັງຄານ.</p><p class="ro">luk-kha at ja ma huam nam, khong ja pen wan ang-khan.</p><p class="ko">고객사도 참석할지 몰라요. 아마 화요일이 될 거예요.</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>조언·추측·명사화</h4><label class="chk"><input type="checkbox" data-k="u11-gram"> 완료</label></div>
+<div class="gp"><b>① ຄວນ + V "~하는 게 좋다(해야 한다)"</b>
+<div class="ex"><p class="lo">ທ່ານຄວນພັກຜ່ອນ · ບໍ່ຄວນເວົ້າແບບນັ້ນ</p><p class="ko">쉬시는 게 좋겠어요 · 그렇게 말하면 안 돼요</p></div></div>
+<div class="gp"><b>② 추측의 강도: ອາດຈະ (~일지도) &lt; ຄົງຈະ (아마 ~일 것) &lt; ຕ້ອງ (틀림없이)</b></div>
+<div class="gp"><b>③ ການ + 동사 = 행위 명사 · ຄວາມ + 형용사 = 상태 명사</b>
+<div class="ex"><p class="lo">ການຮຽນ · ການພັດທະນາ · ຄວາມສຸກ · ຄວາມຮັກ</p><p class="ko">학습 · 개발 · 행복 · 사랑</p></div>
+<p>뉴스와 공문서 어휘의 상당수가 이 방식으로 만들어지고, 빨리어·산스크리트어에서 온 한자어 같은 층이 있어요.</p></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>업무·시사</h4><label class="chk"><input type="checkbox" data-k="u11-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ບໍລິສັດ</td><td>bo-li-sat</td><td>회사</td></tr>
+<tr><td class="lo">ກອງປະຊຸມ</td><td>kong pa-xum</td><td>회의</td></tr>
+<tr><td class="lo">ບົດລາຍງານ</td><td>bot lai-ngan</td><td>보고서</td></tr>
+<tr><td class="lo">ສັນຍາ</td><td>san-nya</td><td>계약, 약속</td></tr>
+<tr><td class="lo">ລູກຄ້າ</td><td>luk-kha</td><td>고객</td></tr>
+<tr><td class="lo">ລັດຖະບານ</td><td>lat-tha-ban</td><td>정부</td></tr>
+<tr><td class="lo">ເສດຖະກິດ</td><td>set-tha-kit</td><td>경제</td></tr>
+<tr><td class="lo">ການພັດທະນາ</td><td>kan phat-tha-na</td><td>개발, 발전</td></tr>
+<tr><td class="lo">ຂ່າວ</td><td>khao</td><td>뉴스, 소식</td></tr>
+<tr><td class="lo">ເຫັນດີ</td><td>hen dee</td><td>동의하다</td></tr>
+<tr><td class="lo">ເລື່ອນ</td><td>luean</td><td>미루다, 연기하다</td></tr>
+<tr><td class="lo">ສົ່ງ</td><td>song</td><td>보내다</td></tr>
+<tr><td class="lo">ຄວນ</td><td>khuan</td><td>~하는 게 좋다</td></tr>
+<tr><td class="lo">ອາດຈະ</td><td>at ja</td><td>~일지도 모른다</td></tr>
+<tr><td class="lo">ຄວາມສຸກ</td><td>khwam suk</td><td>행복</td></tr>
+</tbody></table>
+<p class="tip">요일: ວັນຈັນ 월 · ວັນອັງຄານ 화 · ວັນພຸດ 수 · ວັນພະຫັດ 목 · ວັນສຸກ 금 · ວັນເສົາ 토 · ວັນອາທິດ 일</p>
+</div>
+</div>
+</details>
+
+<details class="unit" id="u12" data-level="3" data-title="관용 표현과 문화">
+<summary><span class="uno t3">12</span><span class="uinfo"><b>관용 표현과 문화</b><span>ຂໍໃຫ້ 기원 · 반복형 ໆ · 삐마이</span></span><span class="ustat" data-ustat="u12">0/3</span><span class="chev">›</span></summary>
+<div class="ubody">
+<div class="part"><div class="part-h"><h4><em>회화</em>라오 새해(삐마이) 축제</h4><label class="chk"><input type="checkbox" data-k="u12-conv"> 완료</label></div>
+<p class="scene">4월 중순, 거리 곳곳에서 물을 뿌리며 새해를 맞이합니다.</p>
+<div class="dlg">
+<div class="line"><span class="sp">A</span><div><p class="lo">ສະບາຍດີປີໃໝ່!</p><p class="ro">sa-bai-dee pee mai!</p><p class="ko">새해 복 많이 받으세요!</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ຂໍໃຫ້ມີຄວາມສຸກ ສຸຂະພາບແຂງແຮງ.</p><p class="ro">kho hai mee khwam suk, su-kha-phap khaeng-haeng.</p><p class="ko">행복하시고 건강하시길 바라요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ໄປຫົດນ້ຳນຳກັນບໍ່?</p><p class="ro">pai hot nam nam kan bo?</p><p class="ko">같이 물 뿌리러 갈래요?</p></div></div>
+<div class="line b"><span class="sp">B</span><div><p class="lo">ໄປ! ແຕ່ຄ່ອຍໆເດີ້, ໃຈເຢັນໆ.</p><p class="ro">pai! tae khoy khoy doe, jai yen yen.</p><p class="ko">가요! 근데 살살 해요, 진정하고요.</p></div></div>
+<div class="line"><span class="sp">A</span><div><p class="lo">ບໍ່ເປັນຫຍັງ, ມ່ວນຊື່ນກັນ!</p><p class="ro">bo pen nyang, muan xuen kan!</p><p class="ko">괜찮아요, 다 같이 즐겨요!</p></div></div>
+</div>
+</div>
+<div class="part"><div class="part-h"><h4><em>문법</em>기원·함께·반복</h4><label class="chk"><input type="checkbox" data-k="u12-gram"> 완료</label></div>
+<div class="gp"><b>① ຂໍໃຫ້ + 문장 = "~하기를 바랍니다"</b>
+<div class="ex"><p class="lo">ຂໍໃຫ້ໂຊກດີ · ຂໍໃຫ້ເດີນທາງປອດໄພ</p><p class="ko">행운을 빌어요 · 안전한 여행 되세요</p></div></div>
+<div class="gp"><b>② V + ນຳກັນ / ກັນ = "함께, 서로"</b>
+<div class="ex"><p class="lo">ກິນເຂົ້ານຳກັນ · ຮັກກັນ</p><p class="ko">같이 밥 먹다 · 서로 사랑하다</p></div></div>
+<div class="gp"><b>③ 반복 부호 ໆ (ໄມ້ຍົກ)</b>
+<p>단어를 두 번 읽어요. 형용사·부사에서는 강조나 부드러움을, 명령에서는 친근함을 더합니다.</p>
+<div class="ex"><p class="lo">ຄ່ອຍໆ · ໄວໆ · ຫຼາຍໆ · ສູ້ໆ</p><p class="ko">천천히 · 빨리빨리 · 많이많이 · 힘내!</p></div></div>
+</div>
+<div class="part"><div class="part-h"><h4><em>어휘</em>관용구·문화</h4><label class="chk"><input type="checkbox" data-k="u12-voc"> 완료</label></div>
+<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>
+<tr><td class="lo">ໃຈເຢັນໆ</td><td>jai yen yen</td><td>진정해, 침착하게 (마음을 시원하게)</td></tr>
+<tr><td class="lo">ໃຈຮ້ອນ</td><td>jai hon</td><td>성급하다</td></tr>
+<tr><td class="lo">ຄ່ອຍໆ</td><td>khoy khoy</td><td>천천히, 살살</td></tr>
+<tr><td class="lo">ສູ້ໆ</td><td>su su</td><td>힘내! 화이팅</td></tr>
+<tr><td class="lo">ມ່ວນຊື່ນ</td><td>muan xuen</td><td>신나고 즐겁다</td></tr>
+<tr><td class="lo">ບຸນ</td><td>bun</td><td>공덕 / 축제</td></tr>
+<tr><td class="lo">ປີໃໝ່</td><td>pee mai</td><td>새해 (삐마이)</td></tr>
+<tr><td class="lo">ບາສີ</td><td>ba-see</td><td>바씨 (손목에 실을 묶는 축복 의식)</td></tr>
+<tr><td class="lo">ຫົດນ້ຳ</td><td>hot nam</td><td>물을 뿌리다</td></tr>
+<tr><td class="lo">ໂຊກດີ</td><td>xok dee</td><td>행운을 빌어요</td></tr>
+<tr><td class="lo">ສຸຂະພາບ</td><td>su-kha-phap</td><td>건강</td></tr>
+<tr><td class="lo">ແຂງແຮງ</td><td>khaeng-haeng</td><td>튼튼하다</td></tr>
+<tr><td class="lo">ກິນເຂົ້າແລ້ວບໍ່?</td><td>kin khao laeo bo?</td><td>밥 먹었어요? (안부 인사)</td></tr>
+</tbody></table>
+<p class="tip">ບໍ່ເປັນຫຍັງ(괜찮아)과 ໃຈເຢັນ(침착함)은 갈등을 피하고 체면을 지키는 라오 문화의 핵심이에요. 언성을 높이는 건 큰 실례로 여겨집니다.</p>
+</div>
+</div>
+</details>
+</section>
+
+<style>
+.tabs{display:flex;gap:6px;background:var(--surface2);padding:4px;border-radius:12px;width:max-content;max-width:100%;overflow-x:auto}
+.tabs button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:14px;padding:8px 14px;border-radius:9px;cursor:pointer;white-space:nowrap}
+.tabs button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.pane{display:none;margin-top:14px}
+.pane.on{display:block}
+.fc{min-height:230px;display:grid;place-items:center;text-align:center;cursor:pointer;user-select:none}
+.fc .big{font-size:clamp(34px,8vw,54px);line-height:1.35}
+.fc .back{margin-top:10px}
+.fc .back .r{color:var(--gold);font-style:italic}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.grade button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 4px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.grade button small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+.grade .g0{border-color:var(--danger);color:var(--danger)}
+.opts{display:grid;gap:8px;margin-top:14px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px;cursor:pointer}
+.opts button.right{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.opts button.wrong{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent)}
+.boxes{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+.boxes div{background:var(--surface2);border-radius:10px;padding:8px 4px;text-align:center;font-size:12px}
+.boxes b{display:block;font-size:18px}
+</style>
+<section id="practice">
+<h2>복습 센터</h2>
+<p class="sub">Anki·Duolingo처럼 <b>간격 반복</b>으로 복습해요. 잘 아는 단어는 점점 늦게, 헷갈리는 단어는 자주 다시 나옵니다.</p>
+<div class="card">
+<div class="row" style="justify-content:space-between">
+<div class="tabs" role="tablist"><button type="button" class="on" data-tab="fc">플래시카드</button><button type="button" data-tab="quiz">퀴즈</button><button type="button" data-tab="stat">숙련도</button></div>
+<label class="row small">범위
+<select id="scope"><option value="plan">내 계획 유닛</option><option value="due">복습할 차례인 단어만</option><option value="l0">발음편</option><option value="l1">초급</option><option value="l2">중급</option><option value="l3">고급</option><option value="all">전체</option></select></label>
+</div>
+<div class="pane on" data-pane="fc">
+<div class="row small muted" style="justify-content:space-between"><span id="fcInfo">카드를 준비하고 있어요.</span>
+<label class="row"><input type="checkbox" id="fcRev"> 한국어 → 라오어</label></div>
+<div class="card fc" id="fcCard" style="margin-top:10px;box-shadow:none;background:var(--surface2)"><div><div class="big lo" id="fcFront">ສະບາຍດີ</div><div class="back" id="fcBack" hidden><div class="r" id="fcRo"></div><div id="fcKo" style="font-size:18px"></div></div><p class="small muted" id="fcHint" style="margin:10px 0 0">탭해서 뜻 확인</p></div></div>
+<div class="grade" id="fcGrade" hidden>
+<button type="button" class="g0" data-g="0">다시<small>1분 뒤</small></button>
+<button type="button" data-g="1">어려움<small>조금 뒤</small></button>
+<button type="button" data-g="2">알맞음<small>간격 늘림</small></button>
+<button type="button" data-g="3">쉬움<small>크게 늘림</small></button>
+</div>
+</div>
+<div class="pane" data-pane="quiz">
+<div class="row" style="justify-content:space-between"><span class="small muted" id="qInfo">10문항 · 4지선다</span>
+<div class="row"><select id="qDir"><option value="lo">라오어 → 뜻</option><option value="ko">뜻 → 라오어</option></select><button class="btn sm" type="button" id="qStart">새 퀴즈</button></div></div>
+<div id="qBox" style="margin-top:14px"><p class="muted">새 퀴즈를 누르면 범위 안의 단어로 문제가 만들어져요.</p></div>
+</div>
+<div class="pane" data-pane="stat">
+<p class="small muted" style="margin:0">숙련 단계별 단어 수 (0 = 처음 보는 단어, 5 = 장기 기억)</p>
+<div class="boxes" id="boxes"></div>
+<p class="small muted" style="margin-top:14px">복습 간격: 1단계 1일 · 2단계 3일 · 3단계 7일 · 4단계 16일 · 5단계 35일</p>
+</div>
+</div>
+</section>
+
+<style>
+.refs{display:grid;gap:10px}
+.refs div{font-size:14px}
+.refs b{display:block}
+</style>
+<section id="method">
+<h2>이 코스가 참고한 학습 방식</h2>
+<p class="sub">검증된 어학 앱과 교재의 장점을 한 페이지에 모았어요.</p>
+<div class="grid g2">
+<div class="card refs">
+<div><b>Duolingo식 단계 경로와 일일 목표</b>짧은 유닛, XP·연속 학습일로 매일 이어 가는 습관.</div>
+<div><b>Anki식 간격 반복(SRS)</b>라이트너 박스 5단계로 복습 시점을 자동 조절.</div>
+<div><b>Pimsleur식 회화 우선</b>대화문을 먼저, 번역 가리기로 뜻을 스스로 떠올리는 연습.</div>
+</div>
+<div class="card refs">
+<div><b>FSI Lao Basic Course (미 국무부 외교연수원)</b>대화 → 문법 노트 → 패턴 연습의 3단 구성.</div>
+<div><b>Lao for Beginners (Hoshino &amp; Marcus)</b>자음 3계열로 문자와 성조를 함께 익히는 순서.</div>
+<div><b>N. J. Enfield, A Grammar of Lao</b>시제 표지·분류사·문말 조사 설명의 근거.</div>
+</div>
+</div>
+<div class="card" style="margin-top:14px">
+<b>학습 팁</b>
+<ul class="small" style="margin:6px 0 0;padding-left:18px">
+<li>하루 한 파트(약 15분)씩, 회화 → 문법 → 어휘 순서를 권해요. 어휘를 먼저 하고 싶다면 그것도 괜찮아요.</li>
+<li>성조는 글로 완벽히 익히기 어려워요. 라오어 원어민 영상이나 강의로 대화문을 소리 내어 따라 하세요.</li>
+<li>기기에 라오어 음성이 설치돼 있으면 단어 옆에 🔊 버튼이 나타나요.</li>
+</ul>
+</div>
+</section>
+
+<section id="data">
+<h2>진도 백업</h2>
+<p class="sub">진도는 이 브라우저에만 저장돼요. 다른 기기로 옮기려면 백업 코드를 복사해 붙여 넣으세요.</p>
+<div class="card">
+<textarea id="backup" rows="3" style="width:100%" placeholder="백업 코드를 만들거나, 다른 기기의 코드를 붙여 넣으세요."></textarea>
+<div class="row" style="margin-top:10px">
+<button class="btn ghost sm" type="button" id="bkMake">백업 코드 만들기</button>
+<button class="btn ghost sm" type="button" id="bkLoad">코드로 불러오기</button>
+<button class="btn ghost sm" type="button" id="bkReset" style="color:var(--danger)">진도 초기화</button>
+<span class="small muted" id="bkMsg"></span>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap" style="padding:0 16px 40px;color:var(--muted);font-size:12px">Lao Path · 비엔티안 표준 라오어 기준 · 로마자는 학습용 간이 표기예요.</footer>
+
+<script>
+(function(){
+var LS='laoPath.v1',mem=null;
+function load(){try{var v=localStorage.getItem(LS);return v?JSON.parse(v):{}}catch(e){return mem||{}}}
+function persist(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){mem=JSON.parse(JSON.stringify(S))}}
+var S=Object.assign({plan:null,off:[],done:{},srs:{},xp:0,days:[],xpDay:{},goalXp:30,min:20,dpw:5,target:'',hideKo:false,hideRo:false,onlyPlan:false,theme:''},load());
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function today(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+var units=$$('details.unit').map(function(d){return{id:d.id,level:+d.dataset.level,title:d.dataset.title,el:d,words:$$('table.vocab tbody tr',d).map(function(tr,i){var c=tr.children;return{id:d.id+'-'+i,lo:c[0].textContent.trim(),ro:c[1].textContent.trim(),ko:c[2].textContent.trim(),unit:d.id,level:+d.dataset.level}})}});
+var byId={};units.forEach(function(u){byId[u.id]=u});
+var allWords=[].concat.apply([],units.map(function(u){return u.words}));
+if(!S.plan||!S.plan.length)S.plan=units.map(function(u){return u.id});
+units.forEach(function(u){if(S.plan.indexOf(u.id)<0)S.plan.push(u.id)});
+S.plan=S.plan.filter(function(id){return byId[id]});
+var PARTS=['conv','gram','voc'];
+function inPlan(id){return S.off.indexOf(id)<0}
+function unitDone(id){return PARTS.filter(function(p){return S.done[id+'-'+p]}).length}
+function gain(n){var t=today();S.xp+=n;S.xpDay[t]=(S.xpDay[t]||0)+n;if(S.days.indexOf(t)<0)S.days.push(t);var keys=Object.keys(S.xpDay).sort();while(keys.length>14){delete S.xpDay[keys.shift()]}persist();renderDash()}
+function streak(){var set={};S.days.forEach(function(d){set[d]=1});var d=new Date(),n=0;if(!set[today()])d.setDate(d.getDate()-1);while(true){var k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);if(set[k]){n++;d.setDate(d.getDate()-1)}else break}return n}
+
+/* theme */
+function applyTheme(){if(S.theme)document.documentElement.setAttribute('data-theme',S.theme);else document.documentElement.removeAttribute('data-theme')}
+applyTheme();
+$('#themeBtn').addEventListener('click',function(){var dark=S.theme?S.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;S.theme=dark?'light':'dark';applyTheme();persist()});
+
+/* checkboxes */
+$$('input[data-k]').forEach(function(cb){var k=cb.dataset.k;cb.checked=!!S.done[k];cb.addEventListener('change',function(){if(cb.checked){S.done[k]=1;gain(10)}else{delete S.done[k];persist();renderDash()}renderUnits();renderPlan()})});
+function renderUnits(){units.forEach(function(u){var n=unitDone(u.id),el=$('[data-ustat="'+u.id+'"]');if(el){el.textContent=n===3?'완료 ✓':n+'/3';el.classList.toggle('ok',n===3)}u.el.style.display=(S.onlyPlan&&!inPlan(u.id))?'none':''})}
+
+/* dashboard */
+function renderDash(){
+$('#sStreak').textContent=streak()+'일';$('#sXp').textContent=S.xp.toLocaleString();
+var m=allWords.filter(function(w){return S.srs[w.id]&&S.srs[w.id].b>=4}).length;$('#sWords').textContent=m+' / '+allWords.length;
+var pl=S.plan.filter(inPlan),tot=pl.length*3,dn=pl.reduce(function(a,id){return a+unitDone(id)},0);$('#sDone').textContent=(tot?Math.round(dn/tot*100):0)+'%';
+var tx=S.xpDay[today()]||0;$('#goalTxt').textContent=tx+' / '+S.goalXp+' XP'+(tx>=S.goalXp?' · 오늘 목표 달성!':'');$('#goalBar').style.width=Math.min(100,tx/S.goalXp*100)+'%';
+[1,2,3].forEach(function(l){var us=units.filter(function(u){return u.level===l}),t=us.length*3,d=us.reduce(function(a,u){return a+unitDone(u.id)},0),p=t?Math.round(d/t*100):0;$('#p'+l).style.width=p+'%';$('#p'+l+'t').textContent=p+'%'});
+var nx=nextUnit();$('#nextTxt').textContent=nx?'다음: '+(nx.id==='u0'?'발음편':'유닛 '+nx.id.slice(1))+' · '+nx.title:'계획한 유닛을 모두 끝냈어요. 복습 센터에서 단어를 다져 보세요.';
+renderEta();renderBoxes();
+}
+function nextUnit(){for(var i=0;i<S.plan.length;i++){var id=S.plan[i];if(inPlan(id)&&unitDone(id)<3)return byId[id]}return null}
+$('#nextBtn').addEventListener('click',function(){var u=nextUnit();if(!u){location.hash='#practice';return}u.el.open=true;u.el.scrollIntoView({behavior:'smooth',block:'start'})});
+var gx=$('#goalXp');gx.value=String(S.goalXp);gx.addEventListener('change',function(){S.goalXp=+gx.value;persist();renderDash()});
+
+/* plan */
+var PRESETS={full:['u0','u1','u2','u3','u4','u5','u6','u7','u8','u9','u10','u11','u12'],travel:['u1','u2','u3','u5','u7','u12','u0'],work:['u0','u1','u4','u6','u8','u9','u10','u11'],speak:['u1','u3','u2','u4','u5','u6','u8','u12']};
+$$('[data-preset]').forEach(function(b){b.addEventListener('click',function(){var p=PRESETS[b.dataset.preset];S.plan=p.concat(units.map(function(u){return u.id}).filter(function(id){return p.indexOf(id)<0}));S.off=units.map(function(u){return u.id}).filter(function(id){return p.indexOf(id)<0});persist();renderPlan();renderUnits();renderDash()})});
+function renderPlan(){
+var ul=$('#planList');ul.innerHTML='';var order=S.plan.filter(inPlan).concat(S.plan.filter(function(id){return !inPlan(id)}));var n=0;
+order.forEach(function(id){var u=byId[id],on=inPlan(id),d=unitDone(id);if(on)n++;var li=document.createElement('li');if(!on)li.className='off';
+li.innerHTML='<input type="checkbox" '+(on?'checked':'')+' aria-label="계획에 포함"><span class="num '+(d===3?'ok':'')+'">'+(on?(d===3?'✓':n):'–')+'</span><span class="t"><a href="#'+id+'">'+u.title+'</a><br><span class="small muted"><span class="tag t'+u.level+'">'+['발음','초급','중급','고급'][u.level]+'</span> '+d+'/3 파트</span></span><button class="btn ghost sm" type="button" aria-label="위로">↑</button><button class="btn ghost sm" type="button" aria-label="아래로">↓</button>';
+var bs=li.querySelectorAll('button');li.querySelector('input').addEventListener('change',function(e){if(e.target.checked)S.off=S.off.filter(function(x){return x!==id});else S.off.push(id);persist();renderPlan();renderUnits();renderDash()});
+bs[0].disabled=!on;bs[1].disabled=!on;
+bs[0].addEventListener('click',function(){move(id,-1)});bs[1].addEventListener('click',function(){move(id,1)});
+li.querySelector('a').addEventListener('click',function(){u.el.open=true});ul.appendChild(li)});
+}
+function move(id,dir){var act=S.plan.filter(inPlan),i=act.indexOf(id),j=i+dir;if(j<0||j>=act.length)return;var t=act[i];act[i]=act[j];act[j]=t;S.plan=act.concat(S.plan.filter(function(x){return !inPlan(x)}));persist();renderPlan();renderDash()}
+var mp=$('#minPerDay'),dw=$('#daysPerWeek'),td=$('#targetDate');mp.value=String(S.min);dw.value=String(S.dpw);td.value=S.target||'';
+mp.addEventListener('change',function(){S.min=+mp.value;persist();renderEta()});dw.addEventListener('change',function(){S.dpw=+dw.value;persist();renderEta()});td.addEventListener('change',function(){S.target=td.value;persist();renderEta()});
+function fmt(d){return d.getFullYear()+'년 '+(d.getMonth()+1)+'월 '+d.getDate()+'일'}
+function renderEta(){
+var pl=S.plan.filter(inPlan),left=pl.reduce(function(a,id){return a+(3-unitDone(id))},0),mins=left*15,perWeek=S.min*S.dpw;
+var h='<b>남은 학습</b> '+pl.length+'개 유닛 중 '+left+'개 파트 (약 '+Math.ceil(mins/60)+'시간)';
+if(left===0){$('#eta').innerHTML=h+'<br>계획한 범위를 모두 마쳤어요. 고급 유닛을 추가하거나 복습에 집중해 보세요.';return}
+var days=Math.ceil(mins/perWeek*7),end=new Date();end.setDate(end.getDate()+days);
+h+='<br><b>지금 페이스</b> 주 '+S.dpw+'일 × '+S.min+'분이면 <b>'+fmt(end)+'</b>쯤 완료해요.';
+if(S.target){var tg=new Date(S.target+'T00:00:00'),dd=Math.ceil((tg-new Date())/864e5);if(dd>0){var need=Math.ceil(mins/(dd/7*S.dpw));h+='<br><b>목표일</b> '+fmt(tg)+'까지 끝내려면 학습일마다 약 <b>'+need+'분</b>이 필요해요'+(need<=S.min?' (현재 페이스로 충분해요).':'.')}else h+='<br>목표일이 지났어요. 새 날짜를 골라 주세요.'}
+$('#eta').innerHTML=h}
+
+/* display toggles */
+function bindToggle(id,key,cls){var el=$('#'+id);el.checked=!!S[key];var f=function(){if(cls)document.body.classList.toggle(cls,!!S[key]);renderUnits()};f();el.addEventListener('change',function(){S[key]=el.checked;persist();f()})}
+bindToggle('hideKo','hideKo','hide-ko');bindToggle('hideRo','hideRo','hide-ro');bindToggle('onlyPlan','onlyPlan',null);
+$$('.dlg .ko').forEach(function(p){p.addEventListener('click',function(){p.classList.toggle('show')})});
+
+/* speech */
+var loVoice=null;
+function findVoice(){if(!('speechSynthesis' in window))return;var vs=speechSynthesis.getVoices();loVoice=vs.filter(function(v){return /^lo/i.test(v.lang)})[0]||null;if(loVoice&&!document.querySelector('.say'))addSay()}
+function speak(t){if(!loVoice)return;var u=new SpeechSynthesisUtterance(t);u.voice=loVoice;u.lang=loVoice.lang;u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}
+function addSay(){$$('table.vocab td:first-child, .dlg .lo').forEach(function(el){var b=document.createElement('button');b.type='button';b.className='say';b.textContent='🔊';b.setAttribute('aria-label','듣기');b.addEventListener('click',function(e){e.stopPropagation();speak(el.firstChild.textContent)});el.appendChild(b)})}
+if('speechSynthesis' in window){findVoice();speechSynthesis.onvoiceschanged=findVoice}
+
+/* SRS */
+var IV=[0,1,3,7,16,35],DAY=864e5;
+function scopeWords(){var s=$('#scope').value;if(s==='all')return allWords;if(s==='due'){var now=Date.now();return allWords.filter(function(w){return S.srs[w.id]&&S.srs[w.id].due<=now})}if(s[0]==='l'){var l=+s[1];return allWords.filter(function(w){return w.level===l})}var p=S.plan.filter(inPlan);return allWords.filter(function(w){return p.indexOf(w.unit)>=0})}
+var queue=[],cur=null,flipped=false;
+function buildQueue(){var ws=scopeWords(),now=Date.now();var due=ws.filter(function(w){return S.srs[w.id]&&S.srs[w.id].due<=now}).sort(function(a,b){return S.srs[a.id].due-S.srs[b.id].due});var p=S.plan.filter(inPlan);var fresh=ws.filter(function(w){return !S.srs[w.id]}).sort(function(a,b){return p.indexOf(a.unit)-p.indexOf(b.unit)}).slice(0,10);queue=due.concat(fresh);nextCard()}
+function nextCard(){flipped=false;$('#fcBack').hidden=true;$('#fcGrade').hidden=true;$('#fcHint').hidden=false;cur=queue.shift()||null;var rev=$('#fcRev').checked;
+if(!cur){$('#fcFront').textContent='🎉';$('#fcFront').classList.remove('lo');$('#fcHint').textContent='지금 복습할 카드를 모두 끝냈어요. 범위를 바꾸거나 나중에 다시 오세요.';$('#fcInfo').textContent='남은 카드 0장';return}
+$('#fcHint').textContent='탭해서 뜻 확인';$('#fcFront').textContent=rev?cur.ko:cur.lo;$('#fcFront').classList.toggle('lo',!rev);$('#fcFront').style.fontSize=rev?'28px':'';
+$('#fcRo').textContent=cur.ro;$('#fcKo').textContent=rev?cur.lo:cur.ko;$('#fcKo').className=rev?'lo':'';$('#fcKo').style.fontSize=rev?'34px':'18px';
+var st=S.srs[cur.id];$('#fcInfo').textContent='남은 카드 '+(queue.length+1)+'장 · '+(st?'숙련 '+st.b+'단계':'새 단어')+' · '+(cur.unit==='u0'?'발음편':'유닛 '+cur.unit.slice(1))}
+$('#fcCard').addEventListener('click',function(){if(!cur||flipped)return;flipped=true;$('#fcBack').hidden=false;$('#fcGrade').hidden=false;$('#fcHint').hidden=true;if(!$('#fcRev').checked)speak(cur.lo)});
+$$('#fcGrade button').forEach(function(b){b.addEventListener('click',function(){if(!cur)return;var g=+b.dataset.g,st=S.srs[cur.id]||{b:0,due:0},now=Date.now();
+if(g===0){st.b=1;st.due=now+60e3;queue.splice(Math.min(3,queue.length),0,cur)}else if(g===1){st.b=Math.max(1,st.b);st.due=now+Math.max(.25,IV[st.b]/2)*DAY}else{st.b=Math.min(5,st.b+(g===3?2:1));st.due=now+IV[st.b]*DAY}
+S.srs[cur.id]=st;gain(2);nextCard()})});
+$('#fcRev').addEventListener('change',buildQueue);$('#scope').addEventListener('change',function(){buildQueue();$('#qBox').innerHTML='<p class="muted">범위가 바뀌었어요. 새 퀴즈를 눌러 시작하세요.</p>'});
+
+/* quiz */
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+var Q=null;
+$('#qStart').addEventListener('click',function(){var ws=scopeWords();if(ws.length<4){$('#qBox').innerHTML='<p class="muted">이 범위에는 단어가 4개 미만이에요. 범위를 넓혀 주세요.</p>';return}Q={items:shuffle(ws).slice(0,10),i:0,score:0,dir:$('#qDir').value,pool:ws.length>=8?ws:allWords};showQ()});
+function showQ(){var it=Q.items[Q.i];if(!it){var xp=Q.score*3;gain(xp);$('#qBox').innerHTML='<div style="text-align:center;padding:20px 0"><div style="font-size:44px;font-weight:800">'+Q.score+' / '+Q.items.length+'</div><p class="muted">'+(Q.score===Q.items.length?'완벽해요!':Q.score>=Q.items.length*.7?'잘했어요. 틀린 단어는 플래시카드로 다시 나와요.':'괜찮아요. 틀린 단어를 플래시카드로 복습해 보세요.')+' +'+xp+' XP</p></div>';return}
+var others=shuffle(Q.pool.filter(function(w){return w.id!==it.id&&w.ko!==it.ko})).slice(0,3),opts=shuffle(others.concat([it])),lo=Q.dir==='lo';
+var h='<p class="small muted" style="margin:0">'+(Q.i+1)+' / '+Q.items.length+' · '+(lo?'뜻을 고르세요':'라오어를 고르세요')+'</p><div style="font-size:'+(lo?'40px':'24px')+';margin-top:6px" class="'+(lo?'lo':'')+'">'+(lo?it.lo:it.ko)+'</div><div class="opts">';
+opts.forEach(function(o,k){h+='<button type="button" data-k="'+k+'" class="'+(lo?'':'lo')+'" style="'+(lo?'':'font-size:22px')+'">'+(lo?o.ko:o.lo)+'</button>'});
+$('#qBox').innerHTML=h+'</div><p class="small" id="qFb" style="min-height:1.6em;margin-top:10px"></p>';
+$$('#qBox .opts button').forEach(function(b){b.addEventListener('click',function(){if(Q.locked)return;Q.locked=true;var o=opts[+b.dataset.k],ok=o.id===it.id;
+$$('#qBox .opts button').forEach(function(x){if(opts[+x.dataset.k].id===it.id)x.classList.add('right')});if(!ok){b.classList.add('wrong');var st=S.srs[it.id]||{b:0,due:0};st.b=1;st.due=Date.now();S.srs[it.id]=st;persist()}else Q.score++;
+$('#qFb').innerHTML=(ok?'정답! ':'오답 · ')+'<span class="lo">'+it.lo+'</span> <i style="color:var(--gold)">'+it.ro+'</i> = '+it.ko;
+setTimeout(function(){Q.locked=false;Q.i++;showQ()},ok?900:2000)})})}
+
+/* tabs & boxes */
+$$('.tabs button').forEach(function(b){b.addEventListener('click',function(){$$('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});$$('.pane').forEach(function(p){p.classList.toggle('on',p.dataset.pane===b.dataset.tab)})})});
+function renderBoxes(){var c=[0,0,0,0,0,0];allWords.forEach(function(w){var s=S.srs[w.id];c[s?s.b:0]++});$('#boxes').innerHTML=c.map(function(n,i){return '<div><b>'+n+'</b>'+i+'단계</div>'}).join('')}
+
+/* backup */
+$('#bkMake').addEventListener('click',function(){try{$('#backup').value=btoa(unescape(encodeURIComponent(JSON.stringify(S))));$('#backup').select();$('#bkMsg').textContent='코드를 만들었어요. 복사해서 보관하세요.'}catch(e){$('#bkMsg').textContent='코드를 만들지 못했어요.'}});
+$('#bkLoad').addEventListener('click',function(){try{var o=JSON.parse(decodeURIComponent(escape(atob($('#backup').value.trim()))));if(!o||typeof o!=='object'||!o.plan)throw 0;S=Object.assign(S,o);persist();location.reload()}catch(e){$('#bkMsg').textContent='코드를 읽지 못했어요. 전체를 정확히 붙여 넣었는지 확인해 주세요.'}});
+$('#bkReset').addEventListener('click',function(){if(!confirm('모든 진도와 복습 기록을 지울까요? 되돌릴 수 없어요.'))return;try{localStorage.removeItem(LS)}catch(e){}mem=null;location.reload()});
+
+renderUnits();renderPlan();renderDash();buildQueue();
+})();
+</script>
+<script src="inapp.js"></script>
+</body>
+</html>

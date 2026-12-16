@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라오 패스</title>
+<meta name="claude:search" content="라오스어(라오어)를 발음부터 기초, 중급, 고급, 심화까지 단계별로 배우는 학습 앱. 지금 단계와 다음 유닛을 보여 주고, 코스, 완성 학습, 종합 연습, 레벨 테스트를 앱 안에서 바로 열어요. 진도는 기기 사이에 이어지고 홈 화면 복습 위젯에도 반영돼요.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#101512);--card:light-dark(#fff,#18201b);--card2:light-dark(#eef3ef,#1f2a23);--ink:light-dark(#16201a,#e9efe9);--muted:light-dark(#5d6a61,#a3b1a7);--line:light-dark(#dfe5df,#2a352e);--deep:#0b3b2a;--acc:light-dark(#15803d,#4ade80);--acc-ink:light-dark(#fff,#062a14);--gold:light-dark(#a8691a,#f0b44c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.lo{font-family:"Noto Sans Lao","Noto Sans Lao UI","Phetsarath OT","Saysettha OT","Lao UI",sans-serif}
+button,a.btn{font:inherit;cursor:pointer}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--deep);color:#fff;min-height:52px}
+.bar .brand{font-weight:700;font-size:17px;margin-inline-end:auto;display:flex;align-items:baseline;gap:8px}
+.bar .brand .lo{font-size:15px;opacity:.8;font-weight:500}
+.bar button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+.bar button:focus-visible,.go:focus-visible,.list button:focus-visible{outline:3px solid #f0b44c;outline-offset:2px}
+#sync{font-size:12px;opacity:.85;white-space:nowrap}
+main{max-width:1040px;margin:0 auto;padding:0 16px 48px}
+.hero{background:var(--deep);color:#fff;margin:0 -16px;padding:28px 20px 30px;display:grid;gap:18px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero small{display:block;opacity:.8;font-size:15px}
+.hero h1{margin:4px 0 6px;font-size:clamp(34px,7vw,52px);line-height:1.05}
+.hero .next{margin:0 0 16px;opacity:.92}
+.track{height:10px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden;margin:4px 0 6px}
+.track i{display:block;height:100%;background:#f0b44c;border-radius:99px}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#f0b44c;color:#2a1a02;border:0;border-radius:999px;padding:12px 22px;min-height:48px;font-weight:700;font-size:17px}
+.letters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.letters div{background:rgba(255,255,255,.1);border-radius:14px;padding:10px 6px;text-align:center}
+.letters .lo{font-size:34px;line-height:1.3;display:block}
+.letters span{font-size:13px;opacity:.85}
+.path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:22px 0 8px}
+.path button{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 4px;min-height:64px;font-size:14px;display:grid;gap:2px;justify-items:center}
+.path button b{font-size:16px}
+.path button.done{border-color:var(--acc);color:var(--acc)}
+.path button.cur{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.path button.sel{outline:3px solid var(--gold);outline-offset:2px}
+h2{font-size:20px;margin:26px 0 10px}
+.list{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.list button{text-align:start;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:64px;display:grid;gap:2px}
+.list button b{font-size:16px}.list button span{font-size:14px;color:var(--muted)}
+.note{background:var(--card2);border-radius:16px;padding:16px 18px;margin-top:10px}
+.note p{margin:6px 0}.note ol{margin:6px 0;padding-inline-start:20px}
+#view{position:fixed;inset:52px 0 0 0;display:none;background:var(--bg)}
+#view iframe{width:100%;height:100%;border:0;display:block}
+body.reading #view{display:block}body.reading main{display:none}
+textarea{width:100%;min-height:96px;font:13px/1.4 ui-monospace,monospace;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.row button{background:var(--acc);color:var(--acc-ink);border:0;border-radius:999px;padding:10px 16px;min-height:44px;font-weight:700}
+.row button.ghost{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+.row button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#bkMsg{min-height:1.4em;margin:4px 0 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="bar">
+<span class="brand">라오 패스 <span class="lo">ພາສາລາວ</span></span>
+<span id="sync">진도 불러오는 중</span>
+<button type="button" id="homeBtn" hidden>홈</button>
+</header>
+
+<main>
+<section class="hero">
+<div>
+<small>지금 단계</small>
+<h1 id="stageName">발음</h1>
+<div class="track"><i id="stageBar" style="width:0%"></i></div>
+<p class="next" id="nextTxt">다음: 발음편 · 발음과 라오 문자</p>
+<button type="button" class="go" id="goBtn">이어서 학습</button>
+</div>
+<div>
+<div class="letters" id="peek"></div>
+</div>
+</section>
+
+<div class="path" id="path"></div>
+<h2 id="listTitle">발음 단계</h2>
+<div class="list" id="list"></div>
+
+<h2>진도와 위젯</h2>
+<div class="note">
+<p>여기서 공부한 진도는 이 앱에 저장돼서 휴대폰과 컴퓨터 어디서 열어도 이어져요. 홈 화면 복습 위젯은 매일 아침 이 진도를 읽어 지금 단계에 맞는 단어로 바뀌어요.</p>
+<p id="syncNote" class="small"></p>
+</div>
+
+<h2>예전 페이지의 진도 옮기기</h2>
+<div class="note">
+<p>따로 쓰던 학습 페이지의 기록은 그 페이지가 열린 브라우저에만 있어서, 한 번만 옮겨 주면 돼요.</p>
+<ol>
+<li>예전 페이지를 열고 아래쪽 <b>진도 백업</b>에서 <b>백업 코드 만들기</b>를 눌러 코드를 복사해요.</li>
+<li>이 앱에서 같은 화면을 열고, 같은 칸에 코드를 붙여 넣은 뒤 <b>코드로 불러오기</b>를 눌러요.</li>
+</ol>
+<p>종합 연습과 레벨 테스트는 한 단계의 기록을 함께 보관해요. 두 페이지 모두 기록이 있다면 더 중요한 쪽 하나를 옮겨 주세요. 예전 페이지의 기록은 그대로 남아 있어요.</p>
+</div>
+
+<h2>전체 진도 코드</h2>
+<div class="note">
+<p>모든 화면의 진도를 코드 하나에 담아요. 오프라인 파일이나 설치용 앱과 진도를 한 번에 주고받을 때 써요.</p>
+<textarea id="bk" aria-label="전체 진도 코드" placeholder="여기에 코드가 나와요. 불러올 때는 코드를 붙여 넣어요."></textarea>
+<div class="row"><button type="button" id="bkMake">전체 진도 코드 만들기</button><button type="button" class="ghost" id="bkCopy">복사</button><button type="button" class="ghost" id="bkLoad">코드로 불러오기</button></div>
+<p id="bkMsg" role="status"></p>
+<p>불러오면 이 앱의 진도가 코드에 담긴 진도로 바뀌고, 다른 기기와 복습 위젯에도 이어져요.</p>
+</div>
+</main>
+
+<section id="view"><iframe id="frame" title="학습 화면"></iframe></section>
+
+<script>
+{
+const STAGES=[
+ {n:'발음',sub:'문자·성조',units:['u0'],screens:[['base-u0','발음편','자음 3계열 · 성조 · 모음 길이']]},
+ {n:'기초',sub:'유닛 1–4',units:['u1','u2','u3','u4'],test:'laoPath.basic.bank.v1',screens:[['base-u1','기초 코스 유닛 1–4','인사 · 숫자 · 식당 · 가족'],['b-study','기초 완성','문자 27자 · 8개 유닛'],['b-prac','기초 종합 연습','영역별 문제 은행'],['b-test','기초 레벨 테스트','40문항 · 85점이면 다음 단계']]},
+ {n:'중급',sub:'유닛 5–8',units:['u5','u6','u7','u8'],test:'laoPath.inter.bank.v1',screens:[['base-u5','기초 코스 유닛 5–8','길 찾기 · 시제 · 병원 · 의견'],['i-study','중급 완성','중급 유닛 학습'],['i-prac','중급 종합 연습','영역별 문제 은행'],['i-test','중급 레벨 테스트','85점이면 다음 단계']]},
+ {n:'고급',sub:'유닛 9–12',units:['u9','u10','u11','u12'],test:'laoPath.adv.bank.v1',screens:[['base-u9','기초 코스 유닛 9–12','경어 · 복문 · 업무 · 관용 표현'],['a-study','고급 완성','고급 유닛 학습'],['a-prac','고급 종합 연습','영역별 문제 은행'],['a-test','고급 레벨 테스트','85점이면 심화로']]},
+ {n:'심화',sub:'읽기·뉘앙스',units:[],screens:[['deep','심화 과정','성조 규칙 · 독해 · 조어법 · 작문']]}
+];
+const UNIT_T={u0:'발음과 라오 문자',u1:'인사와 자기소개',u2:'숫자와 시장에서',u3:'식당에서 주문하기',u4:'가족과 사람',u5:'길 찾기와 교통',u6:'시제와 하루 일과',u7:'병원과 건강',u8:'감정과 의견 말하기',u9:'경어와 격식체',u10:'복문과 접속 표현',u11:'업무와 뉴스 어휘',u12:'관용 표현과 문화'};
+const DEEP_T={d1:'성조 규칙 완전 정복',d2:'문말 조사와 뉘앙스',d3:'공문과 안내문 읽기',d4:'뉴스 기사 읽기',d5:'민담 읽기: 씨앙미앙',d6:'조어법으로 어휘 늘리기',d7:'마음(ໃຈ) 표현 총정리',d8:'롤플레이와 작문'};
+const BASE_ORDER=Object.keys(UNIT_T),DEEP_ORDER=Object.keys(DEEP_T);
+const LEVEL={};STAGES.forEach((s,i)=>s.units.forEach(u=>LEVEL[u]=i));
+const KEYS=['laoPath.v1','laoPathDeep.v1','laoPath.basicPlus.v1','laoPath.basic.bank.v1','laoPath.inter.v1','laoPath.inter.bank.v1','laoPath.adv.v1','laoPath.adv.bank.v1'];
+const $=s=>document.querySelector(s);
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+const json=(s,d)=>{try{const o=s?JSON.parse(s):null;return o&&typeof o==='object'?o:d}catch(e){return d}};
+const hash=s=>{let h=5381;for(let i=0;i<s.length;i++)h=(h*33+s.charCodeAt(i))|0;return h+':'+s.length};
+const meta=json(ls.get('laoApp.sync'),{});
+const saveMeta=()=>ls.set('laoApp.sync',JSON.stringify(meta));
+
+/* ---------- 진도 계산 ---------- */
+function progress(){
+ const B=json(ls.get('laoPath.v1'),{}),D=json(ls.get('laoPathDeep.v1'),{});
+ const bd=B.done||{},dd=D.done||{},off=B.off||[];
+ const uDone=id=>['conv','gram','voc'].filter(p=>bd[id+'-'+p]).length;
+ const dDone=id=>['a','b','c'].filter(p=>dd[id+'-'+p]).length;
+ const plan=(Array.isArray(B.plan)&&B.plan.length?B.plan:BASE_ORDER).filter(id=>UNIT_T[id]&&off.indexOf(id)<0);
+ const nextU=plan.find(id=>uDone(id)<3)||null;
+ const passed=i=>{const t=STAGES[i].test;const h=t&&json(ls.get(t),{}).hist;return Array.isArray(h)&&h.some(x=>x&&x.p>=85)};
+ let cur=nextU?LEVEL[nextU]:4;
+ while(cur>=1&&cur<=3&&passed(cur))cur++;
+ let pct,next,target;
+ if(cur<4){const us=STAGES[cur].units,tot=us.length*3,dn=us.reduce((a,u)=>a+uDone(u),0);pct=tot?Math.round(dn/tot*100):0;
+  const u=(nextU&&LEVEL[nextU]===cur)?nextU:(us.find(x=>uDone(x)<3)||us[0]);
+  next=(u==='u0'?'발음편':'유닛 '+u.slice(1))+' · '+UNIT_T[u];target='base-'+u;
+ }else{const dp=(Array.isArray(D.plan)&&D.plan.length?D.plan:DEEP_ORDER).filter(id=>DEEP_T[id]);const tot=dp.length*3,dn=dp.reduce((a,u)=>a+dDone(u),0);pct=tot?Math.round(dn/tot*100):0;
+  const u=dp.find(x=>dDone(x)<3);next=u?'심화 '+u.slice(1)+' · '+DEEP_T[u]:'심화 과정 복습';target='deep'}
+ const days=new Set();KEYS.forEach(k=>{const d=json(ls.get(k),{}).days;if(Array.isArray(d))d.forEach(x=>days.add(x))});
+ const dk=d=>d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+ let streak=0;const d=new Date();if(!days.has(dk(d)))d.setDate(d.getDate()-1);while(days.has(dk(d))){streak++;d.setDate(d.getDate()-1)}
+ return {cur,pct,next,target,streak,uDone,B,D};
+}
+
+/* ---------- 위젯용 복습 카드 ---------- */
+let VOCAB=null;
+fetch('vocab.json').then(r=>r.json()).then(v=>{VOCAB=v;render();queueWidget()}).catch(()=>{});
+function reviewSet(p){
+ if(!VOCAB)return null;
+ const stores={};KEYS.forEach(k=>stores[k]=json(ls.get(k),{}).srs||{});
+ const st=w=>w.k?stores[w.k][w.k==='laoPath.v1'||w.k==='laoPathDeep.v1'?w.id:w.lo]:null;
+ const now=Date.now(),seen=new Set(),out=[];
+ const add=(w,tag)=>{if(out.length>=12||seen.has(w.lo))return;seen.add(w.lo);out.push({lo:w.lo,ro:w.ro,ko:w.ko,tag})};
+ const due=VOCAB.filter(w=>{const s=st(w);return s&&s.due<=now}).sort((a,b)=>st(a).due-st(b).due);
+ due.forEach(w=>add(w,'다시 볼 단어'));
+ const nu=p.target.startsWith('base-')?p.target.slice(5):null;
+ const pool=VOCAB.filter(w=>w.s===p.cur&&!(st(w)&&st(w).b>=4));
+ pool.filter(w=>w.u===nu).concat(pool).forEach(w=>add(w,w.ut));
+ if(out.length<4)VOCAB.filter(w=>w.s<=p.cur).forEach(w=>add(w,w.ut));
+ return {stage:STAGES[p.cur].n,stageNo:p.cur,pct:p.pct,next:p.next,due:due.length,streak:p.streak,items:out};
+}
+
+/* ---------- 화면 ---------- */
+let sel=null;
+function render(){
+ const p=progress();if(sel===null)sel=p.cur;
+ $('#stageName').textContent=STAGES[p.cur].n;$('#stageBar').style.width=p.pct+'%';
+ $('#nextTxt').textContent='다음: '+p.next+' · 이 단계 '+p.pct+'%'+(p.streak?' · '+p.streak+'일 연속':'');
+ $('#goBtn').onclick=()=>open(p.target);
+ const r=reviewSet(p);
+ $('#peek').innerHTML='';(r?r.items.slice(0,4):[]).forEach(w=>{const d=document.createElement('div');const a=document.createElement('b');a.className='lo';a.textContent=w.lo;const b=document.createElement('span');b.textContent=w.ro;d.append(a,b);$('#peek').append(d)});
+ $('#path').innerHTML='';STAGES.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className=(i<p.cur?'done':i===p.cur?'cur':'')+(i===sel?' sel':'');
+  b.innerHTML='<b></b><span></span>';b.firstChild.textContent=(i<p.cur?'✓ ':'')+s.n;b.lastChild.textContent=i===p.cur?'지금':s.sub;b.setAttribute('aria-pressed',i===sel);b.onclick=()=>{sel=i;render()};$('#path').append(b)});
+ const s=STAGES[sel];$('#listTitle').textContent=s.n+' 단계';$('#list').innerHTML='';
+ s.screens.forEach(([id,t,sub])=>{const b=document.createElement('button');b.type='button';b.innerHTML='<b></b><span></span>';b.firstChild.textContent=t;
+  let extra=sub;if(id.startsWith('base-')){const dn=s.units.reduce((a,u)=>a+p.uDone(u),0);extra=sub+' · '+dn+'/'+s.units.length*3+' 파트'}
+  b.lastChild.textContent=extra;b.onclick=()=>open(id);$('#list').append(b)});
+ return p;
+}
+
+/* ---------- 학습 화면 열기 (앱 안의 iframe) ---------- */
+const frame=$('#frame');let showing=null;
+function fileOf(id){return id.startsWith('base-')?'base.html':id+'.html'}
+function open(id){location.hash=id}
+let synced=false;
+function route(){
+ const h=location.hash.slice(1);
+ const ok=h==='deep'||/^[abi]-(study|prac|test)$/.test(h)||/^base(-u\d+)?$/.test(h);
+ if(!ok){document.body.classList.remove('reading');$('#homeBtn').hidden=true;showing=null;frame.removeAttribute('src');render();return}
+ document.body.classList.add('reading');$('#homeBtn').hidden=false;
+ if(!synced)return;
+ const f=fileOf(h);if(showing!==h){showing=h;frame.src=f}
+}
+frame.addEventListener('load',()=>{
+ let doc=null;try{doc=frame.contentDocument}catch(e){}
+ if(!doc)return;
+ const file=(frame.contentWindow.location.pathname.split('/').pop()||'').replace('.html','');
+ if(file&&file!=='index'&&fileOf(showing||'')!==file+'.html'){showing=file;history.replaceState(null,'','#'+file)}
+ if(showing&&showing.startsWith('base-')){const el=doc.getElementById(showing.slice(5));if(el){el.open=true;setTimeout(()=>el.scrollIntoView({block:'start'}),60)}}
+ checkLocal();
+});
+window.addEventListener('hashchange',route);
+$('#homeBtn').onclick=()=>{location.hash='home'};
+
+/* ---------- 동기화: 이 앱의 저장소(db)와 기기 사이 ---------- */
+let db=null,ready=false;
+function syncDone(){if(!synced){synced=true;route()}}const chain={};
+const docId=k=>k.replace(/\./g,'_');
+function status(t){$('#sync').textContent=t;$('#syncNote').textContent=t}
+function push(k){
+ const v=ls.get(k),m=meta[k]||{};
+ if(v===null&&!m.h)return;
+ const h=v===null?null:hash(v);if(h===m.h)return;
+ chain[k]=(chain[k]||Promise.resolve()).then(async()=>{
+  const at=Date.now();await db.doc('state/'+docId(k)).set({v:v,at:at});
+  meta[k]={h:h,at:at};saveMeta();status('진도 저장됨');
+ }).catch(()=>status('저장 대기 중, 다시 시도해요'));
+}
+function checkLocal(){if(!ready)return;KEYS.forEach(push);queueWidget()}
+let wt=null;function queueWidget(){clearTimeout(wt);wt=setTimeout(writeWidget,2500)}
+async function writeWidget(){
+ if(!ready||!VOCAB)return;const r=reviewSet(progress());if(!r)return;
+ const body=JSON.stringify(r);if(meta.widget===hash(body))return;
+ try{await db.doc('widget/today').set(Object.assign({synced:new Date().toISOString()},r));meta.widget=hash(body);saveMeta()}catch(e){}
+}
+window.LaoApp={changed(){clearTimeout(window.__lt);window.__lt=setTimeout(checkLocal,700)}};
+async function startSync(){
+ const timer=setTimeout(()=>{if(!ready){status('이 기기에만 저장 중');syncDone()}},10000);
+ try{db=await claude.use('db')}catch(e){db=null}
+ if(!db){clearTimeout(timer);status('이 기기에만 저장 중');syncDone();return}
+ try{
+  const snap=await db.collection('state').get();clearTimeout(timer);
+  const docs={};snap.docs.forEach(d=>{docs[d.id]=d.data()});
+  let pulled=false;
+  KEYS.forEach(k=>{
+   const local=ls.get(k),m=meta[k]||{},d=docs[docId(k)];
+   const changed=local===null?!!m.h:hash(local)!==m.h;
+   if(changed&&(local!==null||m.h))return;
+   if(d&&typeof d.at==='number'&&d.at>(m.at||0)){
+    if(typeof d.v==='string'){ls.set(k,d.v);meta[k]={h:hash(d.v),at:d.at}}else{ls.del(k);meta[k]={h:null,at:d.at}}pulled=true}
+  });
+  saveMeta();ready=true;status('진도 동기화됨');
+  if(pulled&&showing&&frame.src)frame.contentWindow.location.reload();
+  render();checkLocal();syncDone();
+ }catch(e){clearTimeout(timer);status('이 기기에만 저장 중');syncDone()}
+}
+/* ---------- 전체 진도 코드 (오프라인 파일·설치용 앱과 같은 형식) ---------- */
+const ALL=KEYS.concat(['laoPath.series.theme']);
+const bkMsg=t=>{$('#bkMsg').textContent=t};
+$('#bkMake').onclick=()=>{
+ const keys={};ALL.forEach(k=>{const v=ls.get(k);if(v!==null)keys[k]=v});
+ if(!Object.keys(keys).length){bkMsg('아직 저장된 진도가 없어요.');return}
+ $('#bk').value='LAOPASS1:'+btoa(unescape(encodeURIComponent(JSON.stringify({app:'laopass',v:1,at:Date.now(),keys}))));
+ bkMsg('코드를 만들었어요. 복사해서 옮길 곳에 붙여 넣어요.');
+};
+$('#bkCopy').onclick=async()=>{
+ const t=$('#bk').value.trim();if(!t){bkMsg('먼저 코드를 만들어요.');return}
+ try{await navigator.clipboard.writeText(t);bkMsg('복사했어요.')}catch(e){$('#bk').select();bkMsg('코드를 길게 눌러 직접 복사해 주세요.')}
+};
+$('#bkLoad').onclick=()=>{
+ const t=$('#bk').value.trim();
+ let o=null;try{if(!t.startsWith('LAOPASS1:'))throw 0;o=JSON.parse(decodeURIComponent(escape(atob(t.slice(9)))))}catch(e){o=null}
+ if(!o||o.app!=='laopass'||!o.keys||typeof o.keys!=='object'){bkMsg('전체 진도 코드가 아니거나 일부가 빠졌어요. 화면별 백업 코드는 그 화면의 진도 백업 칸에 넣어 주세요.');return}
+ const ks=Object.keys(o.keys).filter(k=>ALL.indexOf(k)>=0&&typeof o.keys[k]==='string');
+ if(!ks.length){bkMsg('코드에 진도가 없어요.');return}
+ if(!confirm('이 앱의 진도를 코드에 담긴 진도로 바꿔요. 계속할까요?'))return;
+ ALL.forEach(k=>{if(ks.indexOf(k)>=0)ls.set(k,o.keys[k]);else ls.del(k)});
+ sel=null;render();checkLocal();bkMsg(ready?'진도를 불러왔어요. 다른 기기에도 이어져요.':'진도를 불러왔어요. 연결되면 다른 기기에도 이어져요.');
+};
+setInterval(checkLocal,5000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')checkLocal();else render()});
+route();startSync();
+}
+</script>
+</body>
+</html>

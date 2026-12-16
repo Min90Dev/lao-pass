@@ -1,0 +1,7 @@
+# 서명 키와 빌드 부산물은 올리지 않아요
+*.jks
+*.keystore
+keystore-pass.txt
+android/gen/
+android/obj/
+android/bin/

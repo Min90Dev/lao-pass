@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">라오 패스</string>
+  <string name="widget_name">라오어 복습</string>
+  <string name="widget_desc">지금 단계에 맞는 라오어 단어 카드</string>
+</resources>

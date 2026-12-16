@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라오스어 기초 완성</title>
+<meta name="claude:search" content="라오스어(라오어) 기초 단계를 끝까지 다지는 학습 페이지. 라오 문자 27자, 모음, 성조 규칙 계산기와 함께 직업·의문사·부정·시간·위치·능력·묘사 8개 유닛을 회화, 문법, 패턴 연습, 어휘, 확인 문제로 공부한다. 간격 반복 플래시카드와 진도 저장이 있는 한국어 학습자용 코스.">
+<style>:root{--lv:#15803d;--lvd:#4ade80;--h1:#0b3b2a;--h2:#15803d}
+:root{color-scheme:light dark;--bg:#f6f4ef;--surface:#fff;--surface2:#f0ede6;--ink:#1d1b26;--muted:#6b6878;--line:#e3dfd5;--accent:var(--lv);--accent-ink:#fff;--gold:#a8691a;--danger:#b91c1c;--ok:#15803d;--shadow:0 1px 2px rgba(20,18,30,.06),0 8px 24px rgba(20,18,30,.06)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121118;--surface:#1b1a23;--surface2:#24222e;--ink:#ecebf2;--muted:#a3a0b2;--line:#2f2d3a;--accent:var(--lvd);--accent-ink:#0b0b12;--gold:#f0b44c;--danger:#f87171;--ok:#4ade80;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121118;--surface:#1b1a23;--surface2:#24222e;--ink:#ecebf2;--muted:#a3a0b2;--line:#2f2d3a;--accent:var(--lvd);--accent-ink:#0b0b12;--gold:#f0b44c;--danger:#f87171;--ok:#4ade80;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.lo,[lang=lo]{font-family:"Noto Sans Lao","Noto Sans Lao UI","Phetsarath OT","Saysettha OT","Lao Sangam MN","Lao UI",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,var(--h1) 0%,var(--h2) 58%,#b7791f 150%);color:#fff;padding:36px 0 30px}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:15px;opacity:.95}.brand .lo{font-size:20px}
+.pill{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.18;margin:20px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;max-width:660px;opacity:.93}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hero .cta a{color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14)}
+.hero .cta a.main{background:#fff;color:var(--h1);font-weight:800;border-color:#fff}
+.facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;opacity:.9}
+nav.series{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav.series .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+nav.series a,nav.series span{flex:none;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;text-decoration:none;color:var(--muted);border:1px solid var(--line);white-space:nowrap}
+nav.series a:hover{color:var(--ink)}
+nav.series a.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+nav.series span{opacity:.5}
+nav.series b{flex:none;font-size:12px;color:var(--muted);align-self:center;padding:0 2px 0 8px}
+main{padding:28px 0 60px}
+section{margin:0 0 38px}
+h2{font-size:24px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.25}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:820px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.g2{grid-template-columns:minmax(0,1fr)}}
+.stat b{display:block;font-size:28px;line-height:1.1;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:10px 15px;min-height:44px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:6px 11px;min-height:36px;font-size:13px;border-radius:9px}
+.btn:disabled{opacity:.4;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+.bar{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;width:0;transition:width .4s}
+select,input[type=text],input[type=number],textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;max-width:100%}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--muted)}.small{font-size:13px}
+.ro{color:var(--gold);font-size:13.5px;font-style:italic}
+.ko{color:var(--muted);font-size:14px}
+.tabs{display:flex;gap:6px;background:var(--surface2);padding:4px;border-radius:12px;width:max-content;max-width:100%;overflow-x:auto}
+.tabs button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:14px;padding:8px 14px;border-radius:9px;cursor:pointer;white-space:nowrap;min-height:40px}
+.tabs button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.opts{display:grid;gap:8px;margin-top:14px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:12px 14px;min-height:48px;font:inherit;font-size:16px;cursor:pointer}
+.opts button.lo{font-size:20px}
+.opts button.pick{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.opts button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opts button.wrong{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent)}
+.fb{font-size:14px;margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--surface2)}
+.fb.ok{background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.fb.no{background:color-mix(in srgb,var(--danger) 10%,transparent)}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;min-height:54px;padding:8px;border-radius:12px;background:var(--surface2);margin-top:10px}
+.tiles button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;min-height:44px;font-size:20px;cursor:pointer}
+.tiles.ans{background:transparent;border:2px dashed var(--line)}
+.tip{font-size:13.5px;background:color-mix(in srgb,var(--gold) 12%,transparent);border-radius:10px;padding:10px 12px;margin-top:10px}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
+footer{padding:0 16px 40px;color:var(--muted);font-size:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.nx{text-decoration:none;color:var(--ink);display:grid;gap:4px}.nx b{color:var(--accent);font-size:16px}a{color:var(--accent)}
+.level-head{margin:26px 0 10px}.level-head h3{font-size:19px;margin:0}
+details.unit{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);margin:0 0 12px;overflow:hidden}
+details.unit>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:14px;align-items:center}
+details.unit>summary::-webkit-details-marker{display:none}
+.uno{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;flex:none;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-size:15px}
+.uinfo{flex:1}.uinfo b{display:block;font-size:16px}.uinfo span{color:var(--muted);font-size:13px}
+.ustat{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}.ustat.ok{color:var(--ok)}
+.chev{transition:transform .2s;color:var(--muted)}details[open] .chev{transform:rotate(90deg)}
+.ubody{padding:0 18px 18px;border-top:1px solid var(--line)}
+.intro{margin:14px 0 0;font-size:15px}
+.part{margin-top:20px}
+.part-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.part-h h4{margin:0;font-size:15.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.part-h h4 em{font-style:normal;font-size:11px;font-weight:800;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:1px 6px}
+.chk{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:600;background:var(--surface2);padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.chk input{accent-color:var(--accent);width:18px;height:18px}
+.scene{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+.dlg{display:grid;gap:10px}
+.line{display:flex;gap:10px;align-items:flex-start}
+.sp{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;background:var(--surface2)}
+.line.b .sp{background:var(--accent);color:var(--accent-ink)}
+.line p,.readbox p{margin:0}
+.line .lo{font-size:19px;line-height:1.55}
+body.hide-ko .dlg .ko,body.hide-ko .readbox .ko{filter:blur(5px);cursor:pointer}
+body.hide-ko .ko.show{filter:none!important}
+body.hide-ro .ro{display:none}
+.gp{background:var(--surface2);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.gp b{display:block;margin-bottom:4px}
+.gp p{margin:4px 0;font-size:15px}
+.gp ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.ex{margin-top:8px;padding-left:10px;border-left:3px solid var(--accent);display:grid;gap:6px}
+.ex .lo{font-size:18px}
+.drill{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:600px){.drill{grid-template-columns:minmax(0,1fr)}}
+.dr{text-align:left;border:1px dashed var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:10px 12px;min-height:48px;font:inherit;font-size:15px;cursor:pointer;display:grid;gap:2px}
+.dr.open{border-style:solid;border-color:var(--accent)}
+.dr .lo{font-size:19px}
+.readbox{display:grid;gap:12px;background:var(--surface2);border-radius:12px;padding:14px}
+.readbox .lo{font-size:19px}
+table.vocab{width:100%;border-collapse:collapse;font-size:14.5px}
+table.vocab th{text-align:left;font-size:12px;color:var(--muted);font-weight:700;padding:6px 8px;border-bottom:1px solid var(--line)}
+table.vocab td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.vocab td:first-child{font-size:19px;white-space:nowrap}
+table.vocab td:nth-child(2){color:var(--gold);font-style:italic;font-size:13.5px}
+.say{background:none;border:0;cursor:pointer;color:var(--accent);font-size:13px;padding:0 6px;min-height:28px}
+.unit-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chkq{background:var(--surface2);border-radius:12px;padding:12px 14px}
+.chkq .opts button{background:var(--surface)}
+.fc{min-height:220px;display:grid;place-items:center;text-align:center;cursor:pointer;user-select:none;background:var(--surface2);border-radius:14px;margin-top:10px;padding:16px}
+.fc .big{font-size:clamp(34px,8vw,54px);line-height:1.35}
+.fc .r{color:var(--gold);font-style:italic}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.grade button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 4px;min-height:48px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.grade button small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+.grade .g0{border-color:var(--danger);color:var(--danger)}
+.pane{display:none;margin-top:14px}.pane.on{display:block}
+.boxes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:10px}
+.boxes div{background:var(--surface2);border-radius:10px;padding:8px 4px;text-align:center;font-size:12px}
+.boxes b{display:block;font-size:18px}
+.chart{width:100%;border-collapse:collapse;font-size:14px}
+.chart th,.chart td{border:1px solid var(--line);padding:7px 8px;text-align:center;vertical-align:middle}
+.chart th{background:var(--surface2);font-size:12.5px}
+.chart td .lo{font-size:22px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+.cg{border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;background:var(--surface)}
+.cg .lo{display:block;font-size:30px;line-height:1.3}
+.cg small{display:block;font-size:12px;color:var(--muted)}
+.cg.h{border-top:4px solid #c2410c}.cg.m{border-top:4px solid #0f766e}.cg.l{border-top:4px solid #1d4ed8}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:6px 0 10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.calc{display:grid;gap:10px;background:var(--surface2);border-radius:12px;padding:14px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 12px;min-height:44px;font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.calc .out{font-size:20px;font-weight:800}
+.contour{display:block;width:100%;max-width:220px;height:60px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="top"><div class="brand"><span class="lo">ພາສາລາວ ພື້ນຖານ</span> · Lao Path 기초 완성</div><button id="themeBtn" class="pill" type="button">화면 테마</button></div>
+<h1>기초 완성<br>문자부터 생활 문장까지 끝까지 다지기</h1>
+<p>기초 코스(유닛 0–4)에서 배운 인사·숫자·주문·가족 위에, 기초 단계에 꼭 필요한 나머지를 8개 유닛으로 채웠어요. 문자와 성조를 규칙으로 읽고, 질문하고 대답하고, 시간과 위치를 말하는 데까지 갑니다.</p>
+<div class="cta"><a class="main" href="#course">유닛 시작하기</a><a href="#goal-list">기초 완성 기준</a><a href="#review">복습 센터</a><a href="b-prac.html">종합 연습 →</a></div>
+<div class="facts"><span>● 8유닛 · 40파트</span><span>● 어휘 116개</span><span>● 성조 계산기</span><span>● 확인 문제 41개</span></div>
+</div></header>
+<nav class="series" aria-label="라오어 시리즈"><div class="wrap"><a href="base.html">기초 코스</a><b>기초</b><a class="on" aria-current="page" href="#">완성</a><a href="b-prac.html">연습</a><a href="b-test.html">레벨 테스트</a><b>중급</b><a href="i-study.html">완성</a><a href="i-prac.html">연습</a><a href="i-test.html">레벨 테스트</a><b>고급</b><a href="a-study.html">완성</a><a href="a-prac.html">연습</a><a href="a-test.html">레벨 테스트</a><b>더 깊이</b><a href="deep.html">심화 과정</a></div></nav>
+<main class="wrap">
+<section id="dash">
+<h2>오늘의 학습</h2>
+<p class="sub">진도·연속 학습일·단어 숙련도가 이 브라우저에 저장돼요. 다른 기기로 옮길 땐 맨 아래 백업 코드를 쓰세요.</p>
+<div class="grid g4">
+<div class="card stat"><b id="sStreak">0일</b><span>연속 학습</span></div>
+<div class="card stat"><b id="sXp">0</b><span>이 페이지 XP</span></div>
+<div class="card stat"><b id="sDone">0%</b><span>파트 완료율</span></div>
+<div class="card stat"><b id="sWords">0 / 0</b><span>익힌 단어 (숙련 4단계+)</span></div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="bar"><i id="pBar"></i></div>
+<div class="row" style="justify-content:space-between;margin-top:14px">
+<div><b>오늘 목표</b> <span class="muted small" id="goalTxt">0 / 30 XP</span></div>
+<label class="row small">하루 목표 <select id="goal"><option value="15">15 XP</option><option value="30">30 XP</option><option value="60">60 XP</option><option value="100">100 XP</option></select></label>
+</div>
+<div class="bar" style="margin-top:8px"><i id="goalBar" style="background:var(--gold)"></i></div>
+<div class="row" style="margin-top:14px"><button class="btn" id="nextBtn" type="button">다음 학습 이어가기</button><span class="muted small" id="nextTxt"></span></div>
+<div class="row small" style="margin-top:12px;gap:18px">
+<label class="row" style="gap:6px"><input type="checkbox" id="hideKo"> 번역 가리기 (탭하면 보임)</label>
+<label class="row" style="gap:6px"><input type="checkbox" id="hideRo"> 로마자 가리기</label>
+</div>
+<p class="note" id="voiceNote">이 기기에 라오어 음성이 없으면 듣기 버튼은 나타나지 않아요. 대화문은 원어민 영상으로 따라 읽기를 권해요.</p>
+</div>
+</section>
+<section id="goal-list"><h2>기초 완성 기준</h2><p class="sub">아래를 모두 할 수 있으면 기초 단계를 마친 거예요. 기초 코스와 이 페이지를 합친 범위입니다.</p><div class="grid g2"><div class="card"><b>읽고 쓰기</b><ul class="small" style="margin:6px 0 0;padding-left:18px"><li>자음 27자를 읽고 고·중·저 계열을 구분한다</li><li>모음 짝과 받침 8개를 알고 생음절·사음절을 가른다</li><li>규칙표로 처음 보는 단어의 성조를 판단한다</li></ul></div><div class="card"><b>말하기</b><ul class="small" style="margin:6px 0 0;padding-left:18px"><li>인사, 자기소개(이름·나라·직업·나이)를 한다</li><li>의문사로 묻고, 질문 모양에 맞게 대답한다</li><li>시각·요일·날짜·위치를 말하고 묻는다</li><li>주문·흥정·부탁·허락을 정중하게 한다</li></ul></div></div><p class="small muted" style="margin-top:10px">아직 기초 코스 유닛 0–4를 하지 않았다면 <a href="base.html">기초 코스</a>부터 시작하세요.</p></section>
+<section id="course">
+<h2>기초 완성 유닛</h2>
+<p class="sub">각 유닛은 <b>회화 → 문법 → 패턴 연습 → 어휘 → 확인 문제</b> 순서예요. 확인 문제를 80% 이상 맞히면 자동으로 완료 표시가 돼요.</p>
+<div id="course-list"></div>
+</section>
+<section id="review">
+<h2>복습 센터</h2>
+<p class="sub">이 페이지 어휘만 모아 간격 반복(SRS)으로 복습해요. 헷갈리는 단어는 자주, 아는 단어는 점점 드물게 나옵니다.</p>
+<div class="card">
+<div class="row" style="justify-content:space-between">
+<div class="tabs"><button type="button" class="on" data-tab="fc">플래시카드</button><button type="button" data-tab="st">숙련도</button></div>
+<label class="row small">범위 <select id="scope"></select></label>
+</div>
+<div class="pane on" data-pane="fc">
+<div class="row small muted" style="justify-content:space-between;margin-top:6px"><span id="fcInfo"></span><label class="row" style="gap:6px"><input type="checkbox" id="fcRev"> 한국어 → 라오어</label></div>
+<div class="fc" id="fcCard" tabindex="0" role="button"><div><div class="big lo" id="fcFront"></div><div id="fcBack" hidden><div class="r" id="fcRo"></div><div id="fcKo"></div></div><p class="small muted" id="fcHint" style="margin:10px 0 0">탭해서 뜻 확인</p></div></div>
+<div class="grade" id="fcGrade" hidden><button type="button" class="g0" data-g="0">다시<small>1분 뒤</small></button><button type="button" data-g="1">어려움<small>조금 뒤</small></button><button type="button" data-g="2">알맞음<small>간격 늘림</small></button><button type="button" data-g="3">쉬움<small>크게 늘림</small></button></div>
+</div>
+<div class="pane" data-pane="st"><p class="small muted" style="margin:0">숙련 단계별 단어 수 (0 = 처음, 5 = 장기 기억) · 간격: 1일 · 3일 · 7일 · 16일 · 35일</p><div class="boxes" id="boxes"></div></div>
+</div>
+</section>
+<section id="next"><h2>다음 단계</h2><p class="sub">8개 유닛을 마쳤다면 섞어서 연습하고, 실전처럼 테스트해 보세요.</p><div class="grid g3"><a class="card nx" href="b-prac.html"><b>기초 종합 연습</b><span class="small muted">어휘·회화·문법·문자를 섞어 드릴</span></a><a class="card nx" href="b-test.html"><b>기초 레벨 테스트</b><span class="small muted">랜덤 30문항 실전 모의고사</span></a><a class="card nx" href="base.html"><b>기초 코스로 돌아가기</b><span class="small muted">유닛 0–4 복습</span></a></div><div class="card" style="margin-top:14px"><b>참고한 자료와 방식</b><p class="small" style="margin:6px 0 0">FSI <i>Lao Basic Course</i>의 대화 → 문법 노트 → 패턴 연습 구성, Pimsleur식 바꿔 말하기, Anki식 간격 반복을 따랐어요. 성조표는 NIU SEAsite의 비엔티안 성조표를 기준으로 했어요. 대화문은 학습용으로 지은 장면이에요.</p></div></section>
+<section id="data">
+<h2>진도 백업</h2>
+<p class="sub">이 페이지 기록만 담긴 코드예요. 다른 기기에서 붙여 넣으면 그대로 이어서 학습할 수 있어요.</p>
+<div class="card">
+<textarea id="backup" rows="3" style="width:100%" placeholder="백업 코드를 만들거나, 다른 기기의 코드를 붙여 넣으세요."></textarea>
+<div class="row" style="margin-top:10px"><button class="btn ghost sm" type="button" id="bkMake">백업 코드 만들기</button><button class="btn ghost sm" type="button" id="bkCopy">복사</button><button class="btn ghost sm" type="button" id="bkLoad">코드로 불러오기</button><button class="btn ghost sm" type="button" id="bkReset" style="color:var(--danger)">기록 초기화</button><span class="small muted" id="bkMsg"></span></div>
+</div>
+</section>
+</main>
+
+<footer class="wrap">Lao Path 시리즈 · 비엔티안 표준 라오어 기준 · 로마자는 학습용 간이 표기예요. </footer>
+<script>
+var LP=(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function pick(a,n){return shuffle(a).slice(0,n)}
+function dkey(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function today(){return dkey(new Date())}
+var mem={};
+function load(key,def){var v=null;try{v=localStorage.getItem(key)}catch(e){v=mem[key]||null}var o={};try{o=v?JSON.parse(v):{}}catch(e){o={}}return Object.assign(def,o)}
+function save(key,S){var s=JSON.stringify(S);try{localStorage.setItem(key,s)}catch(e){mem[key]=s}}
+function streak(days){var set={};(days||[]).forEach(function(d){set[d]=1});var d=new Date(),n=0;if(!set[today()])d.setDate(d.getDate()-1);while(set[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+/* theme */
+var TK='laoPath.series.theme',theme='';try{theme=localStorage.getItem(TK)||''}catch(e){}
+function applyTheme(){if(theme)document.documentElement.setAttribute('data-theme',theme);else document.documentElement.removeAttribute('data-theme')}
+applyTheme();
+var tb=$('#themeBtn');if(tb)tb.addEventListener('click',function(){var dark=theme?theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;theme=dark?'light':'dark';applyTheme();try{localStorage.setItem(TK,theme)}catch(e){}});
+/* speech */
+var voice=null,listeners=[];
+function findVoice(){if(!('speechSynthesis' in window))return;var vs=speechSynthesis.getVoices();var v=vs.filter(function(v){return /^lo/i.test(v.lang)})[0]||null;if(v&&!voice){voice=v;listeners.forEach(function(f){f()})}}
+if('speechSynthesis' in window){try{findVoice();speechSynthesis.onvoiceschanged=findVoice}catch(e){}}
+function speak(t){if(!voice)return;try{var u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function onVoice(f){if(voice)f();else listeners.push(f)}
+/* backup */
+function backup(key,getS,setS){var ta=$('#backup'),msg=$('#bkMsg');if(!ta)return;
+$('#bkMake').addEventListener('click',function(){try{ta.value=btoa(unescape(encodeURIComponent(JSON.stringify(getS()))));ta.select();msg.textContent='코드를 만들었어요. 복사해서 보관하세요.'}catch(e){msg.textContent='코드를 만들지 못했어요.'}});
+$('#bkCopy').addEventListener('click',function(){if(!ta.value){msg.textContent='먼저 코드를 만들어 주세요.';return}try{navigator.clipboard.writeText(ta.value).then(function(){msg.textContent='복사했어요.'},function(){msg.textContent='복사가 막혀 있어요. 코드를 길게 눌러 직접 복사해 주세요.'})}catch(e){msg.textContent='복사가 막혀 있어요. 코드를 직접 복사해 주세요.'}});
+$('#bkLoad').addEventListener('click',function(){try{var o=JSON.parse(decodeURIComponent(escape(atob(ta.value.trim()))));if(!o||typeof o!=='object')throw 0;setS(o);save(key,getS());location.reload()}catch(e){msg.textContent='코드를 읽지 못했어요. 전체를 정확히 붙여 넣었는지 확인해 주세요.'}});
+var rs=$('#bkReset'),armed=false;rs.addEventListener('click',function(){if(!armed){armed=true;rs.textContent='한 번 더 누르면 초기화';msg.textContent='모든 기록이 지워지고 되돌릴 수 없어요.';setTimeout(function(){armed=false;rs.textContent='기록 초기화'},4000);return}try{localStorage.removeItem(key)}catch(e){}delete mem[key];location.reload()})}
+return {$:$,$$:$$,esc:esc,shuffle:shuffle,pick:pick,today:today,load:load,save:save,streak:streak,speak:speak,onVoice:onVoice,backup:backup}
+})();
+
+</script>
+<script>
+var SERIES={"base": "base.html", "deep": "deep.html", "b-study": "b-study.html", "b-prac": "b-prac.html", "b-test": "b-test.html", "i-study": "i-study.html", "i-prac": "i-prac.html", "i-test": "i-test.html", "a-study": "a-study.html", "a-prac": "a-prac.html", "a-test": "a-test.html"};
+var PAGE={key:'laoPath.basicPlus.v1'};
+var CONS=[
+['ກ','m','ໄກ່','kai','닭','k','k'],['ຂ','h','ໄຂ່','khai','달걀','kh',''],['ຄ','l','ຄວາຍ','khwai','물소','kh',''],['ງ','l','ງົວ','ngua','소','ng','ng'],
+['ຈ','m','ຈອກ','jok','컵','j',''],['ສ','h','ເສືອ','suea','호랑이','s',''],['ຊ','l','ຊ້າງ','xang','코끼리','x',''],['ຍ','l','ຍຸງ','nyung','모기','ny','y'],
+['ດ','m','ເດັກ','dek','아이','d','t'],['ຕ','m','ຕາ','ta','눈','t',''],['ຖ','h','ຖົງ','thong','봉지','th',''],['ທ','l','ທຸງ','thung','깃발','th',''],
+['ນ','l','ນົກ','nok','새','n','n'],['ບ','m','ແບ້','bae','염소','b','p'],['ປ','m','ປາ','pa','물고기','p',''],['ຜ','h','ເຜິ້ງ','phoeng','벌','ph',''],
+['ຝ','h','ຝົນ','fon','비','f',''],['ພ','l','ພູ','phu','산','ph',''],['ຟ','l','ໄຟ','fai','불','f',''],['ມ','l','ແມວ','maeo','고양이','m','m'],
+['ຢ','m','ຢາ','ya','약','y',''],['ຣ','l','ຣົດ','rot','자동차(옛 표기)','r',''],['ລ','l','ລີງ','ling','원숭이','l',''],['ວ','l','ວີ','wee','부채','w','w'],
+['ຫ','h','ຫ່ານ','han','거위','h',''],['ອ','m','ໂອ','o','사발','(모음 받침)',''],['ຮ','l','ເຮືອນ','huean','집','h','']];
+var TONES={LR:['낮게 올라감','low-rising'],HR:['높게 올라감','high-rising'],M:['중간 높이 평탄','mid'],LF:['낮게 내려감','low-falling'],HF:['높게 내려감','high-falling']};
+var TRULE={h:{live:'LR',ek:'M',tho:'LF',dl:'LF',ds:'HR'},m:{live:'LR',ek:'M',tho:'HF',dl:'LF',ds:'HR'},l:{live:'HR',ek:'M',tho:'HF',dl:'HF',ds:'M'}};
+var TEX={h:{live:['ຂາ','다리'],ek:['ຂ່າ','갈랑갈(생강류)'],tho:['ຂ້າ','죽이다'],dl:['ຂາດ','모자라다, 찢어지다'],ds:['ສິບ','10']},
+m:{live:['ກາ','까마귀'],ek:['ກ່ອນ','먼저'],tho:['ບ້ານ','마을'],dl:['ປາກ','입'],ds:['ກັບ','~와 함께']},
+l:{live:['ມາ','오다'],ek:['ແມ່','어머니'],tho:['ນ້ຳ','물'],dl:['ລາບ','랍(음식)'],ds:['ນົກ','새']}};
+function contour(t){var p={LR:'M8 44 C40 50 70 30 112 14',HR:'M8 26 C40 22 70 14 112 6',M:'M8 20 L112 20',LF:'M8 30 C40 32 80 44 112 52',HF:'M8 10 C40 6 70 24 112 50'}[t];return '<svg class="contour" viewBox="0 0 120 60" aria-hidden="true"><line x1="4" y1="56" x2="116" y2="56" stroke="currentColor" opacity=".2"/><line x1="4" y1="4" x2="116" y2="4" stroke="currentColor" opacity=".2"/><path d="'+p+'" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/></svg>'}
+var CLS={h:'고자음',m:'중자음',l:'저자음'};
+var COL={live:'생음절 · 부호 없음',ek:'마이엑 ່',tho:'마이토 ້',dl:'사음절 · 긴 모음',ds:'사음절 · 짧은 모음'};
+var WIDGETS=[function(){
+var g=document.getElementById('consGrid');if(g)g.innerHTML=CONS.map(function(c){return '<div class="cg '+c[1]+'"><span class="lo">'+c[0]+'</span><b class="lo" style="font-size:15px;font-weight:600">'+c[2]+'</b><small>'+c[3]+' · '+c[4]+'</small><small>첫소리 '+c[5]+(c[6]?' · 받침 -'+c[6]:'')+'</small></div>'}).join('');
+var t=document.getElementById('toneTbl');if(t){var h='<div style="overflow-x:auto"><table class="chart"><thead><tr><th>계열</th>'+Object.keys(COL).map(function(k){return '<th>'+COL[k]+'</th>'}).join('')+'</tr></thead><tbody>';
+['h','m','l'].forEach(function(c){h+='<tr><th>'+CLS[c]+'</th>'+Object.keys(COL).map(function(k){var tn=TRULE[c][k],ex=TEX[c][k];return '<td><b style="font-size:13px">'+TONES[tn][0]+'</b><br><span class="lo">'+ex[0]+'</span><br><span class="small muted">'+ex[1]+'</span></td>'}).join('')+'</tr>'});t.innerHTML=h+'</tbody></table></div>'}
+var c=document.getElementById('toneCalc');if(!c)return;var st={c:'h',k:'live'};
+c.innerHTML='<div><b class="small">1. 첫 자음의 계열</b><div class="seg" data-g="c"><button type="button" data-v="h">고자음</button><button type="button" data-v="m">중자음</button><button type="button" data-v="l">저자음</button></div></div><div><b class="small">2. 부호와 음절 종류</b><div class="seg" data-g="k">'+Object.keys(COL).map(function(k){return '<button type="button" data-v="'+k+'">'+COL[k]+'</button>'}).join('')+'</div></div><div class="row" style="align-items:center;gap:16px"><div id="tcSvg" style="width:160px;color:var(--ink)"></div><div><div class="out" id="tcOut"></div><div class="small muted" id="tcEx"></div></div></div>';
+function draw(){LP.$$('.seg button',c).forEach(function(b){b.classList.toggle('on',st[b.parentNode.dataset.g]===b.dataset.v)});var tn=TRULE[st.c][st.k],ex=TEX[st.c][st.k];document.getElementById('tcOut').textContent=TONES[tn][0]+' ('+TONES[tn][1]+')';document.getElementById('tcSvg').innerHTML=contour(tn);document.getElementById('tcEx').innerHTML='예: <span class="lo" style="font-size:20px">'+ex[0]+'</span> '+ex[1];LP.speak(ex[0])}
+LP.$$('.seg button',c).forEach(function(b){b.addEventListener('click',function(){st[b.parentNode.dataset.g]=b.dataset.v;draw()})});draw()}];
+var UNITS=[
+{id:'p1',no:'B1',group:'문자와 소리 완성',title:'라오 문자와 성조 완전 정복',sub:'자음 27자 · 모음 · 받침 · 성조 규칙 계산기',intro:'기초 코스의 발음편을 끝까지 파고드는 유닛이에요. 이 유닛을 마치면 처음 보는 단어도 소리 내어 읽고 성조를 스스로 판단할 수 있어요.',parts:[
+{type:'html',label:'자음',title:'자음 27자와 이름 단어',html:'<p class="small" style="margin:0 0 6px">라오 자음은 각자 "이름 단어"가 있어요. <span class="lo">ກ</span>는 "꺼 까이(<span class="lo">ກໍ ໄກ່</span>, 닭의 꺼)"처럼 불러요. 색은 성조를 정하는 계열이에요.</p><div class="legend"><span><i style="background:#c2410c"></i>고자음 6</span><span><i style="background:#0f766e"></i>중자음 8</span><span><i style="background:#1d4ed8"></i>저자음 13</span></div><div class="cgrid" id="consGrid"></div><p class="note">외우는 요령: 중자음은 "<span class="lo">ກ ຈ ດ ຕ ບ ປ ຢ ອ</span>" 여덟 자, 고자음은 "<span class="lo">ຂ ສ ຖ ຜ ຝ ຫ</span>" 여섯 자만 외우면 나머지는 모두 저자음이에요.</p>',tip:'아침·저녁 수업에서 익힌 중자음 8자가 기준점이에요. 고자음 6자만 더 외우면 계열 판단이 끝납니다.'},
+{type:'gram',label:'자음 심화',title:'ຫ가 만드는 고자음과 겹자음',points:[
+{h:'① ຫ + 저자음(짝 없는 것) = 고자음처럼 발음',p:'짝이 되는 고자음이 없는 저자음 앞에 소리 나지 않는 ຫ를 붙이면 고자음 계열로 바뀌어 성조가 달라져요. ໜ·ໝ·ຫຼ는 한 글자로 합쳐 쓰는 경우가 많아요.',ex:[['ໜ (= ຫນ) · ໝ (= ຫມ) · ຫງ · ຫຍ · ຫຼ (= ຫລ) · ຫວ','소리는 n · m · ng · ny · l · w, 계열은 고자음'],['ໝາ / ມາ','개(ma, 낮게 올라감) / 오다(ma, 높게 올라감)','ma / ma']]},
+{h:'② 자음 + ວ 겹자음',p:'<span class="lo">ກວ ຂວ ຄວ</span>처럼 ວ가 붙으면 "꽈/콰"처럼 이어 발음해요. 계열은 앞 자음을 따릅니다.',ex:[['ຂວາ · ຄວາຍ · ກວ້າງ','오른쪽 · 물소 · 넓다','khwa · khwai · kwang']]},
+{h:'③ 받침은 여덟 개뿐',ul:['<b>울림 받침(생음절)</b>: <span class="lo">ງ</span> -ng · <span class="lo">ນ</span> -n · <span class="lo">ມ</span> -m · <span class="lo">ຍ</span> -y · <span class="lo">ວ</span> -w','<b>막힘 받침(사음절)</b>: <span class="lo">ກ</span> -k · <span class="lo">ດ</span> -t · <span class="lo">ບ</span> -p (터뜨리지 않고 입만 닫아요. 한국어 받침 ㄱ·ㄷ·ㅂ과 같아요)'],ex:[['ນົກ · ປາກ · ສິບ','새 · 입 · 10 (모두 사음절)','nok · pak · sip']]}]},
+{type:'html',label:'모음',title:'모음 짝과 받침이 붙을 때 바뀌는 모양',html:'<p class="small" style="margin:0 0 8px">자리 표시는 <span class="lo">ກ</span>로 했어요. 왼쪽이 짧은 모음, 오른쪽이 긴 모음이에요.</p><div style="overflow-x:auto"><table class="chart"><thead><tr><th>소리</th><th>짧게</th><th>길게</th><th>받침이 붙으면</th></tr></thead><tbody><tr><td>a</td><td class="lo">ກະ</td><td class="lo">ກາ</td><td><span class="lo">ກັນ · ການ</span><br><span class="small muted">ະ → ັ</span></td></tr><tr><td>i</td><td class="lo">ກິ</td><td class="lo">ກີ</td><td class="lo">ກິນ · ກີບ</td></tr><tr><td>ue (으)</td><td class="lo">ກຶ</td><td class="lo">ກື</td><td class="lo">ດຶກ · ກືນ</td></tr><tr><td>u</td><td class="lo">ກຸ</td><td class="lo">ກູ</td><td class="lo">ກຸ້ງ · ກູ້</td></tr><tr><td>e (에)</td><td class="lo">ເກະ</td><td class="lo">ເກ</td><td><span class="lo">ເກັ່ງ · ເກງ</span><br><span class="small muted">ເ-ະ → ເ-ັ</span></td></tr><tr><td>ae (애)</td><td class="lo">ແກະ</td><td class="lo">ແກ</td><td class="lo">ແກ້ວ</td></tr><tr><td>o (오)</td><td class="lo">ໂກະ</td><td class="lo">ໂກ</td><td><span class="lo">ກົນ · ໂກນ</span><br><span class="small muted">ໂ-ະ → ົ</span></td></tr><tr><td>o (어)</td><td class="lo">ເກາະ</td><td class="lo">ກໍ</td><td><span class="lo">ກ່ອນ</span><br><span class="small muted">ໍ → ອ</span></td></tr><tr><td>oe (어/으)</td><td class="lo">ເກິ</td><td class="lo">ເກີ</td><td class="lo">ເກີດ · ເງິນ</td></tr><tr><td>ia</td><td class="lo">ເກັຍ</td><td class="lo">ເກຍ</td><td><span class="lo">ກຽນ · ຮຽນ</span><br><span class="small muted">ເ-ຍ → -ຽ-</span></td></tr><tr><td>uea</td><td class="lo">ເກຶອ</td><td class="lo">ເກືອ</td><td class="lo">ເຮືອນ</td></tr><tr><td>ua</td><td class="lo">ກົວະ</td><td class="lo">ກົວ</td><td><span class="lo">ກວນ · ຄວາຍ</span><br><span class="small muted">ົວ → ວ</span></td></tr><tr><td>ai · ao · am</td><td colspan="2" class="lo">ໄກ · ໃກ · ເກົາ · ກຳ</td><td class="small">짧은 모음이지만 끝소리가 울려서 <b>생음절</b>로 셈</td></tr></tbody></table></div><p class="note">ໄ와 ໃ는 소리가 같아요(ai). ໃ는 ໃຈ(마음)·ໃຫຍ່(크다)·ໃສ(어디)·ໃໝ່(새롭다) 등 정해진 단어에만 쓰여요.</p>'},
+{type:'html',label:'성조',title:'성조 규칙표와 계산기',html:'<p class="small" style="margin:0 0 6px">성조 = <b>자음 계열</b> × <b>성조 부호</b> × <b>음절 종류</b>. 비엔티안 기준 다섯 가지 성조를 표로 정리했어요.</p><div id="toneTbl"></div><h4 style="margin:16px 0 8px;font-size:15px">성조 계산기</h4><div class="calc" id="toneCalc"></div><p class="note">생음절 = 긴 모음으로 끝나거나 울림 받침(ng·n·m·y·w)이 있는 음절. 사음절 = 짧은 모음으로 끝나거나 막힘 받침(k·t·p)으로 끝나는 음절. 사음절에는 보통 성조 부호를 쓰지 않아요. <span class="lo">໊ ໋</span>는 외래어·의성어에 중자음과 함께 드물게 쓰여요. 표는 NIU SEAsite의 비엔티안 성조표를 따랐고, 지역·화자에 따라 높낮이가 조금 달라요.</p>'},
+{type:'drill',title:'처음 보는 단어 읽기',frame:'자음 계열 → 부호 → 음절 종류 순서로 성조를 먼저 판단한 뒤 눌러서 확인하세요.',items:[['ປາ (물고기)','ປາ','pa · 중자음 생음절 → 낮게 올라감'],['ໄກ່ (닭)','ໄກ່','kai · 중자음 + ່ → 중간'],['ເສືອ (호랑이)','ເສືອ','suea · 고자음 생음절 → 낮게 올라감'],['ຊ້າງ (코끼리)','ຊ້າງ','xang · 저자음 + ້ → 높게 내려감'],['ນົກ (새)','ນົກ','nok · 저자음 짧은 사음절 → 중간'],['ເດັກ (아이)','ເດັກ','dek · 중자음 짧은 사음절 → 높게 올라감'],['ໝາ (개)','ໝາ','ma · ຫ 고자음 생음절 → 낮게 올라감'],['ຂ້ອຍ (나)','ຂ້ອຍ','khoy · 고자음 + ້ → 낮게 내려감'],['ລາວ (라오)','ລາວ','lao · 저자음 생음절 → 높게 올라감'],['ປາກ (입)','ປາກ','pak · 중자음 긴 사음절 → 낮게 내려감']]},
+{type:'check',title:'문자·성조 확인',qs:[
+{q:'다음 중 중자음이 아닌 것은?',o:['ກ','ດ','ຂ','ຢ'],a:2,loOpts:true,why:'ຂ는 고자음이에요. 중자음은 ກ ຈ ດ ຕ ບ ປ ຢ ອ 여덟 자.'},
+{q:'ໝ의 계열은?',o:['고자음','중자음','저자음'],a:0,keep:true,why:'ຫ가 앞에 붙은 ມ이라 고자음으로 셉니다.'},
+{q:'ນົກ(새)의 음절 종류는?',o:['생음절','짧은 사음절','긴 사음절'],a:1,keep:true,why:'짧은 모음 + 막힘 받침 ກ → 짧은 사음절.'},
+{q:'저자음 + 부호 없는 생음절의 성조는?',o:['낮게 올라감','높게 올라감','높게 내려감','중간'],a:1,keep:true,why:'ມາ(오다)처럼 저자음 생음절은 높게 올라가요.'},
+{q:'"ກາ + ຍ 받침"처럼 받침 ຍ가 붙은 음절은?',o:['생음절','사음절'],a:0,keep:true,why:'ຍ(-y)는 울림 받침이라 생음절이에요.'},
+{q:'ບ້ານ(마을)의 성조는?',o:['낮게 내려감','높게 내려감','중간','낮게 올라감'],a:1,keep:true,why:'중자음 + 마이토(້) → 높게 내려감.'}]}]},
+{id:'p2',no:'B2',group:'기초 문법 완성',title:'나와 사람들: 직업·국적·나이',sub:'ແມ່ນ vs ເປັນ · 인칭대명사 · ບໍ່ແມ່ນ',parts:[
+{type:'dlg',title:'어느 나라 사람이에요?',scene:'라오어 학원 첫 수업. 민이 같은 반 친구 깨우와 이야기합니다.',lines:[
+['A','ສະບາຍດີ, ຂ້ອຍຊື່ແກ້ວ. ເຈົ້າເປັນຄົນຊາດໃດ?','sa-bai-dee, khoy xue Kaeo. jao pen khon xat dai?','안녕하세요, 저는 깨우예요. 어느 나라 사람이에요?'],
+['B','ຂ້ອຍເປັນຄົນເກົາຫຼີ. ຂ້ອຍຊື່ມິນ.','khoy pen khon kao-lee. khoy xue Min.','저는 한국 사람이에요. 이름은 민이에요.'],
+['A','ເຈົ້າເຮັດວຽກຫຍັງ?','jao het wiak nyang?','무슨 일 하세요?'],
+['B','ຂ້ອຍເປັນພະນັກງານບໍລິສັດ. ເຈົ້າເດ?','khoy pen pha-nak-ngan bo-li-sat. jao de?','회사원이에요. 당신은요?'],
+['A','ຂ້ອຍເປັນນັກຮຽນ. ຂ້ອຍອາຍຸຊາວປີ.','khoy pen nak-hian. khoy a-nyu xao pee.','저는 학생이에요. 스무 살이에요.'],
+['B','ຄົນນັ້ນແມ່ນໃຜ?','khon nan maen phai?','저 사람은 누구예요?'],
+['A','ລາວແມ່ນຄູສອນພາສາລາວ. ລາວໃຈດີຫຼາຍ.','lao maen khu son pha-sa lao. lao jai dee lai.','라오어 선생님이에요. 아주 친절하세요.']]},
+{type:'gram',title:'"이다"가 두 개인 이유',points:[
+{h:'① ແມ່ນ: A = B (가리키며 정체를 밝힘)',p:'"이것은 무엇이다", "저 사람은 누구다"처럼 무엇인지 지목할 때 써요.',ex:[['ນີ້ແມ່ນປຶ້ມຂອງຂ້ອຍ','이건 내 책이에요','nee maen puem khong khoy'],['ລາວແມ່ນໃຜ?','그 사람은 누구예요?','lao maen phai?']]},
+{h:'② ເປັນ: 신분·직업·국적·관계 (~로서 존재함)',p:'직업·국적을 말할 때는 ເປັນ이 가장 자연스러워요. ເປັນ에는 "병에 걸리다(ເປັນໄຂ້)", "할 줄 알다(ລອຍນ້ຳເປັນ)"라는 뜻도 있어요.',ex:[['ຂ້ອຍເປັນຄູ','저는 교사예요','khoy pen khu'],['ລາວເປັນຄົນໄທ','그는 태국 사람이에요','lao pen khon thai']]},
+{h:'③ 부정은 둘 다 ບໍ່ແມ່ນ',p:'"~가 아니다"는 ບໍ່ແມ່ນ을 써요. ບໍ່ເປັນ은 "할 줄 모른다"나 "아프지 않다"로 들릴 수 있어요.',ex:[['ຂ້ອຍບໍ່ແມ່ນຄົນຍີ່ປຸ່ນ','저는 일본 사람이 아니에요','khoy bo maen khon nyi-pun']]},
+{h:'④ 인칭대명사',ul:['<span class="lo">ຂ້ອຍ</span> 나 · <span class="lo">ເຈົ້າ</span> 당신 · <span class="lo">ລາວ</span> 그·그녀','<span class="lo">ພວກເຮົາ / ເຮົາ</span> 우리 · <span class="lo">ພວກເຈົ້າ</span> 너희 · <span class="lo">ພວກລາວ</span> 그들','<span class="lo">ມັນ</span> 그것 (동물·사물. 사람에게 쓰면 낮춤말이 돼요)'],note:'라오어는 대명사를 자주 생략하고, 상대를 ອ້າຍ·ເອື້ອຍ·ນ້ອງ 같은 친족어로 부르는 일이 많아요.'}]},
+{type:'drill',title:'바꿔 말하기',items:[['저는 학생이에요.','ຂ້ອຍເປັນນັກຮຽນ.','khoy pen nak-hian.'],['그는 일본 사람이에요.','ລາວເປັນຄົນຍີ່ປຸ່ນ.','lao pen khon nyi-pun.'],['이 사람은 제 선생님이에요.','ຄົນນີ້ແມ່ນຄູຂອງຂ້ອຍ.','khon nee maen khu khong khoy.'],['저는 의사가 아니에요.','ຂ້ອຍບໍ່ແມ່ນທ່ານໝໍ.','khoy bo maen than mo.'],['몇 살이에요?','ເຈົ້າອາຍຸຈັກປີ?','jao a-nyu jak pee?'],['우리는 한국 사람이에요.','ພວກເຮົາເປັນຄົນເກົາຫຼີ.','phuak hao pen khon kao-lee.'],['이건 뭐예요? 제 가방이에요.','ອັນນີ້ແມ່ນຫຍັງ? ແມ່ນກະເປົາຂອງຂ້ອຍ.','an nee maen nyang? maen ka-pao khong khoy.'],['무슨 일 하세요?','ເຈົ້າເຮັດວຽກຫຍັງ?','jao het wiak nyang?']]},
+{type:'voc',title:'사람·직업·나라',words:[['ຄົນ','khon','사람 (분류사로도 씀)'],['ຊາດ','xat','나라, 민족'],['ຄູ','khu','선생님, 교사'],['ນັກຮຽນ','nak-hian','학생'],['ທ່ານໝໍ','than mo','의사'],['ພະນັກງານ','pha-nak-ngan','직원'],['ບໍລິສັດ','bo-li-sat','회사'],['ຕຳຫຼວດ','tam-luat','경찰'],['ຊາວນາ','xao na','농부'],['ແມ່ຄົວ','mae khua','요리사'],['ອາຍຸ','a-nyu','나이'],['ພວກເຮົາ','phuak hao','우리'],['ມັນ','man','그것'],['ຍີ່ປຸ່ນ','nyi-pun','일본'],['ຈີນ','jin','중국'],['ໄທ','thai','태국'],['ປຶ້ມ','puem','책'],['ເຮັດວຽກ','het wiak','일하다']],tip:'나이를 물을 때 ຈັກປີ(몇 해)를 써요. 친해지면 나이로 ອ້າຍ/ເອື້ອຍ/ນ້ອງ 호칭이 정해지니 라오스에서는 나이를 묻는 일이 흔해요.'},
+{type:'check',title:'확인 문제',qs:[
+{q:'"저는 교사예요"로 가장 자연스러운 것은?',o:['ຂ້ອຍເປັນຄູ','ຂ້ອຍມີຄູ','ຂ້ອຍຢູ່ຄູ'],a:0,loOpts:true,why:'직업은 ເປັນ으로 말해요.'},
+{q:'"그는 라오스 사람이 아니에요"는?',o:['ລາວບໍ່ແມ່ນຄົນລາວ','ລາວບໍ່ມີຄົນລາວ','ລາວຄົນລາວບໍ່'],a:0,loOpts:true,why:'"~가 아니다"는 ບໍ່ແມ່ນ.'},
+{q:'ຄົນນັ້ນແມ່ນໃຜ? 의 뜻은?',o:['저 사람은 누구예요?','저 사람은 어디 있어요?','저 사람은 몇 살이에요?'],a:0,why:'ໃຜ = 누구.'},
+{q:'사람에게 쓰면 무례하게 들리는 대명사는?',o:['ມັນ','ລາວ','ເຈົ້າ'],a:0,loOpts:true,why:'ມັນ은 동물·사물을 가리켜요.'},
+{q:'ເຈົ້າອາຍຸຈັກປີ? 에 알맞은 대답은?',o:['ຂ້ອຍອາຍຸສາມສິບປີ','ຂ້ອຍເປັນຄົນເກົາຫຼີ','ຂ້ອຍເຮັດວຽກ'],a:0,loOpts:true,why:'나이를 물었으니 "서른 살이에요".'}]}]},
+{id:'p3',no:'B3',title:'의문사 총정리',sub:'ຫຍັງ · ໃຜ · ໃສ · ເມື່ອໃດ · ແນວໃດ · ເປັນຫຍັງ · ຈັກ',parts:[
+{type:'dlg',title:'오늘 어디 가요?',lines:[
+['A','ມື້ນີ້ເຈົ້າຈະໄປໃສ?','mue nee jao ja pai sai?','오늘 어디 가요?'],
+['B','ຂ້ອຍຈະໄປຕະຫຼາດ.','khoy ja pai ta-lat.','시장에 가요.'],
+['A','ໄປກັບໃຜ?','pai kap phai?','누구랑 가요?'],
+['B','ໄປກັບນ້ອຍ, ໝູ່ຄົນລາວ.','pai kap Noy, mu khon lao.','라오스 친구 너이랑 가요.'],
+['A','ໄປຈັກໂມງ?','pai jak mong?','몇 시에 가요?'],
+['B','ສິບໂມງ. ຂີ່ລົດຈັກໄປ.','sip mong. khee lot jak pai.','10시요. 오토바이 타고 가요.'],
+['A','ເປັນຫຍັງບໍ່ຍ່າງໄປ?','pen nyang bo nyang pai?','왜 걸어가지 않아요?'],
+['B','ເພາະວ່າອາກາດຮ້ອນຫຼາຍ!','phoh wa a-kat hon lai!','날씨가 너무 더워서요!']]},
+{type:'gram',title:'의문사는 대답이 올 자리에',points:[
+{h:'① 의문사는 대답이 들어갈 자리에 그대로',p:'한국어처럼 어순을 바꾸지 않아요. 대부분 문장 끝 쪽에 와요.',ul:['<span class="lo">ຫຍັງ</span> 무엇 · <span class="lo">ໃຜ</span> 누구 · <span class="lo">ໃສ</span> 어디','<span class="lo">ເມື່ອໃດ</span> 언제 · <span class="lo">ແນວໃດ</span> 어떻게 · <span class="lo">ເທົ່າໃດ</span> 얼마','<span class="lo">ຈັກ</span> + 분류사 몇 (ຈັກຄົນ 몇 명 · ຈັກໂມງ 몇 시 · ຈັກປີ 몇 살)','<span class="lo">ເປັນຫຍັງ</span> 왜 (문장 앞) · <span class="lo">ອັນໃດ</span> 어느 것'],ex:[['ເຈົ້າກິນຫຍັງ? → ຂ້ອຍກິນເຝີ','뭐 먹어요? → 쌀국수 먹어요']]},
+{h:'② 의문사 문장 끝에는 ບໍ່를 붙이지 않아요',p:'ບໍ່는 예/아니요 질문에만 써요.',ex:[['✕ ເຈົ້າໄປໃສບໍ່? → ✓ ເຈົ້າໄປໃສ?','어디 가요?']]},
+{h:'③ 의문사 + ກໍ = "무엇이든·누구든"',ex:[['ຫຍັງກໍໄດ້','아무거나 괜찮아요','nyang ko dai'],['ໃຜກໍຮູ້','누구나 알아요','phai ko hu'],['ໄປໃສກໍໄດ້','어디로 가든 좋아요','pai sai ko dai']]}]},
+{type:'drill',title:'질문 만들기',items:[['이건 뭐예요?','ອັນນີ້ແມ່ນຫຍັງ?','an nee maen nyang?'],['화장실 어디 있어요?','ຫ້ອງນ້ຳຢູ່ໃສ?','hong nam yu sai?'],['몇 명이에요?','ຈັກຄົນ?','jak khon?'],['언제 와요?','ມາເມື່ອໃດ?','ma muea dai?'],['왜 안 가요?','ເປັນຫຍັງບໍ່ໄປ?','pen nyang bo pai?'],['어느 것이 좋아요?','ອັນໃດດີ?','an dai dee?'],['아무거나 괜찮아요.','ຫຍັງກໍໄດ້.','nyang ko dai.'],['이건 라오어로 뭐라고 해요?','ອັນນີ້ພາສາລາວເອີ້ນວ່າຫຍັງ?','an nee pha-sa lao oen wa nyang?']]},
+{type:'voc',title:'의문사와 이동',words:[['ຫຍັງ','nyang','무엇'],['ໃຜ','phai','누구'],['ໃສ','sai','어디'],['ເມື່ອໃດ','muea dai','언제'],['ແນວໃດ','naeo dai','어떻게, 어떤'],['ເປັນຫຍັງ','pen nyang','왜'],['ຈັກ','jak','몇 (+분류사)'],['ອັນໃດ','an dai','어느 것'],['ກັບ','kap','~와 (함께)'],['ລົດຈັກ','lot jak','오토바이'],['ໂມງ','mong','시 (시각)'],['ເອີ້ນວ່າ','oen wa','~라고 부르다'],['ຫ້ອງນ້ຳ','hong nam','화장실'],['ເພາະວ່າ','phoh wa','왜냐하면, ~라서']],tip:'라오어를 배울 때 가장 쓸모 있는 질문은 "ອັນນີ້ພາສາລາວເອີ້ນວ່າຫຍັງ?"(이건 라오어로 뭐라고 해요?)예요.'},
+{type:'check',title:'확인 문제',qs:[
+{q:'"누구랑 가요?"는?',o:['ໄປກັບໃຜ?','ໄປໃສ?','ໄປເມື່ອໃດ?'],a:0,loOpts:true,why:'ກັບໃຜ = 누구와.'},
+{q:'틀린 문장은?',o:['ເຈົ້າໄປໃສບໍ່?','ເຈົ້າໄປໃສ?','ເຈົ້າໄປບໍ່?'],a:0,loOpts:true,why:'의문사(ໃສ)가 있으면 ບໍ່를 붙이지 않아요.'},
+{q:'"몇 시"는?',o:['ຈັກໂມງ','ຈັກຄົນ','ເທົ່າໃດ'],a:0,loOpts:true,why:'ຈັກ + ໂມງ(시).'},
+{q:'ຫຍັງກໍໄດ້ 의 뜻은?',o:['아무거나 괜찮아요','뭐든지 안 돼요','뭐가 있어요?'],a:0,why:'의문사 + ກໍ = 무엇이든.'},
+{q:'"왜"를 뜻하는 말은?',o:['ເປັນຫຍັງ','ແນວໃດ','ອັນໃດ'],a:0,loOpts:true,why:'ແນວໃດ = 어떻게, ອັນໃດ = 어느 것.'}]}]},
+{id:'p4',no:'B4',title:'부정·대답·확인의 모든 것',sub:'ແມ່ນບໍ່ · ແລ້ວບໍ່/ຍັງ · ໄດ້ບໍ່ · ບໍ່...ເລີຍ · ເນາະ',parts:[
+{type:'dlg',title:'라오어 할 줄 알아요?',lines:[
+['A','ເຈົ້າເປັນຄົນຍີ່ປຸ່ນແມ່ນບໍ່?','jao pen khon nyi-pun maen bo?','일본 사람 맞죠?'],
+['B','ບໍ່ແມ່ນ, ຂ້ອຍເປັນຄົນເກົາຫຼີ.','bo maen, khoy pen khon kao-lee.','아니요, 한국 사람이에요.'],
+['A','ເວົ້າພາສາລາວໄດ້ບໍ່?','wao pha-sa lao dai bo?','라오어 할 수 있어요?'],
+['B','ໄດ້ໜ້ອຍໜຶ່ງ, ແຕ່ຍັງບໍ່ເກັ່ງ.','dai noy neung, tae nyang bo keng.','조금요. 그런데 아직 잘하지는 못해요.'],
+['A','ກິນເຂົ້າແລ້ວບໍ່?','kin khao laeo bo?','밥 먹었어요?'],
+['B','ຍັງ, ຍັງບໍ່ທັນກິນ.','nyang, nyang bo than kin.','아직요, 아직 못 먹었어요.'],
+['A','ໄປກິນນຳກັນເນາະ.','pai kin nam kan noh.','같이 먹으러 가요.'],
+['B','ໄດ້ເລີຍ!','dai loei!','좋아요!']]},
+{type:'gram',title:'질문 모양에 맞춰 대답하기',points:[
+{h:'① 질문 꼬리별 대답표',ul:['… <span class="lo">ບໍ່</span>? → 동사 되풀이 / <span class="lo">ບໍ່</span> + 동사 (ໄປບໍ່? → ໄປ / ບໍ່ໄປ)','… <span class="lo">ແມ່ນບໍ່</span>? (~맞죠?) → <span class="lo">ແມ່ນ</span> / <span class="lo">ບໍ່ແມ່ນ</span>','… <span class="lo">ແລ້ວບໍ່</span>? (~했어요?) → 동사 + <span class="lo">ແລ້ວ</span> / <span class="lo">ຍັງ</span>','… <span class="lo">ໄດ້ບໍ່</span>? (~할 수 있어요?/돼요?) → <span class="lo">ໄດ້</span> / <span class="lo">ບໍ່ໄດ້</span>'],note:'"아니요"를 하나로 외우지 말고 질문의 꼬리를 그대로 받아서 대답하는 게 라오어의 원리예요.'},
+{h:'② ບໍ່는 동사·형용사 바로 앞',ex:[['ບໍ່ເຜັດ · ບໍ່ໄປ · ບໍ່ຮູ້','안 맵다 · 안 간다 · 모른다']]},
+{h:'③ 부정을 꾸미는 말',ul:['<span class="lo">ບໍ່ ... ເລີຍ</span> 전혀 ~않다 (ບໍ່ເຜັດເລີຍ 하나도 안 매워요)','<span class="lo">ຍັງບໍ່ທັນ</span> + 동사 아직 ~ 못 했다','<span class="lo">ຍັງ</span> + 동사 아직 ~하고 있다 (ຍັງຮຽນຢູ່ 아직 공부하는 중)']},
+{h:'④ 말끝으로 분위기 바꾸기',ul:['<span class="lo">ເນາະ</span> "~죠?, ~하자" (동의를 구함)','<span class="lo">ເດີ້</span> "~해요~" (부드러운 당부)','<span class="lo">ແດ່</span> "좀" (부탁을 부드럽게)']}]},
+{type:'drill',title:'대답 연습',items:[['이해했어요?','ເຂົ້າໃຈບໍ່?','khao jai bo?'],['이해 못 했어요.','ບໍ່ເຂົ້າໃຈ.','bo khao jai.'],['천천히 말해 주세요.','ເວົ້າຊ້າໆແດ່.','wao xa xa dae.'],['아직 안 먹었어요.','ຍັງບໍ່ທັນກິນ.','nyang bo than kin.'],['하나도 안 매워요.','ບໍ່ເຜັດເລີຍ.','bo phet loei.'],['여기 앉아도 돼요?','ນັ່ງຢູ່ນີ້ໄດ້ບໍ່?','nang yu nee dai bo?'],['라오스 사람 맞죠?','ເຈົ້າເປັນຄົນລາວແມ່ນບໍ່?','jao pen khon lao maen bo?'],['몰라요.','ບໍ່ຮູ້.','bo hu.']]},
+{type:'voc',title:'대답·확인 표현',words:[['ແມ່ນບໍ່','maen bo','~맞죠?'],['ບໍ່ແມ່ນ','bo maen','아니에요'],['ໄດ້','dai','돼요, 할 수 있다'],['ບໍ່ໄດ້','bo dai','안 돼요, 할 수 없다'],['ຍັງ','nyang','아직'],['ແລ້ວ','laeo','이미, ~했다'],['ເລີຍ','loei','전혀(부정), 바로'],['ເນາະ','noh','~죠?, ~하자'],['ເວົ້າ','wao','말하다'],['ເກັ່ງ','keng','잘하다'],['ແຕ່','tae','하지만'],['ນຳກັນ','nam kan','함께'],['ເຂົ້າໃຈ','khao jai','이해하다'],['ຮູ້','hu','알다'],['ຊ້າ','xa','느리다'],['ນັ່ງ','nang','앉다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'ກິນເຂົ້າແລ້ວບໍ່? 에 "아직이요"라고 답하면?',o:['ຍັງ','ບໍ່ແມ່ນ','ບໍ່ໄດ້'],a:0,loOpts:true,why:'ແລ້ວບໍ່ 질문의 부정 대답은 ຍັງ.'},
+{q:'ເຈົ້າເປັນຄົນລາວແມ່ນບໍ່? 에 "네"라고 답하면?',o:['ແມ່ນ','ໄດ້','ໄປ'],a:0,loOpts:true,why:'ແມ່ນບໍ່ → ແມ່ນ / ບໍ່ແມ່ນ.'},
+{q:'"하나도 안 매워요"는?',o:['ບໍ່ເຜັດເລີຍ','ເຜັດຫຼາຍ','ບໍ່ເຜັດບໍ່'],a:0,loOpts:true,why:'ບໍ່ ... ເລີຍ = 전혀 ~않다.'},
+{q:'ນັ່ງຢູ່ນີ້ໄດ້ບໍ່? 의 뜻은?',o:['여기 앉아도 돼요?','여기 앉아 있어요?','여기서 일어나요?'],a:0,why:'V + ໄດ້ບໍ່? = ~해도 돼요?'},
+{q:'"아직 못 했다"를 만드는 말은?',o:['ຍັງບໍ່ທັນ','ບໍ່ເລີຍ','ແລ້ວບໍ່'],a:0,loOpts:true,why:'ຍັງບໍ່ທັນ + 동사.'}]}]},
+{id:'p5',no:'B5',title:'시간·요일·날짜',sub:'ຈັກໂມງ · 오전/오후 · 요일 · 월 · ວັນທີ',parts:[
+{type:'dlg',title:'몇 시에 열어요?',scene:'관공서 앞에서 민이 경비원에게 묻습니다.',lines:[
+['A','ດຽວນີ້ຈັກໂມງແລ້ວ?','diao nee jak mong laeo?','지금 몇 시예요?'],
+['B','ສິບໂມງເຄິ່ງ.','sip mong khoeng.','10시 반이에요.'],
+['A','ຫ້ອງການເປີດຈັກໂມງ?','hong kan poet jak mong?','사무실은 몇 시에 열어요?'],
+['B','ເປີດແປດໂມງເຊົ້າ, ປິດສີ່ໂມງແລງ.','poet paet mong xao, pit see mong laeng.','아침 8시에 열고 오후 4시에 닫아요.'],
+['A','ມື້ນີ້ແມ່ນວັນຫຍັງ?','mue nee maen wan nyang?','오늘 무슨 요일이에요?'],
+['B','ມື້ນີ້ແມ່ນວັນສຸກ. ມື້ອື່ນວັນເສົາ, ຫ້ອງການປິດ.','mue nee maen wan suk. mue uen wan sao, hong kan pit.','오늘은 금요일이에요. 내일은 토요일이라 사무실이 닫아요.'],
+['A','ມື້ນີ້ວັນທີເທົ່າໃດ?','mue nee wan thee thao dai?','오늘 며칠이에요?'],
+['B','ວັນທີສິບຫ້າ ເດືອນທັນວາ.','wan thee sip ha duean than-wa.','12월 15일이에요.']]},
+{type:'gram',title:'시각과 날짜 말하기',points:[
+{h:'① 숫자 + ໂມງ (+ 분 ນາທີ)',p:'반은 ເຄິ່ງ. 하루의 때를 뒤에 붙여요: ເຊົ້າ 아침 · ທ່ຽງ 정오 · ບ່າຍ 오후 · ແລງ 저녁 · ກາງຄືນ 밤. 공공기관·방송에서는 24시간제(ສິບສີ່ໂມງ 14시)도 널리 써요.',ex:[['ແປດໂມງເຊົ້າ','오전 8시','paet mong xao'],['ບ່າຍສອງໂມງ','오후 2시','bai song mong'],['ສີ່ໂມງແລງ','오후 4시','see mong laeng'],['ສິບໂມງສິບຫ້ານາທີ','10시 15분','sip mong sip ha na-thee']],note:'오후 1시는 ບ່າຍໂມງ, 정오는 ທ່ຽງ, 자정은 ທ່ຽງຄືນ. 저녁 7–11시는 ທຸ່ມ으로 세기도 해요(ໜຶ່ງທຸ່ມ 저녁 7시).'},
+{h:'② 요일: ວັນ + 이름',p:'<span class="lo">ວັນຈັນ</span> 월 · <span class="lo">ວັນອັງຄານ</span> 화 · <span class="lo">ວັນພຸດ</span> 수 · <span class="lo">ວັນພະຫັດ</span> 목 · <span class="lo">ວັນສຸກ</span> 금 · <span class="lo">ວັນເສົາ</span> 토 · <span class="lo">ວັນອາທິດ</span> 일'},
+{h:'③ 날짜: ວັນທີ + 숫자 + ເດືອນ + 월 이름 (+ ປີ 연도)',p:'한국어와 반대로 작은 단위부터 말해요.',ul:['1 <span class="lo">ມັງກອນ</span> · 2 <span class="lo">ກຸມພາ</span> · 3 <span class="lo">ມີນາ</span> · 4 <span class="lo">ເມສາ</span>','5 <span class="lo">ພຶດສະພາ</span> · 6 <span class="lo">ມິຖຸນາ</span> · 7 <span class="lo">ກໍລະກົດ</span> · 8 <span class="lo">ສິງຫາ</span>','9 <span class="lo">ກັນຍາ</span> · 10 <span class="lo">ຕຸລາ</span> · 11 <span class="lo">ພະຈິກ</span> · 12 <span class="lo">ທັນວາ</span>']},
+{h:'④ 시간 표현은 문장 앞이나 끝에',ex:[['ມື້ອື່ນຂ້ອຍຈະໄປ = ຂ້ອຍຈະໄປມື້ອື່ນ','내일 저는 갈 거예요'],['ອາທິດໜ້າ · ອາທິດແລ້ວ · ປີກາຍ','다음 주 · 지난주 · 작년']]}]},
+{type:'drill',title:'시각·날짜 말하기',items:[['지금 몇 시예요?','ດຽວນີ້ຈັກໂມງ?','diao nee jak mong?'],['아침 7시','ເຈັດໂມງເຊົ້າ','jet mong xao'],['오후 3시 반','ບ່າຍສາມໂມງເຄິ່ງ','bai sam mong khoeng'],['오늘은 월요일이에요.','ມື້ນີ້ແມ່ນວັນຈັນ.','mue nee maen wan jan.'],['내일은 일요일이에요.','ມື້ອື່ນແມ່ນວັນອາທິດ.','mue uen maen wan a-thit.'],['4월 14일','ວັນທີສິບສີ່ ເດືອນເມສາ','wan thee sip see duean me-sa'],['몇 시에 닫아요?','ປິດຈັກໂມງ?','pit jak mong?'],['다음 주에 만나요.','ພົບກັນອາທິດໜ້າ.','phop kan a-thit na.']]},
+{type:'voc',title:'시간 어휘',words:[['ນາທີ','na-thee','분'],['ເຄິ່ງ','khoeng','반, 절반'],['ເຊົ້າ','xao','아침'],['ທ່ຽງ','thiang','정오'],['ບ່າຍ','bai','오후'],['ແລງ','laeng','저녁'],['ກາງຄືນ','kang khuen','밤'],['ວັນ','wan','날, 요일'],['ວັນທີ','wan thee','~일 (날짜)'],['ເດືອນ','duean','달, 월'],['ເປີດ','poet','열다'],['ປິດ','pit','닫다'],['ຫ້ອງການ','hong kan','사무실'],['ອາທິດໜ້າ','a-thit na','다음 주'],['ອາທິດແລ້ວ','a-thit laeo','지난주'],['ປີກາຍ','pee kai','작년']],tip:'라오 새해 삐마이는 4월 중순(ເດືອນເມສາ)이에요. 달력에서 확인해 보세요.'},
+{type:'check',title:'확인 문제',qs:[
+{q:'ບ່າຍສອງໂມງ 은 몇 시?',o:['오후 2시','오전 2시','오후 12시'],a:0,keep:true,why:'ບ່າຍ = 오후.'},
+{q:'"목요일"은?',o:['ວັນພະຫັດ','ວັນພຸດ','ວັນສຸກ'],a:0,loOpts:true,why:'ວັນພຸດ 수요일, ວັນສຸກ 금요일.'},
+{q:'"10시 반"은?',o:['ສິບໂມງເຄິ່ງ','ເຄິ່ງສິບໂມງ','ສິບເຄິ່ງນາທີ'],a:0,loOpts:true,why:'숫자 + ໂມງ + ເຄິ່ງ.'},
+{q:'ເດືອນທັນວາ 는 몇 월?',o:['12월','1월','10월'],a:0,keep:true,why:'ທັນວາ = 12월.'},
+{q:'날짜를 말하는 순서는?',o:['일 → 월 → 년','년 → 월 → 일','월 → 일 → 년'],a:0,keep:true,why:'ວັນທີ + 일 + ເດືອນ + 월 + ປີ.'}]}]},
+{id:'p6',no:'B6',title:'위치와 장소',sub:'ຢູ່ + 위치어 · ມີ vs ຢູ່ · ຢູ່ນີ້/ຢູ່ນັ້ນ',parts:[
+{type:'dlg',title:'제 열쇠 어디 있어요?',scene:'게스트하우스에서 민이 주인에게 묻습니다.',lines:[
+['A','ຫ້ອງນ້ຳຢູ່ໃສ?','hong nam yu sai?','화장실 어디 있어요?'],
+['B','ຢູ່ຊັ້ນສອງ, ຂ້າງຫ້ອງນອນ.','yu xan song, khang hong non.','2층 침실 옆에 있어요.'],
+['A','ກະແຈຂອງຂ້ອຍຢູ່ໃສ?','ka-jae khong khoy yu sai?','제 열쇠는 어디 있어요?'],
+['B','ຢູ່ເທິງໂຕະ.','yu thoeng to.','탁자 위에 있어요.'],
+['A','ບໍ່ເຫັນ.','bo hen.','안 보이는데요.'],
+['B','ຢູ່ໃນກະເປົາບໍ່?','yu nai ka-pao bo?','가방 안에 있지 않아요?'],
+['A','ແມ່ນແລ້ວ! ຢູ່ໃນກະເປົາ. ແຖວນີ້ມີທະນາຄານບໍ່?','maen laeo! yu nai ka-pao. thaeo nee mee tha-na-khan bo?','맞네요! 가방 안에 있어요. 이 근처에 은행 있어요?'],
+['B','ມີ, ຢູ່ໜ້າຕະຫຼາດ.','mee, yu na ta-lat.','있어요, 시장 앞에 있어요.']]},
+{type:'gram',title:'어디에 있는지 말하기',points:[
+{h:'① ຢູ່ + 위치어 + 명사',ul:['<span class="lo">ເທິງ</span> 위 · <span class="lo">ລຸ່ມ</span> 아래 · <span class="lo">ໃນ</span> 안 · <span class="lo">ນອກ</span> 밖','<span class="lo">ໜ້າ</span> 앞 · <span class="lo">ຫຼັງ</span> 뒤 · <span class="lo">ຂ້າງ</span> 옆 · <span class="lo">ລະຫວ່າງ</span> 사이 · <span class="lo">ໃກ້</span> 가까이'],ex:[['ແມວຢູ່ລຸ່ມຕັ່ງ','고양이가 의자 아래에 있어요','maeo yu lum tang'],['ທະນາຄານຢູ່ລະຫວ່າງໂຮງແຮມ ແລະ ຕະຫຼາດ','은행은 호텔과 시장 사이에 있어요']],note:'한국어는 "탁자 위"지만 라오어는 "위 탁자(ເທິງໂຕະ)" 순서예요.'},
+{h:'② ມີ(있다·소개) vs ຢູ່(~에 있다·위치)',p:'새로운 것을 소개할 때는 "장소 + ມີ + 사물", 이미 아는 것의 위치는 "사물 + ຢູ່ + 장소".',ex:[['ໃນຫ້ອງມີແມວ','방 안에 고양이가 있어요'],['ແມວຢູ່ໃນຫ້ອງ','(그) 고양이는 방 안에 있어요']]},
+{h:'③ 여기·거기·저기',ul:['<span class="lo">ຢູ່ນີ້</span> 여기 · <span class="lo">ຢູ່ນັ້ນ</span> 거기 · <span class="lo">ຢູ່ພຸ້ນ</span> 저기(멀리, 구어)','<span class="lo">ແຖວນີ້</span> 이 근처']}]},
+{type:'drill',title:'위치 말하기',items:[['책은 가방 안에 있어요.','ປຶ້ມຢູ່ໃນກະເປົາ.','puem yu nai ka-pao.'],['고양이가 탁자 아래에 있어요.','ແມວຢູ່ລຸ່ມໂຕະ.','maeo yu lum to.'],['이 근처에 약국 있어요?','ແຖວນີ້ມີຮ້ານຂາຍຢາບໍ່?','thaeo nee mee han khai ya bo?'],['호텔 앞에 있어요.','ຢູ່ໜ້າໂຮງແຮມ.','yu na hong haem.'],['화장실은 저기 있어요.','ຫ້ອງນ້ຳຢູ່ພຸ້ນ.','hong nam yu phun.'],['은행 옆이에요.','ຢູ່ຂ້າງທະນາຄານ.','yu khang tha-na-khan.'],['집 밖에 차가 있어요.','ນອກເຮືອນມີລົດ.','nok huean mee lot.'],['3층에 있어요.','ຢູ່ຊັ້ນສາມ.','yu xan sam.']]},
+{type:'voc',title:'위치·집·동네',words:[['ເທິງ','thoeng','위'],['ລຸ່ມ','lum','아래'],['ໃນ','nai','안'],['ນອກ','nok','밖'],['ໜ້າ','na','앞 / 얼굴'],['ຫຼັງ','lang','뒤'],['ຂ້າງ','khang','옆'],['ລະຫວ່າງ','la-wang','사이'],['ຫ້ອງນອນ','hong non','침실'],['ໂຕະ','to','탁자, 책상'],['ຕັ່ງ','tang','의자'],['ກະເປົາ','ka-pao','가방'],['ກະແຈ','ka-jae','열쇠'],['ຊັ້ນ','xan','층'],['ແຖວນີ້','thaeo nee','이 근처'],['ທະນາຄານ','tha-na-khan','은행'],['ເຫັນ','hen','보다, 보이다'],['ລົດ','lot','차']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"탁자 위에"는?',o:['ຢູ່ເທິງໂຕະ','ຢູ່ໂຕະເທິງ','ໂຕະຢູ່ເທິງ'],a:0,loOpts:true,why:'위치어가 명사 앞: ເທິງ + ໂຕະ.'},
+{q:'ຫຼັງ 의 뜻은?',o:['뒤','옆','앞'],a:0,why:'ໜ້າ 앞, ຂ້າງ 옆.'},
+{q:'"이 근처에 은행 있어요?"로 알맞은 것은?',o:['ແຖວນີ້ມີທະນາຄານບໍ່?','ທະນາຄານແຖວນີ້ໃສ?','ແຖວນີ້ຢູ່ທະນາຄານ?'],a:0,loOpts:true,why:'존재를 물을 때는 장소 + ມີ + 사물 + ບໍ່.'},
+{q:'ລະຫວ່າງ 의 뜻은?',o:['사이','아래','밖'],a:0,why:'ລະຫວ່າງ A ແລະ B = A와 B 사이.'},
+{q:'"그 가방은 의자 위에 있어요"에 맞는 동사는?',o:['ຢູ່','ມີ','ເປັນ'],a:0,loOpts:true,why:'이미 아는 사물의 위치는 ຢູ່.'}]}]},
+{id:'p7',no:'B7',title:'능력·바람·허락',sub:'V+ໄດ້ · V+ເປັນ · ຢາກ/ຢາກໄດ້ · ຂໍ...ແດ່ໄດ້ບໍ່',parts:[
+{type:'dlg',title:'운전할 줄 알아요?',lines:[
+['A','ເຈົ້າຂັບລົດເປັນບໍ່?','jao khap lot pen bo?','운전할 줄 알아요?'],
+['B','ເປັນ, ແຕ່ມື້ນີ້ຂັບບໍ່ໄດ້. ລົດເພ.','pen, tae mue nee khap bo dai. lot phe.','할 줄 알아요. 그런데 오늘은 못 해요. 차가 고장 났어요.'],
+['A','ຂ້ອຍໄປສົ່ງໄດ້. ຢາກໄປໃສ?','khoy pai song dai. yak pai sai?','제가 데려다줄 수 있어요. 어디 가고 싶어요?'],
+['B','ຢາກໄປໂຮງແຮມ. ຂອບໃຈຫຼາຍໆ.','yak pai hong haem. khop jai lai lai.','호텔에 가고 싶어요. 정말 고마워요.'],
+['A','ບໍ່ເປັນຫຍັງ. ຂໍເບີໂທຂອງເຈົ້າແດ່ໄດ້ບໍ່?','bo pen nyang. kho boe tho khong jao dae dai bo?','괜찮아요. 전화번호 좀 알려 줄 수 있어요?'],
+['B','ໄດ້ເລີຍ.','dai loei.','그럼요.']]},
+{type:'gram',title:'"할 수 있다"가 두 개',points:[
+{h:'① 동사 + ໄດ້ = 상황상 가능·허락',p:'시간·조건이 맞아서 할 수 있다는 뜻이에요. 부정은 동사 + ບໍ່ໄດ້.',ex:[['ມື້ນີ້ໄປໄດ້','오늘은 갈 수 있어요','mue nee pai dai'],['ເຂົ້າບໍ່ໄດ້','들어갈 수 없어요','khao bo dai']],note:'ໄດ້가 동사 앞에 오면(ໄດ້ໄປ) 과거 "~했다"의 뜻이에요. 위치가 중요해요.'},
+{h:'② 동사 + ເປັນ = 배워서 할 줄 앎',ex:[['ລອຍນ້ຳເປັນ','수영할 줄 알아요','loy nam pen'],['ແຕ່ງກິນບໍ່ເປັນ','요리할 줄 몰라요','taeng kin bo pen']]},
+{h:'③ ຢາກ + 동사 / ຢາກໄດ້ + 명사',ex:[['ຢາກໄປລາວ','라오스에 가고 싶어요'],['ຢາກໄດ້ເສື້ອໃໝ່','새 옷을 갖고 싶어요']]},
+{h:'④ 허락과 부탁의 세 단계',ul:['<span class="lo">… ໄດ້ບໍ່?</span> ~해도 돼요? (ຖ່າຍຮູບໄດ້ບໍ່? 사진 찍어도 돼요?)','<span class="lo">ຂໍ … ແດ່</span> ~ 좀 주세요/할게요','<span class="lo">ຂໍ … ແດ່ໄດ້ບໍ່?</span> ~ 좀 해 주실 수 있어요? (가장 공손)']}]},
+{type:'drill',title:'능력·부탁 말하기',items:[['수영할 줄 알아요?','ລອຍນ້ຳເປັນບໍ່?','loy nam pen bo?'],['오늘은 못 가요.','ມື້ນີ້ໄປບໍ່ໄດ້.','mue nee pai bo dai.'],['사진 찍어도 돼요?','ຖ່າຍຮູບໄດ້ບໍ່?','thai hup dai bo?'],['라오 음식 요리할 줄 알아요.','ແຕ່ງກິນອາຫານລາວເປັນ.','taeng kin a-han lao pen.'],['새 휴대폰을 갖고 싶어요.','ຢາກໄດ້ໂທລະສັບໃໝ່.','yak dai tho-la-sap mai.'],['좀 도와주실 수 있어요?','ຊ່ວຍແດ່ໄດ້ບໍ່?','xuay dae dai bo?'],['노래할 줄 몰라요.','ຮ້ອງເພງບໍ່ເປັນ.','hong pheng bo pen.'],['물 좀 주실 수 있어요?','ຂໍນ້ຳແດ່ໄດ້ບໍ່?','kho nam dae dai bo?']]},
+{type:'voc',title:'능력·활동 어휘',words:[['ຂັບລົດ','khap lot','운전하다'],['ລອຍນ້ຳ','loy nam','수영하다'],['ແຕ່ງກິນ','taeng kin','요리하다'],['ຮ້ອງເພງ','hong pheng','노래하다'],['ຫຼິ້ນ','lin','놀다, (운동·게임을) 하다'],['ບານເຕະ','ban te','축구'],['ຖ່າຍຮູບ','thai hup','사진 찍다'],['ໂທລະສັບ','tho-la-sap','전화, 휴대폰'],['ເບີໂທ','boe tho','전화번호'],['ໂທ','tho','전화하다'],['ເສື້ອ','suea','윗옷, 셔츠'],['ໃໝ່','mai','새롭다'],['ເພ','phe','고장 나다'],['ສົ່ງ','song','데려다주다, 보내다'],['ຊ່ວຍ','xuay','돕다'],['ເຂົ້າ','khao','들어가다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"수영할 줄 몰라요"는?',o:['ລອຍນ້ຳບໍ່ເປັນ','ບໍ່ລອຍນ້ຳໄດ້','ລອຍນ້ຳບໍ່ແມ່ນ'],a:0,loOpts:true,why:'배운 능력은 V + ເປັນ, 부정은 V + ບໍ່ເປັນ.'},
+{q:'ມື້ນີ້ໄປບໍ່ໄດ້ 의 뜻은?',o:['오늘은 갈 수 없어요','오늘은 안 갔어요','오늘은 가고 싶지 않아요'],a:0,why:'V + ບໍ່ໄດ້ = (상황상) 할 수 없다.'},
+{q:'"새 옷을 갖고 싶어요"에 들어갈 말: ___ເສື້ອໃໝ່',o:['ຢາກໄດ້','ຢາກ','ໄດ້'],a:0,loOpts:true,why:'명사를 원할 때는 ຢາກໄດ້ + 명사.'},
+{q:'가장 공손한 부탁은?',o:['ຂໍນ້ຳແດ່ໄດ້ບໍ່?','ເອົານ້ຳ','ນ້ຳ!'],a:0,loOpts:true,why:'ຂໍ ... ແດ່ໄດ້ບໍ່?'},
+{q:'ໄດ້ໄປ (ໄດ້가 동사 앞) 의 뜻은?',o:['갔다','갈 수 있다','가고 싶다'],a:0,keep:true,why:'동사 앞의 ໄດ້는 과거, 뒤의 ໄດ້는 가능.'}]}]},
+{id:'p8',no:'B8',title:'묘사하기: 형용사·색·정도',sub:'명사 + 형용사 · ຫຼາຍ/ແທ້/ໂພດ · V + ເບິ່ງ',parts:[
+{type:'dlg',title:'다른 색 있어요?',scene:'옷 가게에서.',lines:[
+['A','ເສື້ອໂຕນີ້ມີສີອື່ນບໍ່?','suea to nee mee see uen bo?','이 셔츠 다른 색 있어요?'],
+['B','ມີສີຂາວ, ສີດຳ ແລະ ສີແດງ.','mee see khao, see dam lae see daeng.','흰색, 검은색, 빨간색이 있어요.'],
+['A','ເອົາສີຂາວ. ແຕ່ໂຕນີ້ນ້ອຍໂພດ.','ao see khao. tae to nee noy phot.','흰색으로 할게요. 그런데 이건 너무 작아요.'],
+['B','ໂຕນີ້ໃຫຍ່ກວ່າ. ລອງໃສ່ເບິ່ງ.','to nee nyai kwa. long sai boeng.','이게 더 커요. 한번 입어 보세요.'],
+['A','ງາມຫຼາຍ! ພໍດີເລີຍ.','ngam lai! pho dee loei.','정말 예뻐요! 딱 맞아요.'],
+['B','ເຈົ້າໃສ່ສີຂາວແລ້ວງາມແທ້.','jao sai see khao laeo ngam thae.','흰색 입으니 정말 잘 어울려요.']]},
+{type:'gram',title:'꾸미는 말은 뒤에',points:[
+{h:'① 명사 + 형용사 = 꾸밈 · 명사 + ນີ້ + 형용사 = 서술',ex:[['ເຮືອນໃຫຍ່','큰 집','huean nyai'],['ເຮືອນຫຼັງນີ້ໃຫຍ່','이 집은 커요','huean lang nee nyai'],['ເສື້ອສີແດງ','빨간 셔츠','suea see daeng']],note:'색은 ສີ(색) + 색 이름: ສີແດງ 빨강. 꾸밀 때도 ສີ를 붙여요.'},
+{h:'② 정도를 나타내는 말 (형용사 뒤)',ul:['<span class="lo">ຫຼາຍ</span> 아주 · <span class="lo">ແທ້</span> 정말 · <span class="lo">ໂພດ</span> 너무(지나침)','<span class="lo">ໜ້ອຍໜຶ່ງ</span> 조금 · <span class="lo">ພໍດີ</span> 딱 알맞게','반복 <span class="lo">ໆ</span>로 부드럽게: <span class="lo">ດີໆ</span> 좋게좋게, <span class="lo">ງາມໆ</span> 예쁘게'],ex:[['ແພງໂພດ · ແຊບແທ້ · ຮ້ອນໜ້ອຍໜຶ່ງ','너무 비싸요 · 정말 맛있어요 · 조금 더워요']]},
+{h:'③ 동사 + ເບິ່ງ = "~해 보다"',p:'ລອງ(시도하다)과 함께 쓰면 더 자연스러워요.',ex:[['ລອງໃສ່ເບິ່ງ · ລອງຊີມເບິ່ງ','입어 보세요 · 맛보세요','long sai boeng · long xim boeng']],note:'대화의 ກວ່າ(더)는 중급에서 비교급으로 자세히 배워요.'}]},
+{type:'drill',title:'묘사하기',items:[['큰 집','ເຮືອນໃຫຍ່','huean nyai'],['이 가방은 너무 비싸요.','ກະເປົາໜ່ວຍນີ້ແພງໂພດ.','ka-pao nuay nee phaeng phot.'],['파란 차','ລົດສີຟ້າ','lot see fa'],['오늘은 조금 추워요.','ມື້ນີ້ໜາວໜ້ອຍໜຶ່ງ.','mue nee nao noy neung.'],['한번 맛보세요.','ລອງຊີມເບິ່ງ.','long xim boeng.'],['그 사람은 키가 커요.','ລາວສູງ.','lao sung.'],['정말 예뻐요!','ງາມແທ້!','ngam thae!'],['새 신발','ເກີບໃໝ່','koep mai']]},
+{type:'voc',title:'색·형용사',words:[['ສີແດງ','see daeng','빨간색'],['ສີຂາວ','see khao','흰색'],['ສີດຳ','see dam','검은색'],['ສີຂຽວ','see khiao','초록색'],['ສີຟ້າ','see fa','파란색'],['ສີເຫຼືອງ','see lueang','노란색'],['ໃຫຍ່','nyai','크다'],['ນ້ອຍ','noy','작다'],['ຍາວ','nyao','길다'],['ສັ້ນ','san','짧다'],['ເກົ່າ','kao','낡다, 오래되다'],['ສູງ','sung','높다, 키가 크다'],['ໄວ','wai','빠르다'],['ງາມ','ngam','아름답다'],['ໃສ່','sai','입다, 넣다'],['ລອງ','long','시도하다'],['ພໍດີ','pho dee','딱 맞다'],['ເກີບ','koep','신발']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"빨간 셔츠"는?',o:['ເສື້ອສີແດງ','ສີແດງເສື້ອ','ແດງເສື້ອ'],a:0,loOpts:true,why:'명사 + (ສີ +) 형용사.'},
+{q:'ແພງໂພດ 의 뜻은?',o:['너무 비싸요','조금 비싸요','안 비싸요'],a:0,why:'ໂພດ = 지나치게.'},
+{q:'"입어 보세요"는?',o:['ລອງໃສ່ເບິ່ງ','ໃສ່ແລ້ວ','ບໍ່ໃສ່'],a:0,loOpts:true,why:'(ລອງ +) V + ເບິ່ງ.'},
+{q:'ສີຂຽວ 는 무슨 색?',o:['초록색','노란색','파란색'],a:0,why:'ສີເຫຼືອງ 노랑, ສີຟ້າ 파랑.'},
+{q:'"이 집은 커요"로 알맞은 것은?',o:['ເຮືອນຫຼັງນີ້ໃຫຍ່','ໃຫຍ່ເຮືອນຫຼັງນີ້','ເຮືອນໃຫຍ່ຫຼັງ'],a:0,loOpts:true,why:'명사 + 분류사 + ນີ້ + 형용사(서술).'}]}]}
+];
+
+</script>
+<script>
+(function(){
+var $=LP.$,$$=LP.$$,esc=LP.esc;
+var KEY=PAGE.key;
+var S=LP.load(KEY,{done:{},srs:{},xp:0,days:[],xpDay:{},goal:30,hideKo:false,hideRo:false,quiz:{}});
+function save(){LP.save(KEY,S)}
+function gain(n){var t=LP.today();S.xp+=n;S.xpDay[t]=(S.xpDay[t]||0)+n;if(S.days.indexOf(t)<0)S.days.push(t);var k=Object.keys(S.xpDay).sort();while(k.length>14)delete S.xpDay[k.shift()];save();dash()}
+var NAMES={dlg:'회화',gram:'문법',drill:'패턴 연습',voc:'어휘',check:'확인 문제',html:'개념',read:'읽기'};
+function lo(s){return '<span class="lo">'+s+'</span>'}
+function part(u,p,i){var k=u.id+'-'+i,h='<div class="part" id="'+k+'"><div class="part-h"><h4><em>'+(p.label||NAMES[p.type])+'</em>'+p.title+'</h4><label class="chk"><input type="checkbox" data-k="'+k+'"> 완료</label></div>';
+if(p.scene)h+='<p class="scene">'+p.scene+'</p>';
+if(p.type==='dlg'){h+='<div class="dlg">'+p.lines.map(function(l){return '<div class="line'+(l[0]==='B'?' b':'')+'"><span class="sp">'+l[0]+'</span><div><p class="lo say-t">'+l[1]+'</p><p class="ro">'+l[2]+'</p><p class="ko">'+l[3]+'</p></div></div>'}).join('')+'</div>'}
+if(p.type==='gram'){h+=p.points.map(function(g){var s='<div class="gp"><b>'+g.h+'</b>';if(g.p)s+='<p>'+g.p+'</p>';if(g.ul)s+='<ul>'+g.ul.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';if(g.ex)s+='<div class="ex">'+g.ex.map(function(e){return '<p><span class="lo">'+e[0]+'</span>'+(e[2]?' <span class="ro">'+e[2]+'</span>':'')+'<br><span class="ko">'+e[1]+'</span></p>'}).join('')+'</div>';if(g.note)s+='<p class="small muted">'+g.note+'</p>';return s+'</div>'}).join('')}
+if(p.type==='drill'){h+='<p class="small muted" style="margin:0 0 8px">'+(p.frame||'한국어를 보고 라오어로 말해 본 뒤 눌러서 확인하세요.')+'</p><div class="drill">'+p.items.map(function(d){return '<button type="button" class="dr"><span class="q">'+d[0]+'</span><span class="a" hidden><span class="lo">'+d[1]+'</span> <span class="ro">'+d[2]+'</span></span></button>'}).join('')+'</div>'}
+if(p.type==='voc'){h+='<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>'+p.words.map(function(w){return '<tr><td class="lo say-t">'+w[0]+'</td><td>'+w[1]+'</td><td>'+w[2]+'</td></tr>'}).join('')+'</tbody></table>'}
+if(p.type==='html'){h+=p.html}
+if(p.type==='read'){h+='<div class="readbox">'+p.lines.map(function(l){return '<p><span class="lo say-t">'+l[0]+'</span><br><span class="ro">'+l[1]+'</span><br><span class="ko">'+l[2]+'</span></p>'}).join('')+'</div>'}
+if(p.type==='check'){h+='<div class="chkq" data-u="'+k+'"><p class="small muted" style="margin:0">'+p.qs.length+'문항 · 풀고 나면 해설이 나와요.</p><button class="btn sm" type="button" data-start="'+k+'" style="margin-top:8px">문제 풀기</button><div class="qarea"></div></div>'}
+if(p.tip)h+='<p class="tip">'+p.tip+'</p>';
+return h+'</div>'}
+var html='',lastLv=null;
+UNITS.forEach(function(u,ui){if(u.group&&u.group!==lastLv){lastLv=u.group;html+='<div class="level-head"><h3>'+u.group+'</h3></div>'}
+html+='<details class="unit" id="'+u.id+'"><summary><span class="uno">'+(u.no||ui+1)+'</span><span class="uinfo"><b>'+u.title+'</b><span>'+u.sub+'</span></span><span class="ustat" data-ustat="'+u.id+'">0/'+u.parts.length+'</span><span class="chev">›</span></summary><div class="ubody">'+(u.intro?'<p class="intro">'+u.intro+'</p>':'')+u.parts.map(function(p,i){return part(u,p,i)}).join('')+'<div class="unit-actions"><a class="btn ghost sm" href="#review" data-scope="'+u.id+'">이 유닛 단어 복습</a>'+(UNITS[ui+1]?'<button class="btn sm" type="button" data-next="'+UNITS[ui+1].id+'">다음 유닛 ›</button>':'')+'</div></div></details>'});
+$('#course-list').innerHTML=html;
+/* widgets */
+if(window.WIDGETS)WIDGETS.forEach(function(f){f()});
+/* checkboxes */
+$$('input[data-k]').forEach(function(cb){var k=cb.dataset.k;cb.checked=!!S.done[k];cb.addEventListener('change',function(){if(cb.checked){S.done[k]=1;gain(10)}else{delete S.done[k];save();dash()}units()})});
+function nDone(u){return u.parts.filter(function(p,i){return S.done[u.id+'-'+i]}).length}
+function units(){UNITS.forEach(function(u){var n=nDone(u),el=$('[data-ustat="'+u.id+'"]');el.textContent=n===u.parts.length?'완료 ✓':n+'/'+u.parts.length;el.classList.toggle('ok',n===u.parts.length)})}
+$$('[data-next]').forEach(function(b){b.addEventListener('click',function(){var d=$('#'+b.dataset.next);$$('details.unit').forEach(function(x){x.open=false});d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})})});
+$$('.dr').forEach(function(b){b.addEventListener('click',function(){var a=b.querySelector('.a');a.hidden=!a.hidden;b.classList.toggle('open',!a.hidden);if(!a.hidden)LP.speak(a.querySelector('.lo').textContent)})});
+/* unit checks */
+$$('[data-start]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.start,ui=k.split('-'),u=UNITS.filter(function(x){return x.id===ui[0]})[0],p=u.parts[+ui[1]];runCheck(b.parentNode.querySelector('.qarea'),p.qs,k);b.textContent='다시 풀기'})});
+function runCheck(box,qs,k){var i=0,sc=0,order=LP.shuffle(qs);
+function show(){var q=order[i];if(!q){var pct=Math.round(sc/order.length*100);S.quiz[k]=Math.max(S.quiz[k]||0,pct);box.innerHTML='<div class="fb '+(pct>=80?'ok':'')+'"><b>'+sc+' / '+order.length+'</b> · '+(pct>=80?'통과! 이 파트를 완료로 표시했어요.':'80% 이상이면 통과예요. 위 내용을 한 번 더 보고 다시 풀어 보세요.')+'</div>';if(pct>=80){var cb=$('input[data-k="'+k+'"]');if(!cb.checked){cb.checked=true;S.done[k]=1;gain(10);units()}}gain(sc*2);return}
+var opts=q.o.map(function(t,j){return {t:t,j:j}});if(!q.keep)opts=LP.shuffle(opts);
+box.innerHTML='<p class="small muted" style="margin:12px 0 0">'+(i+1)+' / '+order.length+'</p><p style="margin:4px 0 0;font-weight:700">'+q.q+'</p>'+(q.lo?'<p class="lo" style="font-size:24px;margin:6px 0 0">'+q.lo+'</p>':'')+'<div class="opts">'+opts.map(function(o){return '<button type="button" data-j="'+o.j+'"'+(q.loOpts?' class="lo"':'')+'>'+o.t+'</button>'}).join('')+'</div><div class="fbx"></div>';
+$$('.opts button',box).forEach(function(bt){bt.addEventListener('click',function(){if(box.dataset.lock)return;box.dataset.lock=1;var ok=+bt.dataset.j===q.a;if(ok)sc++;$$('.opts button',box).forEach(function(x){if(+x.dataset.j===q.a)x.classList.add('right')});if(!ok)bt.classList.add('wrong');
+$('.fbx',box).innerHTML='<div class="fb '+(ok?'ok':'no')+'">'+(ok?'정답! ':'오답 · ')+(q.why||'')+'</div><button class="btn sm" type="button" style="margin-top:10px">다음</button>';$('.fbx button',box).addEventListener('click',function(){delete box.dataset.lock;i++;show()})})})}
+show()}
+/* toggles */
+function tog(id,key,cls){var el=$('#'+id);el.checked=!!S[key];document.body.classList.toggle(cls,!!S[key]);el.addEventListener('change',function(){S[key]=el.checked;save();document.body.classList.toggle(cls,el.checked)})}
+tog('hideKo','hideKo','hide-ko');tog('hideRo','hideRo','hide-ro');
+$$('.dlg .ko,.readbox .ko').forEach(function(p){p.addEventListener('click',function(){p.classList.toggle('show')})});
+LP.onVoice(function(){$$('.say-t').forEach(function(el){var b=document.createElement('button');b.type='button';b.className='say';b.textContent='▶';b.setAttribute('aria-label','듣기');b.addEventListener('click',function(e){e.stopPropagation();LP.speak(el.firstChild.textContent)});el.appendChild(b)});$('#voiceNote').textContent='기기의 라오어 음성으로 ▶ 버튼을 눌러 들을 수 있어요.'});
+/* words */
+var WORDS=[];UNITS.forEach(function(u){u.parts.forEach(function(p){if(p.type==='voc')p.words.forEach(function(w,i){WORDS.push({id:u.id+'-'+WORDS.length,lo:w[0],ro:w[1],ko:w[2],unit:u.id})})})});
+/* dashboard */
+var gl=$('#goal');gl.value=String(S.goal);gl.addEventListener('change',function(){S.goal=+gl.value;save();dash()});
+function dash(){var tot=0,dn=0;UNITS.forEach(function(u){tot+=u.parts.length;dn+=nDone(u)});
+$('#sStreak').textContent=LP.streak(S.days)+'일';$('#sXp').textContent=S.xp.toLocaleString();$('#sDone').textContent=(tot?Math.round(dn/tot*100):0)+'%';
+$('#sWords').textContent=WORDS.filter(function(w){return S.srs[w.lo]&&S.srs[w.lo].b>=4}).length+' / '+WORDS.length;
+$('#pBar').style.width=(tot?dn/tot*100:0)+'%';
+var tx=S.xpDay[LP.today()]||0;$('#goalTxt').textContent=tx+' / '+S.goal+' XP'+(tx>=S.goal?' · 오늘 목표 달성!':'');$('#goalBar').style.width=Math.min(100,tx/S.goal*100)+'%';
+var nx=UNITS.filter(function(u){return nDone(u)<u.parts.length})[0];$('#nextTxt').textContent=nx?'다음: '+(nx.no||'')+' '+nx.title:'모든 유닛을 끝냈어요. 종합 연습 페이지로 넘어가세요.';boxes()}
+$('#nextBtn').addEventListener('click',function(){var nx=UNITS.filter(function(u){return nDone(u)<u.parts.length})[0];if(!nx){location.hash='#review';return}var d=$('#'+nx.id);d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})});
+/* SRS */
+var IV=[0,1,3,7,16,35],DAY=864e5,queue=[],cur=null,flip=false;
+var sc=$('#scope');sc.innerHTML='<option value="all">전체 유닛</option><option value="due">복습할 차례만</option>'+UNITS.filter(function(u){return u.parts.some(function(p){return p.type==='voc'})}).map(function(u){return '<option value="'+u.id+'">'+(u.no||'')+' '+u.title+'</option>'}).join('');
+$$('[data-scope]').forEach(function(a){a.addEventListener('click',function(){sc.value=a.dataset.scope;build()})});
+function scope(){var v=sc.value,now=Date.now();if(v==='all')return WORDS;if(v==='due')return WORDS.filter(function(w){return S.srs[w.lo]&&S.srs[w.lo].due<=now});return WORDS.filter(function(w){return w.unit===v})}
+function build(){var ws=scope(),now=Date.now();var due=ws.filter(function(w){return S.srs[w.lo]&&S.srs[w.lo].due<=now});var fresh=ws.filter(function(w){return !S.srs[w.lo]}).slice(0,12);queue=LP.shuffle(due).concat(fresh);next()}
+function next(){flip=false;$('#fcBack').hidden=true;$('#fcGrade').hidden=true;$('#fcHint').hidden=false;cur=queue.shift()||null;var rev=$('#fcRev').checked,f=$('#fcFront');
+if(!cur){f.textContent='끝!';f.classList.remove('lo');f.style.fontSize='32px';$('#fcHint').textContent='지금 복습할 카드를 모두 끝냈어요. 범위를 바꾸거나 내일 다시 오세요.';$('#fcInfo').textContent='남은 카드 0장';return}
+$('#fcHint').textContent='탭해서 뜻 확인';f.textContent=rev?cur.ko:cur.lo;f.classList.toggle('lo',!rev);f.style.fontSize=rev?'28px':'';$('#fcRo').textContent=cur.ro;var k=$('#fcKo');k.textContent=rev?cur.lo:cur.ko;k.className=rev?'lo':'';k.style.fontSize=rev?'34px':'18px';
+var st=S.srs[cur.lo];$('#fcInfo').textContent='남은 카드 '+(queue.length+1)+'장 · '+(st?'숙련 '+st.b+'단계':'새 단어')}
+$('#fcCard').addEventListener('click',function(){if(!cur||flip)return;flip=true;$('#fcBack').hidden=false;$('#fcGrade').hidden=false;$('#fcHint').hidden=true;LP.speak(cur.lo)});
+$('#fcCard').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();this.click()}});
+$$('#fcGrade button').forEach(function(b){b.addEventListener('click',function(){if(!cur)return;var g=+b.dataset.g,st=S.srs[cur.lo]||{b:0,due:0},now=Date.now();if(g===0){st.b=1;st.due=now+60e3;queue.splice(Math.min(3,queue.length),0,cur)}else if(g===1){st.b=Math.max(1,st.b);st.due=now+Math.max(.25,IV[st.b]/2)*DAY}else{st.b=Math.min(5,st.b+(g===3?2:1));st.due=now+IV[st.b]*DAY}S.srs[cur.lo]=st;gain(2);next()})});
+$('#fcRev').addEventListener('change',build);sc.addEventListener('change',build);
+function boxes(){var c=[0,0,0,0,0,0];WORDS.forEach(function(w){var s=S.srs[w.lo];c[s?s.b:0]++});$('#boxes').innerHTML=c.map(function(n,i){return '<div><b>'+n+'</b>'+i+'단계</div>'}).join('')}
+/* tabs */
+$$('.tabs button').forEach(function(b){b.addEventListener('click',function(){$$('.tabs button',b.parentNode).forEach(function(x){x.classList.toggle('on',x===b)});$$('.pane').forEach(function(p){p.classList.toggle('on',p.dataset.pane===b.dataset.tab)})})});
+LP.backup(KEY,function(){return S},function(o){S=Object.assign(S,o)});
+units();dash();build();
+})();
+
+</script>
+<script src="inapp.js"></script>
+</body>
+</html>

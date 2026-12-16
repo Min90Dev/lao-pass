@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라오스어 고급 완성</title>
+<meta name="claude:search" content="라오스어(라오어) 고급 학습 페이지. 격식과 높임(ທ່ານ, ເພິ່ນ, ກະລຸນາ), 양보·대조·강조(ເຖິງວ່າ, ບໍ່ພຽງແຕ່, ສ່ວນ), 목적·결과·가정(ເພື່ອ, ຈົນ, ຖ້າ...ຄົງ), 추측과 문말 조사(ຄົງຈະ, ອາດຈະ, ເນາະ, ເດີ້, ດອກ), 회의와 업무, 뉴스와 사회, 바씨·탁발 같은 문화와 의례, 의견 펼치기와 ໃຈ 표현까지 8개 유닛을 회화, 문법, 패턴 연습, 읽기, 어휘, 확인 문제로 공부한다.">
+<style>:root{--lv:#7e22ce;--lvd:#c58bff;--h1:#2a0d45;--h2:#7e22ce}
+:root{color-scheme:light dark;--bg:#f6f4ef;--surface:#fff;--surface2:#f0ede6;--ink:#1d1b26;--muted:#6b6878;--line:#e3dfd5;--accent:var(--lv);--accent-ink:#fff;--gold:#a8691a;--danger:#b91c1c;--ok:#15803d;--shadow:0 1px 2px rgba(20,18,30,.06),0 8px 24px rgba(20,18,30,.06)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121118;--surface:#1b1a23;--surface2:#24222e;--ink:#ecebf2;--muted:#a3a0b2;--line:#2f2d3a;--accent:var(--lvd);--accent-ink:#0b0b12;--gold:#f0b44c;--danger:#f87171;--ok:#4ade80;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#121118;--surface:#1b1a23;--surface2:#24222e;--ink:#ecebf2;--muted:#a3a0b2;--line:#2f2d3a;--accent:var(--lvd);--accent-ink:#0b0b12;--gold:#f0b44c;--danger:#f87171;--ok:#4ade80;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25)}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.lo,[lang=lo]{font-family:"Noto Sans Lao","Noto Sans Lao UI","Phetsarath OT","Saysettha OT","Lao Sangam MN","Lao UI",sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(135deg,var(--h1) 0%,var(--h2) 58%,#b7791f 150%);color:#fff;padding:36px 0 30px}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:15px;opacity:.95}.brand .lo{font-size:20px}
+.pill{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.18;margin:20px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;max-width:660px;opacity:.93}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.hero .cta a{color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14)}
+.hero .cta a.main{background:#fff;color:var(--h1);font-weight:800;border-color:#fff}
+.facts{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:13px;opacity:.9}
+nav.series{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav.series .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+nav.series a,nav.series span{flex:none;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;text-decoration:none;color:var(--muted);border:1px solid var(--line);white-space:nowrap}
+nav.series a:hover{color:var(--ink)}
+nav.series a.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+nav.series span{opacity:.5}
+nav.series b{flex:none;font-size:12px;color:var(--muted);align-self:center;padding:0 2px 0 8px}
+main{padding:28px 0 60px}
+section{margin:0 0 38px}
+h2{font-size:24px;letter-spacing:-.01em;margin:0 0 6px;line-height:1.25}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:820px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.g2{grid-template-columns:minmax(0,1fr)}}
+.stat b{display:block;font-size:28px;line-height:1.1;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:10px 15px;min-height:44px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:6px 11px;min-height:36px;font-size:13px;border-radius:9px}
+.btn:disabled{opacity:.4;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid currentColor}
+.bar{height:8px;background:var(--surface2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;width:0;transition:width .4s}
+select,input[type=text],input[type=number],textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;max-width:100%}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--muted)}.small{font-size:13px}
+.ro{color:var(--gold);font-size:13.5px;font-style:italic}
+.ko{color:var(--muted);font-size:14px}
+.tabs{display:flex;gap:6px;background:var(--surface2);padding:4px;border-radius:12px;width:max-content;max-width:100%;overflow-x:auto}
+.tabs button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:14px;padding:8px 14px;border-radius:9px;cursor:pointer;white-space:nowrap;min-height:40px}
+.tabs button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.opts{display:grid;gap:8px;margin-top:14px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:12px 14px;min-height:48px;font:inherit;font-size:16px;cursor:pointer}
+.opts button.lo{font-size:20px}
+.opts button.pick{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.opts button.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.opts button.wrong{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent)}
+.fb{font-size:14px;margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--surface2)}
+.fb.ok{background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.fb.no{background:color-mix(in srgb,var(--danger) 10%,transparent)}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;min-height:54px;padding:8px;border-radius:12px;background:var(--surface2);margin-top:10px}
+.tiles button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;min-height:44px;font-size:20px;cursor:pointer}
+.tiles.ans{background:transparent;border:2px dashed var(--line)}
+.tip{font-size:13.5px;background:color-mix(in srgb,var(--gold) 12%,transparent);border-radius:10px;padding:10px 12px;margin-top:10px}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
+footer{padding:0 16px 40px;color:var(--muted);font-size:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.nx{text-decoration:none;color:var(--ink);display:grid;gap:4px}.nx b{color:var(--accent);font-size:16px}a{color:var(--accent)}
+.level-head{margin:26px 0 10px}.level-head h3{font-size:19px;margin:0}
+details.unit{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);margin:0 0 12px;overflow:hidden}
+details.unit>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;gap:14px;align-items:center}
+details.unit>summary::-webkit-details-marker{display:none}
+.uno{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;flex:none;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-size:15px}
+.uinfo{flex:1}.uinfo b{display:block;font-size:16px}.uinfo span{color:var(--muted);font-size:13px}
+.ustat{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}.ustat.ok{color:var(--ok)}
+.chev{transition:transform .2s;color:var(--muted)}details[open] .chev{transform:rotate(90deg)}
+.ubody{padding:0 18px 18px;border-top:1px solid var(--line)}
+.intro{margin:14px 0 0;font-size:15px}
+.part{margin-top:20px}
+.part-h{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.part-h h4{margin:0;font-size:15.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.part-h h4 em{font-style:normal;font-size:11px;font-weight:800;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:1px 6px}
+.chk{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:600;background:var(--surface2);padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.chk input{accent-color:var(--accent);width:18px;height:18px}
+.scene{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+.dlg{display:grid;gap:10px}
+.line{display:flex;gap:10px;align-items:flex-start}
+.sp{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;background:var(--surface2)}
+.line.b .sp{background:var(--accent);color:var(--accent-ink)}
+.line p,.readbox p{margin:0}
+.line .lo{font-size:19px;line-height:1.55}
+body.hide-ko .dlg .ko,body.hide-ko .readbox .ko{filter:blur(5px);cursor:pointer}
+body.hide-ko .ko.show{filter:none!important}
+body.hide-ro .ro{display:none}
+.gp{background:var(--surface2);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.gp b{display:block;margin-bottom:4px}
+.gp p{margin:4px 0;font-size:15px}
+.gp ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.ex{margin-top:8px;padding-left:10px;border-left:3px solid var(--accent);display:grid;gap:6px}
+.ex .lo{font-size:18px}
+.drill{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:600px){.drill{grid-template-columns:minmax(0,1fr)}}
+.dr{text-align:left;border:1px dashed var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:10px 12px;min-height:48px;font:inherit;font-size:15px;cursor:pointer;display:grid;gap:2px}
+.dr.open{border-style:solid;border-color:var(--accent)}
+.dr .lo{font-size:19px}
+.readbox{display:grid;gap:12px;background:var(--surface2);border-radius:12px;padding:14px}
+.readbox .lo{font-size:19px}
+table.vocab{width:100%;border-collapse:collapse;font-size:14.5px}
+table.vocab th{text-align:left;font-size:12px;color:var(--muted);font-weight:700;padding:6px 8px;border-bottom:1px solid var(--line)}
+table.vocab td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+table.vocab td:first-child{font-size:19px;white-space:nowrap}
+table.vocab td:nth-child(2){color:var(--gold);font-style:italic;font-size:13.5px}
+.say{background:none;border:0;cursor:pointer;color:var(--accent);font-size:13px;padding:0 6px;min-height:28px}
+.unit-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chkq{background:var(--surface2);border-radius:12px;padding:12px 14px}
+.chkq .opts button{background:var(--surface)}
+.fc{min-height:220px;display:grid;place-items:center;text-align:center;cursor:pointer;user-select:none;background:var(--surface2);border-radius:14px;margin-top:10px;padding:16px}
+.fc .big{font-size:clamp(34px,8vw,54px);line-height:1.35}
+.fc .r{color:var(--gold);font-style:italic}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.grade button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 4px;min-height:48px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.grade button small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+.grade .g0{border-color:var(--danger);color:var(--danger)}
+.pane{display:none;margin-top:14px}.pane.on{display:block}
+.boxes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:10px}
+.boxes div{background:var(--surface2);border-radius:10px;padding:8px 4px;text-align:center;font-size:12px}
+.boxes b{display:block;font-size:18px}
+.chart{width:100%;border-collapse:collapse;font-size:14px}
+.chart th,.chart td{border:1px solid var(--line);padding:7px 8px;text-align:center;vertical-align:middle}
+.chart th{background:var(--surface2);font-size:12.5px}
+.chart td .lo{font-size:22px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+.cg{border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;background:var(--surface)}
+.cg .lo{display:block;font-size:30px;line-height:1.3}
+.cg small{display:block;font-size:12px;color:var(--muted)}
+.cg.h{border-top:4px solid #c2410c}.cg.m{border-top:4px solid #0f766e}.cg.l{border-top:4px solid #1d4ed8}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:6px 0 10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.calc{display:grid;gap:10px;background:var(--surface2);border-radius:12px;padding:14px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 12px;min-height:44px;font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.calc .out{font-size:20px;font-weight:800}
+.contour{display:block;width:100%;max-width:220px;height:60px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="top"><div class="brand"><span class="lo">ພາສາລາວ ຂັ້ນສູງ</span> · Lao Path 고급 완성</div><button id="themeBtn" class="pill" type="button">화면 테마</button></div>
+<h1>고급 완성<br>격식 있게, 논리적으로, 문화까지</h1>
+<p>중급 문장에 높임과 논리를 더해요. 공식 이메일, 회의, 뉴스 기사, 의례의 말, 의견문까지 어른스러운 라오어를 8개 유닛으로 익혀요. 유닛마다 실제 글 형식을 본뜬 읽기 글이 있어요.</p>
+<div class="cta"><a class="main" href="#course">유닛 시작하기</a><a href="#goal-list">고급 완성 기준</a><a href="#review">복습 센터</a><a href="a-prac.html">종합 연습 →</a></div>
+<div class="facts"><span>● 8유닛 · 48파트</span><span>● 어휘 144개</span><span>● 읽기 글 8편</span><span>● 확인 문제 48개</span></div>
+</div></header>
+<nav class="series" aria-label="라오어 시리즈"><div class="wrap"><a href="base.html">기초 코스</a><b>기초</b><a href="b-study.html">완성</a><a href="b-prac.html">연습</a><a href="b-test.html">레벨 테스트</a><b>중급</b><a href="i-study.html">완성</a><a href="i-prac.html">연습</a><a href="i-test.html">레벨 테스트</a><b>고급</b><a class="on" aria-current="page" href="#">완성</a><a href="a-prac.html">연습</a><a href="a-test.html">레벨 테스트</a><b>더 깊이</b><a href="deep.html">심화 과정</a></div></nav>
+<main class="wrap">
+<section id="dash">
+<h2>오늘의 학습</h2>
+<p class="sub">진도·연속 학습일·단어 숙련도가 이 브라우저에 저장돼요. 다른 기기로 옮길 땐 맨 아래 백업 코드를 쓰세요.</p>
+<div class="grid g4">
+<div class="card stat"><b id="sStreak">0일</b><span>연속 학습</span></div>
+<div class="card stat"><b id="sXp">0</b><span>이 페이지 XP</span></div>
+<div class="card stat"><b id="sDone">0%</b><span>파트 완료율</span></div>
+<div class="card stat"><b id="sWords">0 / 0</b><span>익힌 단어 (숙련 4단계+)</span></div>
+</div>
+<div class="card" style="margin-top:14px">
+<div class="bar"><i id="pBar"></i></div>
+<div class="row" style="justify-content:space-between;margin-top:14px">
+<div><b>오늘 목표</b> <span class="muted small" id="goalTxt">0 / 30 XP</span></div>
+<label class="row small">하루 목표 <select id="goal"><option value="15">15 XP</option><option value="30">30 XP</option><option value="60">60 XP</option><option value="100">100 XP</option></select></label>
+</div>
+<div class="bar" style="margin-top:8px"><i id="goalBar" style="background:var(--gold)"></i></div>
+<div class="row" style="margin-top:14px"><button class="btn" id="nextBtn" type="button">다음 학습 이어가기</button><span class="muted small" id="nextTxt"></span></div>
+<div class="row small" style="margin-top:12px;gap:18px">
+<label class="row" style="gap:6px"><input type="checkbox" id="hideKo"> 번역 가리기 (탭하면 보임)</label>
+<label class="row" style="gap:6px"><input type="checkbox" id="hideRo"> 로마자 가리기</label>
+</div>
+<p class="note" id="voiceNote">이 기기에 라오어 음성이 없으면 듣기 버튼은 나타나지 않아요. 대화문은 원어민 영상으로 따라 읽기를 권해요.</p>
+</div>
+</section>
+<section id="goal-list"><h2>고급 완성 기준</h2><p class="sub">중급 레벨 테스트에서 85점 이상이면 여기서 시작하기 좋아요. 아래를 할 수 있으면 고급을 마친 거예요.</p><div class="grid g2"><div class="card"><b>격식과 논리</b><ul class="small" style="margin:6px 0 0;padding-left:18px"><li>어른·관공서·이메일에서 높임말을 고른다</li><li>양보·대조·강조로 생각의 방향을 바꾼다</li><li>목적·정도·가정을 정확히 말한다</li><li>확신의 정도와 말투를 문말 조사로 조절한다</li></ul></div><div class="card"><b>사회와 문화</b><ul class="small" style="margin:6px 0 0;padding-left:18px"><li>회의에서 제안하고 일정을 조정한다</li><li>뉴스 기사의 출처·수치·변화를 읽는다</li><li>바씨, 탁발 같은 의례에 맞게 말하고 행동한다</li><li>순서 있게 의견을 펼치고 결론을 낸다</li></ul></div></div><p class="small muted" style="margin-top:10px">중급이 아직 불안하다면 <a href="i-test.html">중급 레벨 테스트</a>로 먼저 확인해 보세요.</p></section>
+<section id="course">
+<h2>고급 완성 유닛</h2>
+<p class="sub">각 유닛은 <b>회화 → 문법 → 패턴 연습 → 읽기 → 어휘 → 확인 문제</b> 순서예요. 확인 문제를 80% 이상 맞히면 자동으로 완료 표시가 돼요.</p>
+<div id="course-list"></div>
+</section>
+<section id="review">
+<h2>복습 센터</h2>
+<p class="sub">이 페이지 어휘만 모아 간격 반복(SRS)으로 복습해요. 헷갈리는 단어는 자주, 아는 단어는 점점 드물게 나옵니다.</p>
+<div class="card">
+<div class="row" style="justify-content:space-between">
+<div class="tabs"><button type="button" class="on" data-tab="fc">플래시카드</button><button type="button" data-tab="st">숙련도</button></div>
+<label class="row small">범위 <select id="scope"></select></label>
+</div>
+<div class="pane on" data-pane="fc">
+<div class="row small muted" style="justify-content:space-between;margin-top:6px"><span id="fcInfo"></span><label class="row" style="gap:6px"><input type="checkbox" id="fcRev"> 한국어 → 라오어</label></div>
+<div class="fc" id="fcCard" tabindex="0" role="button"><div><div class="big lo" id="fcFront"></div><div id="fcBack" hidden><div class="r" id="fcRo"></div><div id="fcKo"></div></div><p class="small muted" id="fcHint" style="margin:10px 0 0">탭해서 뜻 확인</p></div></div>
+<div class="grade" id="fcGrade" hidden><button type="button" class="g0" data-g="0">다시<small>1분 뒤</small></button><button type="button" data-g="1">어려움<small>조금 뒤</small></button><button type="button" data-g="2">알맞음<small>간격 늘림</small></button><button type="button" data-g="3">쉬움<small>크게 늘림</small></button></div>
+</div>
+<div class="pane" data-pane="st"><p class="small muted" style="margin:0">숙련 단계별 단어 수 (0 = 처음, 5 = 장기 기억) · 간격: 1일 · 3일 · 7일 · 16일 · 35일</p><div class="boxes" id="boxes"></div></div>
+</div>
+</section>
+<section id="next"><h2>다음 단계</h2><p class="sub">8개 유닛을 마쳤다면 섞어서 연습하고, 레벨 테스트로 확인해 보세요.</p><div class="grid g3"><a class="card nx" href="a-prac.html"><b>고급 종합 연습</b><span class="small muted">격식·논리·뉴스·문화를 섞어 드릴</span></a><a class="card nx" href="a-test.html"><b>고급 레벨 테스트</b><span class="small muted">랜덤 모의고사로 고급 완성 확인</span></a><a class="card nx" href="deep.html"><b>라오어 심화 과정</b><span class="small muted">더 긴 글과 깊은 주제로</span></a></div><div class="card" style="margin-top:14px"><b>참고한 자료와 방식</b><p class="small" style="margin:6px 0 0">FSI <i>Lao Basic Course</i>의 대화 → 문법 → 패턴 연습 구성을 이어 쓰고, 공식 이메일·회의록·기사·의견문 형식의 읽기 글을 더했어요. 성조 설명은 NIU SEAsite의 비엔티안 성조표 기준이에요. 대화문과 읽기 글은 학습용으로 지은 것이고, 기사 속 숫자는 예시예요. 의례 설명은 일반적인 관습을 정리한 것이라 지역과 집안에 따라 다를 수 있어요.</p></div></section>
+<section id="data">
+<h2>진도 백업</h2>
+<p class="sub">이 페이지 기록만 담긴 코드예요. 다른 기기에서 붙여 넣으면 그대로 이어서 학습할 수 있어요.</p>
+<div class="card">
+<textarea id="backup" rows="3" style="width:100%" placeholder="백업 코드를 만들거나, 다른 기기의 코드를 붙여 넣으세요."></textarea>
+<div class="row" style="margin-top:10px"><button class="btn ghost sm" type="button" id="bkMake">백업 코드 만들기</button><button class="btn ghost sm" type="button" id="bkCopy">복사</button><button class="btn ghost sm" type="button" id="bkLoad">코드로 불러오기</button><button class="btn ghost sm" type="button" id="bkReset" style="color:var(--danger)">기록 초기화</button><span class="small muted" id="bkMsg"></span></div>
+</div>
+</section>
+</main>
+
+<footer class="wrap">Lao Path 시리즈 · 비엔티안 표준 라오어 기준 · 로마자는 학습용 간이 표기예요. </footer>
+<script>
+var LP=(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function pick(a,n){return shuffle(a).slice(0,n)}
+function dkey(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function today(){return dkey(new Date())}
+var mem={};
+function load(key,def){var v=null;try{v=localStorage.getItem(key)}catch(e){v=mem[key]||null}var o={};try{o=v?JSON.parse(v):{}}catch(e){o={}}return Object.assign(def,o)}
+function save(key,S){var s=JSON.stringify(S);try{localStorage.setItem(key,s)}catch(e){mem[key]=s}}
+function streak(days){var set={};(days||[]).forEach(function(d){set[d]=1});var d=new Date(),n=0;if(!set[today()])d.setDate(d.getDate()-1);while(set[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+/* theme */
+var TK='laoPath.series.theme',theme='';try{theme=localStorage.getItem(TK)||''}catch(e){}
+function applyTheme(){if(theme)document.documentElement.setAttribute('data-theme',theme);else document.documentElement.removeAttribute('data-theme')}
+applyTheme();
+var tb=$('#themeBtn');if(tb)tb.addEventListener('click',function(){var dark=theme?theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;theme=dark?'light':'dark';applyTheme();try{localStorage.setItem(TK,theme)}catch(e){}});
+/* speech */
+var voice=null,listeners=[];
+function findVoice(){if(!('speechSynthesis' in window))return;var vs=speechSynthesis.getVoices();var v=vs.filter(function(v){return /^lo/i.test(v.lang)})[0]||null;if(v&&!voice){voice=v;listeners.forEach(function(f){f()})}}
+if('speechSynthesis' in window){try{findVoice();speechSynthesis.onvoiceschanged=findVoice}catch(e){}}
+function speak(t){if(!voice)return;try{var u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function onVoice(f){if(voice)f();else listeners.push(f)}
+/* backup */
+function backup(key,getS,setS){var ta=$('#backup'),msg=$('#bkMsg');if(!ta)return;
+$('#bkMake').addEventListener('click',function(){try{ta.value=btoa(unescape(encodeURIComponent(JSON.stringify(getS()))));ta.select();msg.textContent='코드를 만들었어요. 복사해서 보관하세요.'}catch(e){msg.textContent='코드를 만들지 못했어요.'}});
+$('#bkCopy').addEventListener('click',function(){if(!ta.value){msg.textContent='먼저 코드를 만들어 주세요.';return}try{navigator.clipboard.writeText(ta.value).then(function(){msg.textContent='복사했어요.'},function(){msg.textContent='복사가 막혀 있어요. 코드를 길게 눌러 직접 복사해 주세요.'})}catch(e){msg.textContent='복사가 막혀 있어요. 코드를 직접 복사해 주세요.'}});
+$('#bkLoad').addEventListener('click',function(){try{var o=JSON.parse(decodeURIComponent(escape(atob(ta.value.trim()))));if(!o||typeof o!=='object')throw 0;setS(o);save(key,getS());location.reload()}catch(e){msg.textContent='코드를 읽지 못했어요. 전체를 정확히 붙여 넣었는지 확인해 주세요.'}});
+var rs=$('#bkReset'),armed=false;rs.addEventListener('click',function(){if(!armed){armed=true;rs.textContent='한 번 더 누르면 초기화';msg.textContent='모든 기록이 지워지고 되돌릴 수 없어요.';setTimeout(function(){armed=false;rs.textContent='기록 초기화'},4000);return}try{localStorage.removeItem(key)}catch(e){}delete mem[key];location.reload()})}
+return {$:$,$$:$$,esc:esc,shuffle:shuffle,pick:pick,today:today,load:load,save:save,streak:streak,speak:speak,onVoice:onVoice,backup:backup}
+})();
+
+</script>
+<script>
+var SERIES={"base": "base.html", "deep": "deep.html", "b-study": "b-study.html", "b-prac": "b-prac.html", "b-test": "b-test.html", "i-study": "i-study.html", "i-prac": "i-prac.html", "i-test": "i-test.html", "a-study": "a-study.html", "a-prac": "a-prac.html", "a-test": "a-test.html"};
+var PAGE={key:'laoPath.adv.v1'};
+var LW=function(s){return '<span class="lo">'+s+'</span>'};
+var UNITS=[
+{id:'a1',no:'A1',group:'고급 1: 격식 있게, 논리적으로',title:'격식과 높임: 어른, 관공서, 이메일',sub:'ທ່ານ · ເພິ່ນ · ຂ້າພະເຈົ້າ · ກະລຸນາ · ເຊີນ · ເຈົ້າ',intro:'라오어는 동사 모양을 바꾸지 않고 호칭과 대명사, 정중한 말로 높임을 나타내요. 처음 만난 어른, 사무실, 공식 이메일에서 쓰는 말투를 익혀요.',parts:[
+{type:'dlg',title:'솜폰 님을 뵈러 왔습니다',scene:'민이 비엔티안의 한 사무실 접수처에 왔어요.',lines:[
+['A','ສະບາຍດີເຈົ້າ, ມີຫຍັງໃຫ້ຊ່ວຍບໍ່?','sa-bai-dee jao, mee nyang hai xuay bo?','안녕하세요, 무엇을 도와드릴까요?'],
+['B','ສະບາຍດີ. ຂ້ອຍຊື່ມິນ. ຂໍພົບທ່ານສົມພອນແດ່.','sa-bai-dee. khoy xue Min. kho phop than Som-phon dae.','안녕하세요. 저는 민입니다. 솜폰 님을 뵙고 싶습니다.'],
+['A','ທ່ານໄດ້ນັດໄວ້ບໍ່?','than dai nat wai bo?','약속을 잡아 두셨나요?'],
+['B','ເຈົ້າ, ນັດໄວ້ສິບໂມງ.','jao, nat wai sip mong.','네, 10시로 약속했습니다.'],
+['A','ກະລຸນາລໍຖ້າຈັກໜ້ອຍເດີ້. ເຊີນນັ່ງກ່ອນ.','ka-lu-na lo tha jak noy doe. xoen nang kon.','잠시만 기다려 주세요. 먼저 앉으세요.'],
+['B','ຂອບໃຈຫຼາຍໆເຈົ້າ.','khop jai lai lai jao.','정말 감사합니다.'],
+['A','ທ່ານສົມພອນເພິ່ນກຳລັງປະຊຸມຢູ່, ອີກຫ້ານາທີເພິ່ນຈະມາ.','than Som-phon phoen kam-lang pa-xum yu, ik ha na-thee phoen ja ma.','솜폰 님은 회의 중이신데, 5분 뒤에 오실 거예요.'],
+['B','ບໍ່ເປັນຫຍັງເຈົ້າ, ຂ້ອຍລໍຖ້າໄດ້.','bo pen nyang jao, khoy lo tha dai.','괜찮습니다, 기다릴 수 있어요.']]},
+{type:'gram',title:'높임을 만드는 말',points:[
+{h:'① 격식 있는 나와 당신: ຂ້າພະເຈົ້າ · ທ່ານ',p:LW('ຂ້າພະເຈົ້າ')+'는 연설·편지·공식 자리의 "저", '+LW('ທ່ານ')+'은 정중한 "당신"이에요. 이름 앞에 붙이면 "~님"이 돼요.',ex:[['ທ່ານມາຈາກໃສ?','어디서 오셨어요?','than ma jak sai?'],['ທ່ານສົມພອນ','솜폰 님','than Som-phon']]},
+{h:'② ເພິ່ນ: 그분',p:'윗사람을 가리키는 3인칭이에요. '+LW('ລາວ')+'는 나와 비슷하거나 아랫사람에게 써요. 선생님이나 부모님 이야기에는 '+LW('ເພິ່ນ')+'이 자연스러워요.',ex:[['ເພິ່ນເປັນຄູຂອງຂ້ອຍ','그분은 제 선생님이세요','phoen pen khu khong khoy'],['ເພິ່ນກຳລັງປະຊຸມຢູ່','그분은 회의 중이세요','phoen kam-lang pa-xum yu']]},
+{h:'③ 정중한 부탁과 권유: ກະລຸນາ · ຂໍ...ແດ່ · ເຊີນ',p:LW('ກະລຸນາ + V')+'는 안내문·공식 요청의 "~해 주십시오", '+LW('ຂໍ + N/V + ແດ່')+'는 부탁, '+LW('ເຊີນ + V')+'는 "~하세요"(권유)예요.',ex:[['ກະລຸນາຖອດເກີບ','신발을 벗어 주세요','ka-lu-na thot koep'],['ເຊີນເຂົ້າມາ','들어오세요','xoen khao ma']],note:'절 입구에서 '+LW('ກະລຸນາຖອດເກີບ')+' 안내를 자주 봐요.'},
+{h:'④ 정중한 대답과 사과: ເຈົ້າ · ຂໍອະໄພ',p:'비엔티안에서는 정중한 "네"를 '+LW('ເຈົ້າ')+'라고 해요. 격식 있는 사과는 '+LW('ຂໍອະໄພ')+', 이유는 '+LW('ທີ່')+'로 이어요.',ex:[['ເຈົ້າ, ເຂົ້າໃຈແລ້ວ','네, 알겠습니다','jao, khao jai laeo'],['ຂໍອະໄພທີ່ມາຊ້າ','늦어서 죄송합니다','kho a-phai thee ma xa']]}]},
+{type:'drill',title:'바꿔 말하기',items:[['어디서 오셨어요?','ທ່ານມາຈາກໃສ?','than ma jak sai?'],['솜폰 님을 뵙고 싶습니다.','ຂໍພົບທ່ານສົມພອນແດ່.','kho phop than Som-phon dae.'],['잠시만 기다려 주세요.','ກະລຸນາລໍຖ້າຈັກໜ້ອຍ.','ka-lu-na lo tha jak noy.'],['들어오세요.','ເຊີນເຂົ້າມາ.','xoen khao ma.'],['신발을 벗어 주세요.','ກະລຸນາຖອດເກີບ.','ka-lu-na thot koep.'],['그분은 회의 중이세요.','ເພິ່ນກຳລັງປະຊຸມຢູ່.','phoen kam-lang pa-xum yu.'],['늦어서 죄송합니다.','ຂໍອະໄພທີ່ມາຊ້າ.','kho a-phai thee ma xa.'],['네, 알겠습니다.','ເຈົ້າ, ເຂົ້າໃຈແລ້ວ.','jao, khao jai laeo.']]},
+{type:'read',title:'읽기: 공식 이메일 한 통 (학습용으로 지은 글)',lines:[['ຮຽນ ທ່ານ ສົມພອນ ທີ່ນັບຖື,','hian than Som-phon thee nap thue,','존경하는 솜폰 님께,'],['ຂ້າພະເຈົ້າຊື່ ມິນ, ເປັນພະນັກງານບໍລິສັດຈາກເກົາຫຼີ.','kha-pha-jao xue Min, pen pha-nak-ngan bo-li-sat jak kao-lee.','저는 한국 회사 직원 민입니다.'],['ຂ້າພະເຈົ້າຢາກຂໍນັດພົບທ່ານ ໃນວັນພຸດໜ້າ ເວລາສິບໂມງເຊົ້າ.','kha-pha-jao yak kho nat phop than nai wan phut na we-la sip mong xao.','다음 주 수요일 오전 10시에 뵐 수 있기를 요청드립니다.'],['ຖ້າທ່ານບໍ່ສະດວກ, ກະລຸນາແຈ້ງເວລາອື່ນໃຫ້ຂ້າພະເຈົ້າຊາບ.','thaa than bo sa-duak, ka-lu-na jaeng we-la uen hai kha-pha-jao sap.','불편하시면 다른 시간을 알려 주십시오.'],['ຂໍຂອບໃຈລ່ວງໜ້າ.','kho khop jai luang na.','미리 감사드립니다.'],['ດ້ວຍຄວາມນັບຖື,','duay khwam nap thue,','존경을 담아,'],['ມິນ','Min','민']]},
+{type:'voc',title:'격식과 높임',words:[['ທ່ານ','than','당신(존칭), ~님'],['ເພິ່ນ','phoen','그분'],['ຂ້າພະເຈົ້າ','kha-pha-jao','저 (격식)'],['ກະລຸນາ','ka-lu-na','~해 주십시오'],['ເຊີນ','xoen','~하세요(권유), 초대하다'],['ຂໍອະໄພ','kho a-phai','죄송합니다 (격식)'],['ລໍຖ້າ','lo tha','기다리다'],['ນັດ','nat','약속(하다)'],['ພົບ','phop','만나다, 뵙다'],['ປະຊຸມ','pa-xum','회의하다'],['ຖອດ','thot','벗다'],['ເກີບ','koep','신발'],['ສະດວກ','sa-duak','편리하다, 형편이 되다'],['ແຈ້ງ','jaeng','알리다'],['ຊາບ','sap','알다 (격식)'],['ນັບຖື','nap thue','존경하다'],['ລ່ວງໜ້າ','luang na','미리'],['ເຂົ້າໃຈ','khao jai','이해하다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'처음 만난 어른에게 쓰는 "당신"은?',o:['ທ່ານ','ລາວ','ເຂົາ'],a:0,loOpts:true,why:'ທ່ານ은 정중한 2인칭이에요.'},
+{q:'ເພິ່ນ 은 누구를 가리킬 때 써요?',o:['윗사람 (그분)','아랫사람','나 자신'],a:0,why:'ເພິ່ນ은 존칭 3인칭이에요.'},
+{q:'공식 편지에서 "저"는?',o:['ຂ້າພະເຈົ້າ','ຂ້ອຍ','ເຮົາ'],a:0,loOpts:true,why:'ຂ້າພະເຈົ້າ는 격식 있는 1인칭이에요.'},
+{q:'"들어오세요"(권유)는?',o:['ເຊີນເຂົ້າມາ','ຢ່າເຂົ້າມາ','ເຂົ້າມາແລ້ວ'],a:0,loOpts:true,why:'ເຊີນ + V = ~하세요.'},
+{q:'ກະລຸນາລໍຖ້າ 의 뜻은?',o:['기다려 주십시오','기다리지 마세요','기다렸어요'],a:0,why:'ກະລຸນາ + V = ~해 주십시오.'},
+{q:'비엔티안에서 정중한 "네"는?',o:['ເຈົ້າ','ບໍ່','ແມ່ນບໍ່'],a:0,loOpts:true,why:'ເຈົ້າ는 대답으로 쓰면 정중한 "네"예요.'}]}]},
+{id:'a2',no:'A2',title:'양보·대조·강조',sub:'ເຖິງວ່າ...ກໍ · ບໍ່ພຽງແຕ່...ແຕ່ຍັງ · ສ່ວນ · ແມ່ນແຕ່ · ເຖິງຢ່າງໃດກໍຕາມ',intro:'"비록 ~지만", "~뿐 아니라", "반면 ~는"처럼 생각의 방향을 트는 말을 쓰면 문장이 훨씬 어른스러워져요.',parts:[
+{type:'dlg',title:'새 사무실, 마음에 들어요?',scene:'두 동료가 다음 달에 옮길 사무실 이야기를 해요.',lines:[
+['A','ເຖິງວ່າຫ້ອງການໃໝ່ຈະໄກ, ແຕ່ຂ້ອຍກໍມັກ.','thueng wa hong kan mai ja kai, tae khoy ko mak.','새 사무실이 멀긴 해도 저는 마음에 들어요.'],
+['B','ເປັນຫຍັງຈຶ່ງມັກ?','pen nyang jueng mak?','왜 마음에 들어요?'],
+['A','ບໍ່ພຽງແຕ່ກວ້າງກວ່າເກົ່າ, ແຕ່ຍັງງຽບກວ່ານຳ.','bo phiang tae kwang kwa kao, tae nyang ngiap kwa nam.','예전보다 넓을 뿐 아니라 더 조용하기도 해요.'],
+['B','ສ່ວນຂ້ອຍ, ບໍ່ມັກປານໃດ. ລົດຕິດຫຼາຍ.','suan khoy, bo mak pan dai. lot tit lai.','저는요, 별로예요. 차가 많이 막혀요.'],
+['A','ແມ່ນແລ້ວ, ແມ່ນແຕ່ວັນອາທິດ ລົດກໍຍັງຕິດ.','maen laeo, maen tae wan a-thit lot ko nyang tit.','맞아요, 일요일에도 여전히 막히죠.'],
+['B','ເຖິງຢ່າງໃດກໍຕາມ, ພວກເຮົາກໍຕ້ອງຍ້າຍເດືອນໜ້າ.','thueng yang dai ko tam, phuak hao ko tong nyai duean na.','어쨌든 우리는 다음 달에 옮겨야 해요.'],
+['A','ຂ້ອຍຊິຂີ່ລົດຖີບໄປ. ໄວກວ່າ ແລະ ດີຕໍ່ສຸຂະພາບ.','khoy xi khi lot thip pai. wai kwa lae dee to su-kha-phap.','저는 자전거로 갈래요. 더 빠르고 건강에도 좋아요.'],
+['B','ຄວາມຄິດດີ! ແຕ່ລະດູຝົນເດ?','khwam khit dee! tae la-du fon de?','좋은 생각이에요! 그런데 우기에는요?']]},
+{type:'gram',title:'방향을 트는 말',points:[
+{h:'① ເຖິງວ່າ / ເຖິງແມ່ນວ່າ A, (ແຕ່) B ກໍ...: 비록 A지만 B',p:'뒤 절에 '+LW('ກໍ')+'나 '+LW('ແຕ່')+'를 함께 쓰는 경우가 많아요.',ex:[['ເຖິງວ່າຝົນຕົກ ລາວກໍມາ','비가 왔는데도 그는 왔어요','thueng wa fon tok lao ko ma'],['ເຖິງແມ່ນວ່າແພງ ແຕ່ຄຸ້ມຄ່າ','비싸지만 값어치는 해요','thueng maen wa phaeng tae khum kha']]},
+{h:'② ບໍ່ພຽງແຕ່ A ແຕ່ຍັງ B (ນຳ): A뿐 아니라 B도',p:'끝에 '+LW('ນຳ')+'(~도)를 붙이면 더 자연스러워요.',ex:[['ລາວບໍ່ພຽງແຕ່ເວົ້າໄດ້ ແຕ່ຍັງຂຽນໄດ້ນຳ','그는 말할 뿐 아니라 쓸 줄도 알아요','lao bo phiang tae wao dai tae nyang khian dai nam']]},
+{h:'③ ສ່ວນ + 명사: ~는 (대조)',p:'앞 사람과 다른 이야기를 할 때 화제를 바꿔 줘요. "반대로"는 '+LW('ກົງກັນຂ້າມ')+'.',ex:[['ອ້າຍມັກກິລາ, ສ່ວນນ້ອງມັກດົນຕີ','형은 운동을 좋아하고, 동생은 음악을 좋아해요','ai mak ki-la, suan nong mak don-tee']]},
+{h:'④ 강조: ແມ່ນແຕ່ · ກໍຍັງ · ເຖິງຢ່າງໃດກໍຕາມ',p:LW('ແມ່ນແຕ່')+' ~조차, '+LW('ກໍຍັງ')+' 그래도 여전히, '+LW('ເຖິງຢ່າງໃດກໍຕາມ')+' 어쨌든.',ex:[['ແມ່ນແຕ່ເດັກນ້ອຍກໍຮູ້','아이들조차 알아요','maen tae dek noy ko hu'],['ເຖິງຢ່າງໃດກໍຕາມ ກໍຕ້ອງເຮັດ','어쨌든 해야 해요','thueng yang dai ko tam ko tong het']]}]},
+{type:'drill',title:'바꿔 말하기',items:[['비가 왔는데도 그는 왔어요.','ເຖິງວ່າຝົນຕົກ ລາວກໍມາ.','thueng wa fon tok lao ko ma.'],['비싸지만 값어치는 해요.','ເຖິງແມ່ນວ່າແພງ ແຕ່ຄຸ້ມຄ່າ.','thueng maen wa phaeng tae khum kha.'],['그는 말할 뿐 아니라 쓸 줄도 알아요.','ລາວບໍ່ພຽງແຕ່ເວົ້າໄດ້ ແຕ່ຍັງຂຽນໄດ້ນຳ.','lao bo phiang tae wao dai tae nyang khian dai nam.'],['형은 운동을, 동생은 음악을 좋아해요.','ອ້າຍມັກກິລາ, ສ່ວນນ້ອງມັກດົນຕີ.','ai mak ki-la, suan nong mak don-tee.'],['저는요, 별로예요.','ສ່ວນຂ້ອຍ, ບໍ່ມັກປານໃດ.','suan khoy, bo mak pan dai.'],['아이들조차 알아요.','ແມ່ນແຕ່ເດັກນ້ອຍກໍຮູ້.','maen tae dek noy ko hu.'],['어쨌든 해야 해요.','ເຖິງຢ່າງໃດກໍຕາມ ກໍຕ້ອງເຮັດ.','thueng yang dai ko tam ko tong het.'],['일요일에도 여전히 차가 막혀요.','ວັນອາທິດ ລົດກໍຍັງຕິດ.','wan a-thit lot ko nyang tit.']]},
+{type:'read',title:'읽기: 메콩강 가의 저녁 (학습용으로 지은 글)',lines:[['ວຽງຈັນບໍ່ແມ່ນເມືອງໃຫຍ່ ຖ້າທຽບກັບໂຊລ.','Wiang-jan bo maen mueang nyai thaa thiap kap Xon.','비엔티안은 서울과 비교하면 큰 도시가 아니에요.'],['ເຖິງວ່າຈະນ້ອຍ, ແຕ່ກໍມີສິ່ງທີ່ໜ້າສົນໃຈຫຼາຍ.','thueng wa ja noy, tae ko mee sing thee na son jai lai.','작지만 흥미로운 것이 많아요.'],['ຕອນແລງ ຄົນລາວມັກໄປຍ່າງຫຼິ້ນແຄມແມ່ນ້ຳຂອງ.','ton laeng khon lao mak pai nyang lin khaem mae nam khong.','저녁이면 라오스 사람들은 메콩강 가를 즐겨 산책해요.'],['ບາງຄົນອອກກຳລັງກາຍ, ສ່ວນບາງຄົນນັ່ງກິນອາຫານແລງ.','bang khon ok kam-lang kai, suan bang khon nang kin a-han laeng.','어떤 사람은 운동을 하고, 어떤 사람은 앉아서 저녁을 먹어요.'],['ບໍ່ພຽງແຕ່ຄົນລາວເທົ່ານັ້ນ, ແຕ່ນັກທ່ອງທ່ຽວກໍມາຫຼາຍ.','bo phiang tae khon lao thao nan, tae nak thong thiao ko ma lai.','라오스 사람들뿐 아니라 관광객도 많이 와요.'],['ແມ່ນແຕ່ລະດູຝົນ, ຄົນກໍຍັງມາເບິ່ງຕາເວັນຕົກ.','maen tae la-du fon, khon ko nyang ma boeng ta-wen tok.','우기에도 사람들은 여전히 해 지는 걸 보러 와요.']]},
+{type:'voc',title:'양보·대조·강조',words:[['ເຖິງວ່າ','thueng wa','비록 ~지만'],['ເຖິງແມ່ນວ່າ','thueng maen wa','비록 ~일지라도'],['ບໍ່ພຽງແຕ່','bo phiang tae','~뿐 아니라'],['ສ່ວນ','suan','~는 (대조), 부분'],['ແມ່ນແຕ່','maen tae','~조차'],['ເຖິງຢ່າງໃດກໍຕາມ','thueng yang dai ko tam','어쨌든'],['ກົງກັນຂ້າມ','kong kan kham','반대로, 반대의'],['ທຽບ','thiap','비교하다'],['ຄຸ້ມຄ່າ','khum kha','값어치가 있다'],['ລົດຕິດ','lot tit','차가 막히다'],['ກວ້າງ','kwang','넓다'],['ສຸຂະພາບ','su-kha-phap','건강'],['ລະດູຝົນ','la-du fon','우기'],['ກິລາ','ki-la','운동, 스포츠'],['ດົນຕີ','don-tee','음악'],['ຂຽນ','khian','쓰다'],['ໜ້າສົນໃຈ','na son jai','흥미롭다'],['ຕາເວັນຕົກ','ta-wen tok','해가 지다, 서쪽']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"비록 ~지만"에 해당하는 말은?',o:['ເຖິງວ່າ','ເພາະວ່າ','ຖ້າວ່າ'],a:0,loOpts:true,why:'ເພາະວ່າ는 이유, ຖ້າວ່າ는 조건이에요.'},
+{q:'ບໍ່ພຽງແຕ່ A ແຕ່ຍັງ B 의 뜻은?',o:['A뿐 아니라 B도','A 때문에 B','A가 아니면 B'],a:0,why:'더하는 말이에요.'},
+{q:'ສ່ວນຂ້ອຍ 의 뜻은?',o:['저는요 (대조)','제 것','저 때문에'],a:0,why:'ສ່ວນ + 명사 = ~는 (대조 화제).'},
+{q:'ແມ່ນແຕ່ 의 뜻은?',o:['~조차','~때문에','~까지 (시간)'],a:0,why:'ແມ່ນແຕ່ເດັກນ້ອຍກໍຮູ້ = 아이들조차 안다.'},
+{q:'"어쨌든"은?',o:['ເຖິງຢ່າງໃດກໍຕາມ','ກົງກັນຂ້າມ','ຄຸ້ມຄ່າ'],a:0,loOpts:true,why:'ກົງກັນຂ້າມ 반대로, ຄຸ້ມຄ່າ 값어치 있다.'},
+{q:'ລົດຕິດ 의 뜻은?',o:['차가 막히다','차가 고장 나다','차를 세우다'],a:0,why:'ຕິດ = 걸리다, 막히다.'}]}]},
+{id:'a3',no:'A3',title:'목적·결과·가정',sub:'ເພື່ອ · ເພື່ອໃຫ້ · V + ຈົນ · ຖ້າ...ຄົງ · ບໍ່ດັ່ງນັ້ນ',intro:'"~하려고", "~할 정도로", "만약 ~였다면" 같은 말로 계획과 가정을 정확하게 말해요. 라오어에는 시제가 없어서 가정도 문맥과 작은 말로 나타내요.',parts:[
+{type:'dlg',title:'시험 준비',scene:'라오스 친구 깨우가 밤늦게까지 공부하는 민을 걱정해요.',lines:[
+['A','ເຈົ້າຮຽນໜັກແທ້. ຮຽນເພື່ອຫຍັງ?','jao hian nak thae. hian phuea nyang?','정말 열심히 공부하네요. 뭘 위해서 공부해요?'],
+['B','ຂ້ອຍຮຽນເພື່ອສອບເສັງພາສາລາວເດືອນໜ້າ.','khoy hian phuea sop seng pha-sa lao duean na.','다음 달 라오어 시험을 보려고 공부해요.'],
+['A','ມື້ວານເຫັນເຈົ້າຮຽນຈົນເດິກ.','mue wan hen jao hian jon doek.','어제 밤늦게까지 공부하는 걸 봤어요.'],
+['B','ແມ່ນ, ຮຽນຈົນເຈັບຫົວເລີຍ.','maen, hian jon jep hua loei.','네, 머리가 아플 정도로 공부했어요.'],
+['A','ຖ້າຂ້ອຍເປັນເຈົ້າ, ຂ້ອຍຄົງຈະພັກຜ່ອນແດ່.','thaa khoy pen jao, khoy khong ja phak phon dae.','제가 당신이라면 좀 쉬겠어요.'],
+['B','ຢາກພັກ, ແຕ່ຕ້ອງຮຽນ ບໍ່ດັ່ງນັ້ນຈະເສັງບໍ່ຜ່ານ.','yak phak, tae tong hian bo dang nan ja seng bo phan.','쉬고 싶지만 공부해야 해요. 안 그러면 떨어질 거예요.'],
+['A','ຂ້ອຍຈະຊ່ວຍເຈົ້າຝຶກເວົ້າ ເພື່ອໃຫ້ເຈົ້າໝັ້ນໃຈຂຶ້ນ.','khoy ja xuay jao fuek wao phuea hai jao man jai khuen.','당신이 더 자신 있도록 말하기 연습을 도와줄게요.'],
+['B','ຂອບໃຈຫຼາຍ! ຖ້າບໍ່ມີເຈົ້າ ຂ້ອຍຄົງຮຽນບໍ່ໄດ້ຂະໜາດນີ້.','khop jai lai! thaa bo mee jao khoy khong hian bo dai kha-nat nee.','정말 고마워요! 당신이 없었다면 이만큼 못 배웠을 거예요.']]},
+{type:'gram',title:'목적, 정도, 가정',points:[
+{h:'① ເພື່ອ + V / ເພື່ອໃຫ້ + 절: ~하기 위해, ~하도록',p:'주어가 같으면 '+LW('ເພື່ອ + V')+', 다른 사람이 어떻게 되도록 할 때는 '+LW('ເພື່ອໃຫ້ + 절')+'.',ex:[['ຂ້ອຍອອມເງິນເພື່ອໄປທ່ຽວ','여행 가려고 돈을 모아요','khoy om ngoen phuea pai thiao'],['ເວົ້າຊ້າໆ ເພື່ອໃຫ້ລາວເຂົ້າໃຈ','그가 이해하도록 천천히 말해요','wao xa xa phuea hai lao khao jai']]},
+{h:'② V + ຈົນ + 결과/시점: ~할 정도로, ~할 때까지',p:'동작이 어디까지 갔는지 보여 줘요. 시점이면 '+LW('ຈົນຮອດ')+'를 많이 써요.',ex:[['ກິນຈົນອີ່ມ','배부를 때까지 먹어요','kin jon im'],['ລໍຖ້າຈົນຮອດສາມໂມງ','3시까지 기다렸어요','lo tha jon hot sam mong']]},
+{h:'③ 가정: ຖ້າ ... ຄົງ(ຈະ) ...',p:'"~라면 ~일 텐데", "~였다면 ~였을 거예요". 과거 일이면 '+LW('ແລ້ວ')+'를 붙여 이미 지난 일임을 보여 줘요.',ex:[['ຖ້າມີເວລາ ຂ້ອຍຄົງໄປແລ້ວ','시간이 있었으면 갔을 거예요','thaa mee we-la khoy khong pai laeo'],['ຖ້າຂ້ອຍເປັນເຈົ້າ ຂ້ອຍຈະບໍ່ຊື້','제가 당신이라면 안 살 거예요','thaa khoy pen jao khoy ja bo xue']],note:'격식 있는 글에서는 '+LW('ຖ້າຫາກວ່າ')+'나 '+LW('ຫາກ')+'도 써요.'},
+{h:'④ 결과와 경고: ດັ່ງນັ້ນ · ບໍ່ດັ່ງນັ້ນ · ເລີຍ',p:LW('ດັ່ງນັ້ນ')+' 그러므로, '+LW('ບໍ່ດັ່ງນັ້ນ')+' 그렇지 않으면, '+LW('ເລີຍ')+' 그래서(구어).',ex:[['ຟ້າວແດ່ ບໍ່ດັ່ງນັ້ນຈະບໍ່ທັນລົດ','서두르세요, 안 그러면 차를 놓쳐요','fao dae bo dang nan ja bo than lot'],['ຝົນຕົກ ເລີຍບໍ່ໄດ້ໄປ','비가 와서 못 갔어요','fon tok loei bo dai pai']]}]},
+{type:'drill',title:'바꿔 말하기',items:[['여행 가려고 돈을 모아요.','ຂ້ອຍອອມເງິນເພື່ອໄປທ່ຽວ.','khoy om ngoen phuea pai thiao.'],['그가 이해하도록 천천히 말해요.','ເວົ້າຊ້າໆ ເພື່ອໃຫ້ລາວເຂົ້າໃຈ.','wao xa xa phuea hai lao khao jai.'],['배부를 때까지 먹었어요.','ກິນຈົນອີ່ມ.','kin jon im.'],['머리가 아플 정도로 공부했어요.','ຮຽນຈົນເຈັບຫົວ.','hian jon jep hua.'],['시간이 있었으면 갔을 거예요.','ຖ້າມີເວລາ ຂ້ອຍຄົງໄປແລ້ວ.','thaa mee we-la khoy khong pai laeo.'],['제가 당신이라면 안 살 거예요.','ຖ້າຂ້ອຍເປັນເຈົ້າ ຂ້ອຍຈະບໍ່ຊື້.','thaa khoy pen jao khoy ja bo xue.'],['서두르세요, 안 그러면 차를 놓쳐요.','ຟ້າວແດ່ ບໍ່ດັ່ງນັ້ນຈະບໍ່ທັນລົດ.','fao dae bo dang nan ja bo than lot.'],['비가 와서 못 갔어요.','ຝົນຕົກ ເລີຍບໍ່ໄດ້ໄປ.','fon tok loei bo dai pai.']]},
+{type:'read',title:'읽기: 장학금 지원서 일부 (학습용으로 지은 글)',lines:[['ຂ້າພະເຈົ້າຮຽນພາສາລາວມາສາມປີແລ້ວ.','kha-pha-jao hian pha-sa lao ma sam pee laeo.','저는 라오어를 3년 동안 배워 왔습니다.'],['ຂ້າພະເຈົ້າຢາກໄປຮຽນຕໍ່ທີ່ວຽງຈັນ ເພື່ອຄົ້ນຄວ້າວັດທະນະທຳລາວ.','kha-pha-jao yak pai hian to thee Wiang-jan phuea khon khwa wat-tha-na-tham lao.','라오스 문화를 연구하기 위해 비엔티안에서 공부를 이어가고 싶습니다.'],['ຂ້າພະເຈົ້າເຮັດວຽກນອກເວລາ ເພື່ອອອມເງິນ, ແຕ່ຍັງບໍ່ພໍ.','kha-pha-jao het wiak nok we-la phuea om ngoen, tae nyang bo pho.','돈을 모으려고 시간제 일을 하지만 아직 부족합니다.'],['ຖ້າໄດ້ຮັບທຶນນີ້, ຂ້າພະເຈົ້າຈະຕັ້ງໃຈຮຽນຢ່າງເຕັມທີ່.','thaa dai hap thun nee, kha-pha-jao ja tang jai hian yang tem thee.','이 장학금을 받는다면 최선을 다해 공부하겠습니다.'],['ຫຼັງຈາກຮຽນຈົບ, ຂ້າພະເຈົ້າຢາກເປັນຂົວຕໍ່ລະຫວ່າງເກົາຫຼີ ແລະ ລາວ.','lang jak hian jop, kha-pha-jao yak pen khua to la-wang kao-lee lae lao.','졸업한 뒤에는 한국과 라오스를 잇는 다리가 되고 싶습니다.']]},
+{type:'voc',title:'목적·결과·가정',words:[['ເພື່ອ','phuea','~하기 위해'],['ເພື່ອໃຫ້','phuea hai','~하도록'],['ຈົນ','jon','~할 정도로, ~까지'],['ຫາກ','hak','만약 (격식)'],['ດັ່ງນັ້ນ','dang nan','그러므로'],['ບໍ່ດັ່ງນັ້ນ','bo dang nan','그렇지 않으면'],['ເລີຍ','loei','그래서 (구어), 전혀'],['ອອມ','om','저축하다, 모으다'],['ອີ່ມ','im','배부르다'],['ເດິກ','doek','밤늦게, 밤늦다'],['ສອບເສັງ','sop seng','시험 (보다)'],['ຜ່ານ','phan','통과하다, 지나다'],['ຝຶກ','fuek','연습하다, 훈련하다'],['ໝັ້ນໃຈ','man jai','자신 있다'],['ທັນ','than','제때 맞추다'],['ທຶນ','thun','장학금, 자금'],['ຕັ້ງໃຈ','tang jai','마음먹다, 열심히 하다'],['ຈົບ','jop','끝나다, 졸업하다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"~하기 위해"는?',o:['ເພື່ອ','ເພາະ','ເຖິງ'],a:0,loOpts:true,why:'ເພາະ는 이유, ເຖິງ는 양보·도달이에요.'},
+{q:'ກິນຈົນອີ່ມ 의 뜻은?',o:['배부를 때까지 먹다','배부르지만 먹다','배고파서 먹다'],a:0,why:'V + ຈົນ + 결과.'},
+{q:'ຖ້າມີເວລາ ຂ້ອຍຄົງໄປແລ້ວ 의 뜻은?',o:['시간이 있었으면 갔을 거예요','시간이 있어서 갔어요','시간이 없어도 갈 거예요'],a:0,why:'ຖ້າ ... ຄົງ ... ແລ້ວ = 지난 일의 가정.'},
+{q:'ບໍ່ດັ່ງນັ້ນ 의 뜻은?',o:['그렇지 않으면','그러므로','그런데도'],a:0,why:'ດັ່ງນັ້ນ 그러므로 + ບໍ່ = 그렇지 않으면.'},
+{q:'ເພື່ອໃຫ້ 뒤에 오는 것은?',o:['목적이 되는 절 (~하도록)','이유','지난 결과'],a:0,why:'ເວົ້າຊ້າໆ ເພື່ອໃຫ້ລາວເຂົ້າໃຈ.'},
+{q:'ສອບເສັງຜ່ານ 의 뜻은?',o:['시험에 붙다','시험을 미루다','시험에 떨어지다'],a:0,why:'ຜ່ານ = 통과하다.'}]}]},
+{id:'a4',no:'A4',title:'추측·확신과 문말 조사',sub:'ແນ່ນອນ · ຄົງຈະ · ອາດຈະ · ເບິ່ງຄືວ່າ · ຄືຊິ · ເນາະ · ເດີ້ · ດອກ',intro:'같은 문장도 끝에 붙는 작은 말에 따라 확신 있게, 부드럽게, 동의를 구하며 말할 수 있어요. 원어민다운 말투는 여기서 나와요.',parts:[
+{type:'dlg',title:'우산 가져가요',scene:'퇴근길, 하늘이 어두워졌어요.',lines:[
+['A','ມື້ນີ້ຟ້າມືດແທ້ເນາະ.','mue nee fa muet thae noh.','오늘 하늘이 정말 어둡네요.'],
+['B','ແມ່ນແລ້ວ. ຄົງຈະມີຝົນຕົກຕອນແລງ.','maen laeo. khong ja mee fon tok ton laeng.','그러게요. 저녁에 비가 올 것 같아요.'],
+['A','ເຈົ້າເອົາຄັນຮົ່ມມາບໍ່?','jao ao khan hom ma bo?','우산 가져왔어요?'],
+['B','ບໍ່ໄດ້ເອົາມາ. ແຕ່ອາດຈະບໍ່ຕົກດອກ.','bo dai ao ma. tae at ja bo tok dok.','안 가져왔어요. 그래도 안 올지도 몰라요.'],
+['A','ເບິ່ງຄືວ່າຈະຕົກແນ່ນອນ. ເອົາຄັນນີ້ໄປເດີ້.','boeng khue wa ja tok nae non. ao khan nee pai doe.','꼭 올 것 같아 보여요. 이거 가져가요.'],
+['B','ໂອ້, ຂອບໃຈ. ມື້ອື່ນຂ້ອຍຊິເອົາມາຄືນເດີ້.','o, khop jai. mue uen khoy xi ao ma khuen doe.','아, 고마워요. 내일 돌려줄게요.'],
+['A','ບໍ່ຟ້າວດອກ. ຂ້ອຍມີສອງຄັນ.','bo fao dok. khoy mee song khan.','서두를 필요 없어요. 저는 두 개 있어요.'],
+['B','ເຈົ້າໃຈດີແທ້ເນາະ.','jao jai dee thae noh.','정말 친절하시네요.']]},
+{type:'gram',title:'얼마나 확실한가, 어떤 말투인가',points:[
+{h:'① 확신의 정도: ແນ່ນອນ > ຄົງຈະ > ອາດຈະ',p:LW('ແນ່ນອນ')+' 틀림없이, '+LW('ຄົງຈະ')+' 아마 ~일 것이다, '+LW('ອາດຈະ')+' ~일지도 모른다.',ex:[['ລາວຄົງຈະມາຊ້າ','그는 아마 늦게 올 거예요','lao khong ja ma xa'],['ອາດຈະຝົນຕົກ','비가 올지도 몰라요','at ja fon tok']]},
+{h:'② ເບິ່ງຄືວ່າ · ຄືຊິ: ~인 것 같다',p:LW('ເບິ່ງຄືວ່າ + 절')+'은 보이는 모습으로 판단할 때, '+LW('ຄືຊິ + V')+'는 "곧 ~할 것 같다"는 구어예요.',ex:[['ເບິ່ງຄືວ່າລາວເມື່ອຍ','그는 피곤해 보여요','boeng khue wa lao mueay'],['ຄືຊິຝົນຕົກ','비가 올 것 같아요','khue xi fon tok']]},
+{h:'③ 동의를 구하는 ເນາະ, 확인하는 ແມ່ນບໍ່',p:LW('ເນາະ')+'는 "~네요, 그렇죠?", '+LW('ແມ່ນບໍ່')+'는 "맞죠?" 하고 사실을 확인해요.',ex:[['ແຊບເນາະ','맛있죠?','saep noh'],['ເຈົ້າເປັນຄົນເກົາຫຼີ ແມ່ນບໍ່?','한국 사람이죠, 맞죠?','jao pen khon kao-lee maen bo?']]},
+{h:'④ 말투를 부드럽게: ເດີ້ · ແດ່ · ດອກ',p:LW('ເດີ້')+'는 다짐·당부, '+LW('ແດ່')+'는 부탁, '+LW('ດອກ')+'는 부정을 부드럽게 해요.',ex:[['ໄປກ່ອນເດີ້','먼저 갈게요','pai kon doe'],['ບໍ່ແມ່ນດອກ','그런 건 아니에요','bo maen dok']],note:LW('ດອກ')+'는 "꽃"이라는 뜻도 있어요. 문장 끝 부정 뒤에 오면 말투 조사예요.'}]},
+{type:'drill',title:'바꿔 말하기',items:[['그는 아마 늦게 올 거예요.','ລາວຄົງຈະມາຊ້າ.','lao khong ja ma xa.'],['비가 올지도 몰라요.','ອາດຈະຝົນຕົກ.','at ja fon tok.'],['그는 피곤해 보여요.','ເບິ່ງຄືວ່າລາວເມື່ອຍ.','boeng khue wa lao mueay.'],['비가 올 것 같아요.','ຄືຊິຝົນຕົກ.','khue xi fon tok.'],['맛있죠?','ແຊບເນາະ.','saep noh.'],['한국 사람이죠, 맞죠?','ເຈົ້າເປັນຄົນເກົາຫຼີ ແມ່ນບໍ່?','jao pen khon kao-lee maen bo?'],['먼저 갈게요.','ໄປກ່ອນເດີ້.','pai kon doe.'],['그런 건 아니에요.','ບໍ່ແມ່ນດອກ.','bo maen dok.']]},
+{type:'read',title:'읽기: 친구에게 보낸 메시지 (학습용으로 지은 글)',lines:[['ສະບາຍດີ ແກ້ວ! ມື້ອື່ນເຈົ້າວ່າງບໍ່?','sa-bai-dee Kaeo! mue uen jao wang bo?','안녕 깨우! 내일 시간 있어?'],['ຂ້ອຍໄດ້ຍິນວ່າຮ້ານເຝີໃໝ່ແຊບຫຼາຍ.','khoy dai nyin wa han foe mai saep lai.','새로 생긴 쌀국수 집이 아주 맛있대.'],['ຄົງຈະມີຄົນຫຼາຍ, ດັ່ງນັ້ນໄປແຕ່ເຊົ້າເນາະ.','khong ja mee khon lai, dang nan pai tae xao noh.','아마 사람이 많을 테니까 일찍 가자, 응?'],['ຖ້າເຈົ້າບໍ່ວ່າງ ກໍບໍ່ເປັນຫຍັງດອກ.','thaa jao bo wang ko bo pen nyang dok.','시간 없으면 괜찮아.'],['ແຕ່ຖ້າໄປໄດ້, ບອກຂ້ອຍແດ່ເດີ້.','tae thaa pai dai, bok khoy dae doe.','그래도 갈 수 있으면 꼭 알려 줘.']]},
+{type:'voc',title:'추측과 말투',words:[['ຄົງຈະ','khong ja','아마 ~일 것이다'],['ແນ່ນອນ','nae non','틀림없이, 물론'],['ເບິ່ງຄືວ່າ','boeng khue wa','~인 것 같아 보이다'],['ຄືຊິ','khue xi','~할 것 같다 (구어)'],['ເນາະ','noh','~네요, 그렇죠? (동의)'],['ແມ່ນບໍ່','maen bo','맞죠? (확인)'],['ເດີ້','doe','~요, ~해 (다짐·당부)'],['ແດ່','dae','좀 (부탁)'],['ດອກ','dok','(부정 뒤) 부드러운 말투'],['ຟ້າ','fa','하늘'],['ມືດ','muet','어둡다'],['ຄັນຮົ່ມ','khan hom','우산'],['ຟ້າວ','fao','서두르다'],['ໃຈດີ','jai dee','친절하다, 착하다'],['ເຝີ','foe','쌀국수 (퍼)'],['ແຕ່ເຊົ້າ','tae xao','일찍, 아침 일찍'],['ສົງໄສ','song sai','의심하다, 궁금하다'],['ຄາດວ່າ','khat wa','예상하다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'가장 확신이 강한 말은?',o:['ແນ່ນອນ','ຄົງຈະ','ອາດຈະ'],a:0,loOpts:true,why:'ແນ່ນອນ > ຄົງຈະ > ອາດຈະ.'},
+{q:'ອາດຈະຝົນຕົກ 의 뜻은?',o:['비가 올지도 몰라요','비가 꼭 와요','비가 왔어요'],a:0,why:'ອາດຈະ = ~일지도 모른다.'},
+{q:'ແຊບເນາະ 의 느낌은?',o:['맛있죠? (동의 구하기)','맛있어요? (모르고 묻기)','맛없어요'],a:0,why:'ເນາະ는 상대의 동의를 구해요.'},
+{q:'ບໍ່ແມ່ນດອກ 의 뜻은?',o:['그런 건 아니에요 (부드러운 부정)','절대 아니에요 (화남)','맞아요'],a:0,why:'ດອກ는 부정을 부드럽게 해요.'},
+{q:'"그는 피곤해 보여요"는?',o:['ເບິ່ງຄືວ່າລາວເມື່ອຍ','ລາວເມື່ອຍແນ່ນອນດອກ','ລາວຄືເມື່ອຍບໍ່'],a:0,loOpts:true,why:'ເບິ່ງຄືວ່າ + 절.'},
+{q:'ເດີ້ 를 붙이면?',o:['다짐·당부하는 부드러운 말투','지난 일','질문'],a:0,why:'ໄປກ່ອນເດີ້ = 먼저 갈게요.'}]}]},
+{id:'a5',no:'A5',group:'고급 2: 일, 사회, 문화',title:'일과 회의',sub:'ຂໍສະເໜີ · ເລື່ອນ · ກຳນົດ · ການ/ຄວາມ + 말 · ຜູ້ + V',intro:'라오스 동료와 일할 때 쓰는 말이에요. 일정을 정하고, 미루고, 맡기고, 보고하는 표현과 함께 명사를 만드는 ການ · ຄວາມ · ຜູ້를 익혀요.',parts:[
+{type:'dlg',title:'마감을 미룰까요?',scene:'프로젝트 회의. 민도 참석했어요.',lines:[
+['A','ມື້ນີ້ພວກເຮົາມາປະຊຸມ ເພື່ອລົມເລື່ອງໂຄງການໃໝ່.','mue nee phuak hao ma pa-xum phuea lom lueang khong-kan mai.','오늘은 새 프로젝트 이야기를 하려고 모였습니다.'],
+['B','ຂ້ອຍຂໍສະເໜີໃຫ້ເລື່ອນກຳນົດສົ່ງວຽກໄປອີກໜຶ່ງອາທິດ.','khoy kho sa-ne hai luean kam-not song wiak pai ik neung a-thit.','작업 마감을 일주일 더 미루자고 제안드립니다.'],
+['A','ເປັນຫຍັງຈຶ່ງຕ້ອງເລື່ອນ?','pen nyang jueng tong luean?','왜 미뤄야 하나요?'],
+['B','ຍ້ອນວ່າຂໍ້ມູນຈາກແຂວງຍັງມາບໍ່ຄົບ.','yon wa kho-mun jak khwaeng nyang ma bo khop.','지방(도)에서 오는 자료가 아직 다 오지 않았기 때문입니다.'],
+['A','ເຂົ້າໃຈແລ້ວ. ແມ່ນໃຜຮັບຜິດຊອບເລື່ອງນີ້?','khao jai laeo. maen phai hap phit xop lueang nee?','알겠습니다. 이 일은 누가 맡고 있죠?'],
+['B','ທ້າວບຸນມີ ເປັນຜູ້ຮັບຜິດຊອບ. ລາວຈະລາຍງານໃນວັນສຸກ.','thao Bun-mee pen phu hap phit xop. lao ja lai-ngan nai wan suk.','분미 씨가 담당자예요. 금요일에 보고할 거예요.'],
+['A','ດີ. ກະລຸນາສົ່ງບົດລາຍງານໃຫ້ທຸກຄົນທາງອີເມວ.','dee. ka-lu-na song bot lai-ngan hai thuk khon thang i-meo.','좋습니다. 보고서는 모두에게 이메일로 보내 주세요.'],
+['B','ເຈົ້າ, ຂ້ອຍຈະແຈ້ງໃຫ້ລາວຊາບ.','jao, khoy ja jaeng hai lao sap.','네, 그에게 전하겠습니다.']]},
+{type:'gram',title:'회의의 말과 명사 만들기',points:[
+{h:'① ຂໍສະເໜີ(ໃຫ້) + 절: ~하자고 제안드립니다',p:'회의에서 의견을 정중하게 내놓는 말이에요.',ex:[['ຂໍສະເໜີໃຫ້ປະຊຸມທຸກວັນຈັນ','매주 월요일에 회의하자고 제안합니다','kho sa-ne hai pa-xum thuk wan jan']]},
+{h:'② ເລື່ອນ · ຍົກເລີກ · ກຳນົດ',p:LW('ເລື່ອນ')+' 미루다, '+LW('ຍົກເລີກ')+' 취소하다, '+LW('ກຳນົດ')+' 정하다·마감.',ex:[['ເລື່ອນການປະຊຸມໄປວັນພຸດ','회의를 수요일로 미뤄요','luean kan pa-xum pai wan phut'],['ກຳນົດສົ່ງແມ່ນວັນສຸກ','마감은 금요일이에요','kam-not song maen wan suk']]},
+{h:'③ ການ + 동사, ຄວາມ + 형용사: 명사 만들기',p:LW('ການ')+'은 행동을, '+LW('ຄວາມ')+'은 상태·감정을 명사로 만들어요. 공문과 뉴스에 아주 많아요.',ex:[['ການຮຽນພາສາລາວບໍ່ຍາກ','라오어 공부는 어렵지 않아요','kan hian pha-sa lao bo yak'],['ຄວາມສຸກ','행복','khwam suk']]},
+{h:'④ ຜູ້ + 동사: ~하는 사람',p:'직함과 역할을 나타내요.',ex:[['ລາວເປັນຜູ້ຈັດການ','그는 매니저예요','lao pen phu jat-kan'],['ຜູ້ເຂົ້າຮ່ວມ','참가자','phu khao huam']]}]},
+{type:'drill',title:'바꿔 말하기',items:[['매주 월요일에 회의하자고 제안합니다.','ຂໍສະເໜີໃຫ້ປະຊຸມທຸກວັນຈັນ.','kho sa-ne hai pa-xum thuk wan jan.'],['회의를 수요일로 미뤄요.','ເລື່ອນການປະຊຸມໄປວັນພຸດ.','luean kan pa-xum pai wan phut.'],['마감은 금요일이에요.','ກຳນົດສົ່ງແມ່ນວັນສຸກ.','kam-not song maen wan suk.'],['이 일은 누가 맡고 있어요?','ແມ່ນໃຜຮັບຜິດຊອບເລື່ອງນີ້?','maen phai hap phit xop lueang nee?'],['라오어 공부는 어렵지 않아요.','ການຮຽນພາສາລາວບໍ່ຍາກ.','kan hian pha-sa lao bo yak.'],['그는 매니저예요.','ລາວເປັນຜູ້ຈັດການ.','lao pen phu jat-kan.'],['보고서를 이메일로 보내 주세요.','ກະລຸນາສົ່ງບົດລາຍງານທາງອີເມວ.','ka-lu-na song bot lai-ngan thang i-meo.'],['회의가 취소됐어요.','ການປະຊຸມຖືກຍົກເລີກແລ້ວ.','kan pa-xum thuek nyok loek laeo.']]},
+{type:'read',title:'읽기: 회의록 요약 (학습용으로 지은 글)',lines:[['ບົດບັນທຶກກອງປະຊຸມ ວັນຈັນ.','bot ban-thuek kong pa-xum wan jan.','월요일 회의록.'],['ຜູ້ເຂົ້າຮ່ວມ: ຫົກຄົນ.','phu khao huam: hok khon.','참석자: 6명.'],['ທີ່ປະຊຸມຕົກລົງເລື່ອນກຳນົດສົ່ງໂຄງການໄປທ້າຍເດືອນ,','thee pa-xum tok long luean kam-not song khong-kan pai thai duean,','회의는 프로젝트 마감을 월말로 미루기로 합의했다.'],['ຍ້ອນວ່າງົບປະມານຍັງບໍ່ໄດ້ຮັບການອະນຸມັດ.','yon wa ngop-pa-man nyang bo dai hap kan a-nu-mat.','예산이 아직 승인되지 않았기 때문이다.'],['ທ້າວບຸນມີ ຮັບຜິດຊອບການເກັບກຳຂໍ້ມູນ.','thao Bun-mee hap phit xop kan kep kam kho-mun.','분미 씨는 자료 수집을 맡는다.'],['ທ່ານ ມິນ ຮັບຜິດຊອບການແປເອກະສານເປັນພາສາເກົາຫຼີ.','than Min hap phit xop kan pae ek-ka-san pen pha-sa kao-lee.','민 님은 문서를 한국어로 번역하는 일을 맡는다.'],['ກອງປະຊຸມຄັ້ງຕໍ່ໄປ: ວັນຈັນໜ້າ ເວລາເກົ້າໂມງ.','kong pa-xum khang to pai: wan jan na we-la kao mong.','다음 회의: 다음 주 월요일 9시.']]},
+{type:'voc',title:'일과 회의',words:[['ໂຄງການ','khong-kan','프로젝트, 사업'],['ສະເໜີ','sa-ne','제안하다'],['ເລື່ອນ','luean','미루다'],['ກຳນົດ','kam-not','정하다, 마감'],['ຍົກເລີກ','nyok loek','취소하다'],['ຮັບຜິດຊອບ','hap phit xop','맡다, 책임지다'],['ລາຍງານ','lai-ngan','보고(하다)'],['ຂໍ້ມູນ','kho-mun','자료, 정보'],['ຄົບ','khop','다 갖추다, 빠짐없다'],['ແຂວງ','khwaeng','도 (행정 구역)'],['ຜູ້ຈັດການ','phu jat-kan','매니저, 관리자'],['ເອກະສານ','ek-ka-san','문서, 서류'],['ແປ','pae','번역하다'],['ອະນຸມັດ','a-nu-mat','승인하다'],['ງົບປະມານ','ngop-pa-man','예산'],['ຕົກລົງ','tok long','합의하다, 정하다'],['ຜູ້ເຂົ້າຮ່ວມ','phu khao huam','참가자'],['ບັນທຶກ','ban-thuek','기록(하다), 메모']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"미루다"는?',o:['ເລື່ອນ','ຍົກເລີກ','ອະນຸມັດ'],a:0,loOpts:true,why:'ຍົກເລີກ 취소하다, ອະນຸມັດ 승인하다.'},
+{q:'ຜູ້ຮັບຜິດຊອບ 의 뜻은?',o:['담당자','참가자','번역가'],a:0,why:'ຜູ້ + 동사 = ~하는 사람.'},
+{q:'ການ + 동사는?',o:['동사를 명사로 만든다','지난 일을 나타낸다','부정을 나타낸다'],a:0,why:'ການຮຽນ = 공부(하는 것).'},
+{q:'ຂໍສະເໜີ 는 언제 써요?',o:['정중하게 제안할 때','사과할 때','거절할 때'],a:0,why:'회의에서 의견을 낼 때 써요.'},
+{q:'ກຳນົດສົ່ງ 의 뜻은?',o:['제출 마감','보낸 사람','배송비'],a:0,why:'ກຳນົດ 정하다 + ສົ່ງ 보내다.'},
+{q:'ຕົກລົງ 의 뜻은?',o:['합의하다, 정하다','떨어뜨리다','취소하다'],a:0,why:'ທີ່ປະຊຸມຕົກລົງ = 회의가 합의했다.'}]}]},
+{id:'a6',no:'A6',title:'뉴스와 사회',sub:'ຕາມ...ລາຍງານວ່າ · ເພີ່ມຂຶ້ນ/ຫຼຸດລົງ · ສ່ວນຮ້ອຍ · ໄດ້ຮັບ',intro:'라오스 뉴스는 격식 어휘와 숫자가 많아요. 기사에서 반복되는 틀을 익히면 처음 보는 단어가 있어도 큰 뜻을 잡을 수 있어요.',parts:[
+{type:'dlg',title:'오늘 뉴스 봤어요?',scene:'점심시간, 동료와 신문 기사 이야기를 해요.',lines:[
+['A','ເຈົ້າອ່ານຂ່າວມື້ນີ້ແລ້ວບໍ່?','jao an khao mue nee laeo bo?','오늘 뉴스 읽었어요?'],
+['B','ອ່ານແລ້ວ. ຕາມຂ່າວລາຍງານວ່າ ນັກທ່ອງທ່ຽວເພີ່ມຂຶ້ນຫຼາຍ.','an laeo. tam khao lai-ngan wa nak thong thiao phoem khuen lai.','읽었어요. 뉴스에 따르면 관광객이 많이 늘었대요.'],
+['A','ເພີ່ມຂຶ້ນຈັກສ່ວນຮ້ອຍ?','phoem khuen jak suan hoy?','몇 퍼센트나 늘었어요?'],
+['B','ປະມານຊາວສ່ວນຮ້ອຍ ເມື່ອທຽບກັບປີກາຍ.','pa-man xao suan hoy muea thiap kap pee kai.','작년과 비교해서 20퍼센트쯤이요.'],
+['A','ດີແທ້. ແຕ່ລາຄາເຄື່ອງກໍແພງຂຶ້ນເນາະ.','dee thae. tae la-kha khueang ko phaeng khuen noh.','잘됐네요. 그런데 물가도 올랐죠.'],
+['B','ແມ່ນ. ລັດຖະບານກຳລັງຊອກຫາວິທີແກ້ໄຂ.','maen. lat-tha-ban kam-lang xok ha wi-thee kae khai.','네. 정부가 해결 방법을 찾고 있어요.'],
+['A','ຫວັງວ່າສະຖານະການຈະດີຂຶ້ນ.','wang wa sa-tha-na-kan ja dee khuen.','상황이 나아지길 바라요.'],
+['B','ຂ້ອຍກໍຫວັງແບບນັ້ນຄືກັນ.','khoy ko wang baep nan khue kan.','저도 그렇게 바라요.']]},
+{type:'gram',title:'기사의 틀',points:[
+{h:'① ຕາມ + 출처 + (ລາຍງານ)ວ່າ: ~에 따르면',p:'출처를 밝히는 기사 첫머리의 단골 표현이에요. 의견에는 '+LW('ຕາມຄວາມຄິດຂອງຂ້ອຍ')+'(제 생각에는)를 써요.',ex:[['ຕາມຂ່າວລາຍງານວ່າ ...','뉴스 보도에 따르면 …','tam khao lai-ngan wa ...'],['ຕາມຄວາມຄິດຂອງຂ້ອຍ','제 생각에는','tam khwam khit khong khoy']]},
+{h:'② 변화: ເພີ່ມຂຶ້ນ · ຫຼຸດລົງ · 형용사 + ຂຶ້ນ/ລົງ',p:'수치와 상황의 변화를 말해요.',ex:[['ລາຄານ້ຳມັນຫຼຸດລົງ','기름값이 내렸어요','la-kha nam-man lut long'],['ຄົນວ່າງງານເພີ່ມຂຶ້ນ','실업자가 늘었어요','khon wang ngan phoem khuen']]},
+{h:'③ 숫자 읽기: ສ່ວນຮ້ອຍ · ຫຼາຍກວ່າ · ບໍ່ເຖິງ',p:'숫자 + '+LW('ສ່ວນຮ້ອຍ')+' 퍼센트, '+LW('ຫຼາຍກວ່າ')+' ~이 넘는, '+LW('ບໍ່ເຖິງ')+' ~이 안 되는.',ex:[['ສິບຫ້າສ່ວນຮ້ອຍ','15퍼센트','sip ha suan hoy'],['ຫຼາຍກວ່າໜຶ່ງລ້ານຄົນ','100만 명이 넘는','lai kwa neung lan khon']]},
+{h:'④ ໄດ້ຮັບ + (ການ) + 말: ~를 받다, ~되다',p:'좋은 일이나 중립적인 일의 피동에 써요. 안 좋은 일은 '+LW('ຖືກ')+'.',ex:[['ໂຄງການໄດ້ຮັບການອະນຸມັດ','사업이 승인되었다','khong-kan dai hap kan a-nu-mat'],['ໄດ້ຮັບຄວາມນິຍົມ','인기를 얻다','dai hap khwam ni-nyom']]}]},
+{type:'drill',title:'바꿔 말하기',items:[['뉴스에 따르면 관광객이 늘었어요.','ຕາມຂ່າວລາຍງານວ່າ ນັກທ່ອງທ່ຽວເພີ່ມຂຶ້ນ.','tam khao lai-ngan wa nak thong thiao phoem khuen.'],['제 생각에는 좋아요.','ຕາມຄວາມຄິດຂອງຂ້ອຍ ແມ່ນດີ.','tam khwam khit khong khoy maen dee.'],['기름값이 내렸어요.','ລາຄານ້ຳມັນຫຼຸດລົງ.','la-kha nam-man lut long.'],['물가가 올랐어요.','ລາຄາເຄື່ອງແພງຂຶ້ນ.','la-kha khueang phaeng khuen.'],['작년과 비교해서 20퍼센트.','ຊາວສ່ວນຮ້ອຍ ເມື່ອທຽບກັບປີກາຍ.','xao suan hoy muea thiap kap pee kai.'],['100만 명이 넘어요.','ຫຼາຍກວ່າໜຶ່ງລ້ານຄົນ.','lai kwa neung lan khon.'],['사업이 승인되었어요.','ໂຄງການໄດ້ຮັບການອະນຸມັດ.','khong-kan dai hap kan a-nu-mat.'],['상황이 나아지길 바라요.','ຫວັງວ່າສະຖານະການຈະດີຂຶ້ນ.','wang wa sa-tha-na-kan ja dee khuen.']]},
+{type:'read',title:'읽기: 짧은 기사 (학습용으로 지은 가상 기사, 숫자는 예시)',lines:[['ວຽງຈັນ: ຕາມການລາຍງານຂອງພະແນກທ່ອງທ່ຽວ,','Wiang-jan: tam kan lai-ngan khong pha-naek thong thiao,','비엔티안: 관광 부서의 보고에 따르면,'],['ໃນໄລຍະຫົກເດືອນຜ່ານມາ ມີນັກທ່ອງທ່ຽວເຂົ້າມາລາວ ຫຼາຍກວ່າສອງລ້ານຄົນ,','nai lai-nya hok duean phan ma mee nak thong thiao khao ma lao lai kwa song lan khon,','지난 6개월 동안 200만 명이 넘는 관광객이 라오스에 들어왔다.'],['ເພີ່ມຂຶ້ນສິບແປດສ່ວນຮ້ອຍ ເມື່ອທຽບກັບໄລຍະດຽວກັນຂອງປີກາຍ.','phoem khuen sip paet suan hoy muea thiap kap lai-nya diao kan khong pee kai.','작년 같은 기간보다 18퍼센트 늘어난 숫자다.'],['ນັກທ່ອງທ່ຽວສ່ວນຫຼາຍມາຈາກປະເທດໃກ້ຄຽງ ແລະ ເກົາຫຼີ.','nak thong thiao suan lai ma jak pa-thet kai khiang lae kao-lee.','관광객 대부분은 이웃 나라와 한국에서 왔다.'],['ແຕ່ຜູ້ປະກອບການບາງຄົນບອກວ່າ ລາຍຈ່າຍກໍເພີ່ມຂຶ້ນຄືກັນ.','tae phu pa-kop kan bang khon bok wa lai jai ko phoem khuen khue kan.','하지만 일부 사업자들은 비용도 함께 늘었다고 말했다.']]},
+{type:'voc',title:'뉴스와 사회',words:[['ຂ່າວ','khao','뉴스, 소식'],['ຕາມ','tam','~에 따라, ~를 따라'],['ເພີ່ມຂຶ້ນ','phoem khuen','늘다'],['ຫຼຸດລົງ','lut long','줄다, 내리다'],['ສ່ວນຮ້ອຍ','suan hoy','퍼센트'],['ປີກາຍ','pee kai','작년'],['ລັດຖະບານ','lat-tha-ban','정부'],['ວິທີ','wi-thee','방법'],['ແກ້ໄຂ','kae khai','해결하다, 고치다'],['ຫວັງ','wang','바라다'],['ສະຖານະການ','sa-tha-na-kan','상황'],['ນ້ຳມັນ','nam-man','기름, 연료'],['ວ່າງງານ','wang ngan','실업 상태이다'],['ໄດ້ຮັບ','dai hap','받다, ~되다'],['ນິຍົມ','ni-nyom','인기 있다, 선호하다'],['ໄລຍະ','lai-nya','기간'],['ໃກ້ຄຽງ','kai khiang','이웃한, 가까운'],['ລາຍຈ່າຍ','lai jai','지출, 비용']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'ຕາມຂ່າວລາຍງານວ່າ 의 뜻은?',o:['뉴스 보도에 따르면','뉴스를 보고 나서','뉴스를 만들려고'],a:0,why:'ຕາມ + 출처 + ວ່າ.'},
+{q:'"줄다, 내리다"는?',o:['ຫຼຸດລົງ','ເພີ່ມຂຶ້ນ','ແພງຂຶ້ນ'],a:0,loOpts:true,why:'ເພີ່ມຂຶ້ນ 늘다, ແພງຂຶ້ນ 비싸지다.'},
+{q:'ສິບສ່ວນຮ້ອຍ 는?',o:['10퍼센트','110','1,000'],a:0,why:'숫자 + ສ່ວນຮ້ອຍ = 퍼센트.'},
+{q:'좋은 일·중립적인 일의 피동에 주로 쓰는 말은?',o:['ໄດ້ຮັບ','ຖືກ','ໃຫ້'],a:0,loOpts:true,why:'ຖືກ는 주로 안 좋은 일에 써요.'},
+{q:'ປີກາຍ 는?',o:['작년','내년','올해'],a:0,why:'ປີໜ້າ 내년, ປີນີ້ 올해.'},
+{q:'ຫຼາຍກວ່າໜຶ່ງລ້ານ 의 뜻은?',o:['100만이 넘는','100만이 안 되는','약 100만'],a:0,why:'ຫຼາຍກວ່າ = ~보다 많은.'}]}]},
+{id:'a7',no:'A7',title:'문화와 의례',sub:'ບາສີ · ຕັກບາດ · ນົບ · ຂໍໃຫ້ + 축복 · 금기',intro:'라오스 문화를 알면 말이 더 잘 통해요. 의례의 이름과 그 자리에서 쓰는 말, 하지 않는 게 좋은 행동을 함께 배워요.',parts:[
+{type:'dlg',title:'바씨에 초대받았어요',scene:'라오스 친구가 민을 집안 의식에 초대해요.',lines:[
+['A','ອາທິດໜ້າບ້ານຂ້ອຍມີບາສີ. ເຊີນມາຮ່ວມເດີ້.','a-thit na ban khoy mee ba-see. xoen ma huam doe.','다음 주에 우리 집에서 바씨를 해요. 와서 함께해요.'],
+['B','ຂອບໃຈຫຼາຍ. ບາສີແມ່ນຫຍັງ?','khop jai lai. ba-see maen nyang?','정말 고마워요. 바씨가 뭐예요?'],
+['A','ແມ່ນພິທີສູ່ຂວັນ. ພວກເຮົາຜູກແຂນດ້ວຍຝ້າຍຂາວ ເພື່ອອວຍພອນ.','maen phi-thee su khwan. phuak hao phuk khaen duay fai khao phuea uay phon.','넋(콴)을 부르는 의식이에요. 하얀 실을 손목에 묶어 축복해요.'],
+['B','ຂ້ອຍຄວນນຸ່ງຫຍັງ?','khoy khuan nung nyang?','뭘 입고 가야 해요?'],
+['A','ນຸ່ງເຄື່ອງສຸພາບກໍພໍ. ບໍ່ຕ້ອງນຸ່ງຊຸດລາວກໍໄດ້.','nung khueang su-phap ko pho. bo tong nung xut lao ko dai.','단정한 옷이면 돼요. 라오 전통 옷이 아니어도 괜찮아요.'],
+['B','ມີຫຍັງທີ່ບໍ່ຄວນເຮັດບໍ່?','mee nyang thee bo khuan het bo?','하지 않는 게 좋은 일이 있어요?'],
+['A','ຢ່າຈັບຫົວຄົນອື່ນ ແລະ ຢ່າຊີ້ຕີນໃສ່ຄົນ ຫຼື ພະພຸດທະຮູບ.','ya jap hua khon uen lae ya xee teen sai khon lue pha-phut-tha-hup.','다른 사람 머리를 만지지 말고, 발로 사람이나 불상을 가리키지 마세요.'],
+['B','ເຂົ້າໃຈແລ້ວ. ຂ້ອຍຈະລະວັງ.','khao jai laeo. khoy ja la-wang.','알겠어요. 조심할게요.']]},
+{type:'gram',title:'의례와 그 자리의 말',points:[
+{h:'① 알아 두면 좋은 의례',ul:['ບາສີ / ສູ່ຂວັນ: 결혼·출산·여행·환영 때 하얀 실을 손목에 묶어 넋(ຂວັນ)을 부르고 축복하는 의식','ຕັກບາດ: 아침에 탁발 나온 스님께 찰밥 등을 공양하는 일','ບຸນປີໃໝ່: 라오 새해(4월 중순). 서로 물을 뿌리며 축복해요','ບຸນ: 축제, 그리고 "공덕"이라는 뜻도 있어요']},
+{h:'② ນົບ: 두 손을 모은 인사',p:'가슴 앞에서 두 손을 모으고 '+LW('ສະບາຍດີ')+'라고 해요. 윗사람이나 스님께는 손을 더 높이 올리고 고개를 더 숙여요.',ex:[['ນົບພະ','스님께 합장하다','nop pha']]},
+{h:'③ 축복의 말: ຂໍໃຫ້ + 절',p:'"~하시길 바랍니다". 바씨, 생일, 새해에 두루 써요.',ex:[['ຂໍໃຫ້ມີສຸຂະພາບແຂງແຮງ','건강하시길 바랍니다','kho hai mee su-kha-phap khaeng haeng'],['ຂໍໃຫ້ໂຊກດີ','행운을 빌어요','kho hai xok dee'],['ສຸກສັນວັນປີໃໝ່','새해 복 많이 받으세요','suk-san wan pee mai']]},
+{h:'④ 하지 않는 게 좋은 행동: ຢ່າ · ບໍ່ຄວນ',p:'머리는 몸에서 가장 높고 소중한 곳, 발은 가장 낮은 곳으로 여겨요. 스님 몸에 닿지 않도록 하고, 절에는 단정한 옷을 입어요.',ex:[['ຢ່າຈັບຫົວເດັກນ້ອຍ','아이 머리를 만지지 마세요','ya jap hua dek noy'],['ບໍ່ຄວນໃສ່ໂສ້ງສັ້ນເຂົ້າວັດ','반바지를 입고 절에 들어가지 않는 게 좋아요','bo khuan sai song san khao wat']]}]},
+{type:'drill',title:'바꿔 말하기',items:[['와서 함께해요.','ເຊີນມາຮ່ວມເດີ້.','xoen ma huam doe.'],['하얀 실을 손목에 묶어요.','ຜູກແຂນດ້ວຍຝ້າຍຂາວ.','phuk khaen duay fai khao.'],['건강하시길 바랍니다.','ຂໍໃຫ້ມີສຸຂະພາບແຂງແຮງ.','kho hai mee su-kha-phap khaeng haeng.'],['행운을 빌어요.','ຂໍໃຫ້ໂຊກດີ.','kho hai xok dee.'],['새해 복 많이 받으세요.','ສຸກສັນວັນປີໃໝ່.','suk-san wan pee mai.'],['아이 머리를 만지지 마세요.','ຢ່າຈັບຫົວເດັກນ້ອຍ.','ya jap hua dek noy.'],['반바지를 입고 절에 들어가지 않는 게 좋아요.','ບໍ່ຄວນໃສ່ໂສ້ງສັ້ນເຂົ້າວັດ.','bo khuan sai song san khao wat.'],['조심할게요.','ຂ້ອຍຈະລະວັງ.','khoy ja la-wang.']]},
+{type:'read',title:'읽기: 루앙프라방의 탁발 (학습용으로 지은 글)',lines:[['ທຸກໆເຊົ້າ ຢູ່ຫຼວງພະບາງ ມີພະສົງອອກບິນທະບາດ.','thuk thuk xao yu Luang Pha-bang mee pha-song ok bin-tha-bat.','매일 아침 루앙프라방에서는 스님들이 탁발을 나와요.'],['ຊາວບ້ານນັ່ງລໍຖ້າຢູ່ແຄມທາງ ເພື່ອຕັກບາດດ້ວຍເຂົ້າໜຽວ.','xao ban nang lo tha yu khaem thang phuea tak bat duay khao niao.','마을 사람들은 찰밥으로 공양하려고 길가에 앉아 기다려요.'],['ນັກທ່ອງທ່ຽວກໍຮ່ວມໄດ້, ແຕ່ຄວນນຸ່ງເຄື່ອງສຸພາບ.','nak thong thiao ko huam dai, tae khuan nung khueang su-phap.','관광객도 함께할 수 있지만 단정한 옷을 입는 게 좋아요.'],['ບໍ່ຄວນຢືນສູງກວ່າພະສົງ ແລະ ບໍ່ຄວນຖ່າຍຮູບໃກ້ໜ້າພະສົງ.','bo khuan yuen sung kwa pha-song lae bo khuan thai hup kai na pha-song.','스님보다 높이 서지 말고, 스님 얼굴 가까이에서 사진을 찍지 않는 게 좋아요.'],['ການຕັກບາດແມ່ນປະເພນີທີ່ສຳຄັນຂອງຄົນລາວ.','kan tak bat maen pa-phe-nee thee sam-khan khong khon lao.','탁발 공양은 라오스 사람들의 중요한 전통이에요.']]},
+{type:'voc',title:'문화와 의례',words:[['ບາສີ','ba-see','바씨 (축복 의식)'],['ສູ່ຂວັນ','su khwan','넋을 부르다 (의식)'],['ຂວັນ','khwan','넋, 혼'],['ຜູກແຂນ','phuk khaen','손목에 실을 묶다'],['ອວຍພອນ','uay phon','축복하다'],['ພິທີ','phi-thee','의식, 식'],['ຕັກບາດ','tak bat','탁발 공양을 하다'],['ພະສົງ','pha-song','스님'],['ນົບ','nop','합장하다'],['ປະເພນີ','pa-phe-nee','전통, 관습'],['ສຸພາບ','su-phap','단정하다, 공손하다'],['ນຸ່ງ','nung','입다'],['ຊີ້','xee','가리키다'],['ຕີນ','teen','발'],['ລະວັງ','la-wang','조심하다'],['ໂຊກດີ','xok dee','운이 좋다, 행운'],['ສຳຄັນ','sam-khan','중요하다'],['ຮ່ວມ','huam','함께하다, 참여하다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'바씨(ບາສີ)에서 하는 일은?',o:['하얀 실을 손목에 묶어 축복한다','스님께 음식을 드린다','서로 물을 뿌린다'],a:0,why:'ຜູກແຂນດ້ວຍຝ້າຍຂາວ.'},
+{q:'ຕັກບາດ 은?',o:['아침에 스님께 음식을 공양하는 것','새해 축제','손목에 실을 묶는 것'],a:0,why:'ບຸນປີໃໝ່가 새해, ບາສີ가 실 묶기예요.'},
+{q:'라오스에서 하지 않는 게 좋은 행동은?',o:['다른 사람 머리 만지기','두 손 모아 인사하기','신발 벗고 절에 들어가기'],a:0,why:'머리는 소중한 곳으로 여겨요.'},
+{q:'"행운을 빌어요"는?',o:['ຂໍໃຫ້ໂຊກດີ','ຂໍໂທດ','ຂໍອະໄພ'],a:0,loOpts:true,why:'ຂໍໃຫ້ + 절 = ~하길 바랍니다.'},
+{q:'ສຸກສັນວັນປີໃໝ່ 는 언제 써요?',o:['새해 인사','생일 인사','사과할 때'],a:0,why:'ປີໃໝ່ = 새해.'},
+{q:'ລະວັງ 의 뜻은?',o:['조심하다','기다리다','가리키다'],a:0,why:'ລໍຖ້າ 기다리다, ຊີ້ 가리키다.'}]}]},
+{id:'a8',no:'A8',title:'생각을 펼치는 말',sub:'ທຳອິດ · ຕໍ່ມາ · ນອກຈາກນີ້ · ສຳລັບ · ສະຫຼຸບແລ້ວ · ໃຈ + 말',intro:'의견을 순서 있게 펼치고 마무리하는 말, 그리고 성격과 마음을 나타내는 ໃຈ 표현을 익혀 토론과 긴 글을 준비해요.',parts:[
+{type:'dlg',title:'도시냐 시골이냐',scene:'라오어 수업 토론 시간이에요.',lines:[
+['A','ເຈົ້າຢາກຢູ່ໃນເມືອງ ຫຼື ຢູ່ຊົນນະບົດ?','jao yak yu nai mueang lue yu xon-na-bot?','도시에서 살고 싶어요, 시골에서 살고 싶어요?'],
+['B','ສຳລັບຂ້ອຍ, ຂ້ອຍຢາກຢູ່ຊົນນະບົດ.','sam-lap khoy, khoy yak yu xon-na-bot.','저로서는 시골에서 살고 싶어요.'],
+['A','ເປັນຫຍັງ? ລອງອະທິບາຍແດ່.','pen nyang? long a-thi-bai dae.','왜요? 설명해 봐요.'],
+['B','ທຳອິດ, ອາກາດດີກວ່າ. ຕໍ່ມາ, ຄ່າຄອງຊີບຖືກກວ່າ.','tham-it, a-kat dee kwa. to ma, kha khong xeep thuek kwa.','첫째, 공기가 더 좋아요. 다음으로, 생활비가 더 싸요.'],
+['B','ນອກຈາກນີ້, ຄົນຢູ່ຊົນນະບົດໃຈເຢັນ ແລະ ໃຈກວ້າງ.','nok jak nee, khon yu xon-na-bot jai yen lae jai kwang.','게다가 시골 사람들은 느긋하고 너그러워요.'],
+['A','ແຕ່ວຽກຢູ່ຊົນນະບົດມີໜ້ອຍ, ແມ່ນບໍ່?','tae wiak yu xon-na-bot mee noy, maen bo?','그런데 시골에는 일자리가 적잖아요, 맞죠?'],
+['B','ແມ່ນ, ຂ້ອຍຍອມຮັບ. ແຕ່ສະຫຼຸບແລ້ວ ຂ້ອຍຄິດວ່າຄວາມສຸກສຳຄັນກວ່າເງິນ.','maen, khoy nyom hap. tae sa-lup laeo khoy khit wa khwam suk sam-khan kwa ngoen.','네, 인정해요. 하지만 결론적으로 저는 행복이 돈보다 중요하다고 생각해요.'],
+['A','ເປັນຄວາມຄິດທີ່ໜ້າສົນໃຈ.','pen khwam khit thee na son jai.','흥미로운 생각이에요.']]},
+{type:'gram',title:'의견을 펼치고 마무리하기',points:[
+{h:'① 순서: ທຳອິດ · ຕໍ່ມາ · ສຸດທ້າຍ',p:LW('ທຳອິດ')+' 첫째·먼저, '+LW('ຕໍ່ມາ')+' 다음으로, '+LW('ສຸດທ້າຍ')+' 마지막으로.',ex:[['ທຳອິດ ອ່ານຄຳຖາມໃຫ້ດີ','먼저 질문을 잘 읽으세요','tham-it an kham tham hai dee'],['ສຸດທ້າຍ ກວດຄືນອີກເທື່ອໜຶ່ງ','마지막으로 한 번 더 확인하세요','sut thai kuat khuen ik thuea neung']]},
+{h:'② 덧붙이기와 입장: ນອກຈາກນີ້ · ສຳລັບ',p:LW('ນອກຈາກນີ້')+' 게다가, '+LW('ສຳລັບ + 사람')+' ~로서는, ~에게는.',ex:[['ນອກຈາກນີ້ ຍັງຖືກກວ່າ','게다가 더 싸요','nok jak nee nyang thuek kwa'],['ສຳລັບຂ້ອຍ ແມ່ນບໍ່ມີບັນຫາ','저로서는 문제없어요','sam-lap khoy maen bo mee ban-ha']]},
+{h:'③ 마무리: ສະຫຼຸບແລ້ວ · ຂໍ້ດີ / ຂໍ້ເສຍ',p:'장단점을 정리하고 결론을 내요.',ex:[['ສະຫຼຸບແລ້ວ ທັງສອງຢ່າງມີຂໍ້ດີ','결론적으로 둘 다 장점이 있어요','sa-lup laeo thang song yang mee kho dee']]},
+{h:'④ ໃຈ + 형용사: 성격과 마음',ul:['ໃຈເຢັນ 느긋하다 · ໃຈຮ້ອນ 성급하다 · ໃຈກວ້າງ 너그럽다 · ໃຈແຄບ 속이 좁다','ໃຈອ່ອນ 마음이 여리다 · ໃຈແຂງ 마음이 굳세다 · ເປັນຫ່ວງ 걱정하다','ໃຈເຢັນໆ = 진정해요, 천천히 해요. 라오스에서 아주 자주 듣는 말이에요']}]},
+{type:'drill',title:'바꿔 말하기',items:[['저로서는 시골에서 살고 싶어요.','ສຳລັບຂ້ອຍ, ຢາກຢູ່ຊົນນະບົດ.','sam-lap khoy, yak yu xon-na-bot.'],['첫째, 공기가 더 좋아요.','ທຳອິດ, ອາກາດດີກວ່າ.','tham-it, a-kat dee kwa.'],['게다가 더 싸요.','ນອກຈາກນີ້ ຍັງຖືກກວ່າ.','nok jak nee nyang thuek kwa.'],['마지막으로 한 번 더 확인하세요.','ສຸດທ້າຍ ກວດຄືນອີກເທື່ອໜຶ່ງ.','sut thai kuat khuen ik thuea neung.'],['결론적으로 둘 다 장점이 있어요.','ສະຫຼຸບແລ້ວ ທັງສອງຢ່າງມີຂໍ້ດີ.','sa-lup laeo thang song yang mee kho dee.'],['진정해요.','ໃຈເຢັນໆ.','jai yen yen.'],['그는 너그러워요.','ລາວໃຈກວ້າງ.','lao jai kwang.'],['당신이 걱정돼요.','ຂ້ອຍເປັນຫ່ວງເຈົ້າ.','khoy pen huang jao.']]},
+{type:'read',title:'읽기: 의견문 "내가 라오어를 배우는 이유" (학습용으로 지은 글)',lines:[['ຫຼາຍຄົນຖາມວ່າ ເປັນຫຍັງຂ້ອຍຈຶ່ງຮຽນພາສາລາວ.','lai khon tham wa pen nyang khoy jueng hian pha-sa lao.','많은 사람이 내가 왜 라오어를 배우는지 묻는다.'],['ທຳອິດ, ພາສາເປີດປະຕູສູ່ວັດທະນະທຳໃໝ່.','tham-it, pha-sa poet pa-tu su wat-tha-na-tham mai.','첫째, 언어는 새로운 문화로 가는 문을 열어 준다.'],['ຕໍ່ມາ, ເມື່ອເວົ້າພາສາລາວ ຄົນລາວກໍຍິ້ມ ແລະ ເປັນກັນເອງຫຼາຍຂຶ້ນ.','to ma, muea wao pha-sa lao khon lao ko nyim lae pen kan eng lai khuen.','다음으로, 라오어로 말하면 라오스 사람들이 웃으며 훨씬 편하게 대해 준다.'],['ນອກຈາກນີ້, ການຮຽນພາສາສອນໃຫ້ຂ້ອຍໃຈເຢັນ ແລະ ອົດທົນ.','nok jak nee, kan hian pha-sa son hai khoy jai yen lae ot thon.','게다가 언어 공부는 나에게 느긋함과 인내를 가르쳐 준다.'],['ແນ່ນອນ ມັນບໍ່ງ່າຍ, ແຕ່ທຸກໆມື້ຂ້ອຍກໍເຂົ້າໃຈຫຼາຍຂຶ້ນ.','nae non man bo ngai, tae thuk thuk mue khoy ko khao jai lai khuen.','물론 쉽지 않지만 날마다 조금씩 더 이해하게 된다.'],['ສະຫຼຸບແລ້ວ, ການຮຽນພາສາລາວແມ່ນການເດີນທາງທີ່ຄຸ້ມຄ່າ.','sa-lup laeo, kan hian pha-sa lao maen kan doen thang thee khum kha.','결론적으로 라오어 공부는 값진 여행이다.']]},
+{type:'voc',title:'의견과 마음',words:[['ທຳອິດ','tham-it','첫째, 먼저'],['ຕໍ່ມາ','to ma','그다음, 이어서'],['ສຸດທ້າຍ','sut thai','마지막으로, 결국'],['ນອກຈາກນີ້','nok jak nee','게다가'],['ສຳລັບ','sam-lap','~에게는, ~로서는'],['ສະຫຼຸບ','sa-lup','요약하다, 결론'],['ອະທິບາຍ','a-thi-bai','설명하다'],['ຊົນນະບົດ','xon-na-bot','시골'],['ອາກາດ','a-kat','공기, 날씨'],['ຄ່າຄອງຊີບ','kha khong xeep','생활비'],['ຍອມຮັບ','nyom hap','인정하다, 받아들이다'],['ຄວາມສຸກ','khwam suk','행복'],['ຂໍ້ດີ','kho dee','장점'],['ຂໍ້ເສຍ','kho sia','단점'],['ໃຈເຢັນ','jai yen','느긋하다, 침착하다'],['ໃຈຮ້ອນ','jai hon','성급하다'],['ໃຈກວ້າງ','jai kwang','너그럽다'],['ເປັນຫ່ວງ','pen huang','걱정하다']]},
+{type:'check',title:'확인 문제',qs:[
+{q:'"첫째"는?',o:['ທຳອິດ','ສຸດທ້າຍ','ຕໍ່ມາ'],a:0,loOpts:true,why:'ສຸດທ້າຍ 마지막으로, ຕໍ່ມາ 다음으로.'},
+{q:'ນອກຈາກນີ້ 의 뜻은?',o:['게다가','그러므로','반면에'],a:0,why:'ນອກຈາກ ~외에 + ນີ້ 이것.'},
+{q:'ສະຫຼຸບແລ້ວ 는 글의 어디에 써요?',o:['마무리','시작','예를 들 때'],a:0,why:'결론을 낼 때 써요.'},
+{q:'ໃຈເຢັນ 인 사람은?',o:['느긋하다','성급하다','속이 좁다'],a:0,why:'ໃຈຮ້ອນ 성급하다, ໃຈແຄບ 속이 좁다.'},
+{q:'"걱정하다"는?',o:['ເປັນຫ່ວງ','ໃຈກວ້າງ','ຍອມຮັບ'],a:0,loOpts:true,why:'ໃຈກວ້າງ 너그럽다, ຍອມຮັບ 인정하다.'},
+{q:'ຂໍ້ເສຍ 의 반대는?',o:['ຂໍ້ດີ','ຂໍ້ມູນ','ຂໍ້ຄວາມ'],a:0,loOpts:true,why:'ຂໍ້ດີ 장점 ↔ ຂໍ້ເສຍ 단점.'}]}]}
+];
+
+</script>
+<script>
+(function(){
+var $=LP.$,$$=LP.$$,esc=LP.esc;
+var KEY=PAGE.key;
+var S=LP.load(KEY,{done:{},srs:{},xp:0,days:[],xpDay:{},goal:30,hideKo:false,hideRo:false,quiz:{}});
+function save(){LP.save(KEY,S)}
+function gain(n){var t=LP.today();S.xp+=n;S.xpDay[t]=(S.xpDay[t]||0)+n;if(S.days.indexOf(t)<0)S.days.push(t);var k=Object.keys(S.xpDay).sort();while(k.length>14)delete S.xpDay[k.shift()];save();dash()}
+var NAMES={dlg:'회화',gram:'문법',drill:'패턴 연습',voc:'어휘',check:'확인 문제',html:'개념',read:'읽기'};
+function lo(s){return '<span class="lo">'+s+'</span>'}
+function part(u,p,i){var k=u.id+'-'+i,h='<div class="part" id="'+k+'"><div class="part-h"><h4><em>'+(p.label||NAMES[p.type])+'</em>'+p.title+'</h4><label class="chk"><input type="checkbox" data-k="'+k+'"> 완료</label></div>';
+if(p.scene)h+='<p class="scene">'+p.scene+'</p>';
+if(p.type==='dlg'){h+='<div class="dlg">'+p.lines.map(function(l){return '<div class="line'+(l[0]==='B'?' b':'')+'"><span class="sp">'+l[0]+'</span><div><p class="lo say-t">'+l[1]+'</p><p class="ro">'+l[2]+'</p><p class="ko">'+l[3]+'</p></div></div>'}).join('')+'</div>'}
+if(p.type==='gram'){h+=p.points.map(function(g){var s='<div class="gp"><b>'+g.h+'</b>';if(g.p)s+='<p>'+g.p+'</p>';if(g.ul)s+='<ul>'+g.ul.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';if(g.ex)s+='<div class="ex">'+g.ex.map(function(e){return '<p><span class="lo">'+e[0]+'</span>'+(e[2]?' <span class="ro">'+e[2]+'</span>':'')+'<br><span class="ko">'+e[1]+'</span></p>'}).join('')+'</div>';if(g.note)s+='<p class="small muted">'+g.note+'</p>';return s+'</div>'}).join('')}
+if(p.type==='drill'){h+='<p class="small muted" style="margin:0 0 8px">'+(p.frame||'한국어를 보고 라오어로 말해 본 뒤 눌러서 확인하세요.')+'</p><div class="drill">'+p.items.map(function(d){return '<button type="button" class="dr"><span class="q">'+d[0]+'</span><span class="a" hidden><span class="lo">'+d[1]+'</span> <span class="ro">'+d[2]+'</span></span></button>'}).join('')+'</div>'}
+if(p.type==='voc'){h+='<table class="vocab"><thead><tr><th>라오어</th><th>발음</th><th>뜻</th></tr></thead><tbody>'+p.words.map(function(w){return '<tr><td class="lo say-t">'+w[0]+'</td><td>'+w[1]+'</td><td>'+w[2]+'</td></tr>'}).join('')+'</tbody></table>'}
+if(p.type==='html'){h+=p.html}
+if(p.type==='read'){h+='<div class="readbox">'+p.lines.map(function(l){return '<p><span class="lo say-t">'+l[0]+'</span><br><span class="ro">'+l[1]+'</span><br><span class="ko">'+l[2]+'</span></p>'}).join('')+'</div>'}
+if(p.type==='check'){h+='<div class="chkq" data-u="'+k+'"><p class="small muted" style="margin:0">'+p.qs.length+'문항 · 풀고 나면 해설이 나와요.</p><button class="btn sm" type="button" data-start="'+k+'" style="margin-top:8px">문제 풀기</button><div class="qarea"></div></div>'}
+if(p.tip)h+='<p class="tip">'+p.tip+'</p>';
+return h+'</div>'}
+var html='',lastLv=null;
+UNITS.forEach(function(u,ui){if(u.group&&u.group!==lastLv){lastLv=u.group;html+='<div class="level-head"><h3>'+u.group+'</h3></div>'}
+html+='<details class="unit" id="'+u.id+'"><summary><span class="uno">'+(u.no||ui+1)+'</span><span class="uinfo"><b>'+u.title+'</b><span>'+u.sub+'</span></span><span class="ustat" data-ustat="'+u.id+'">0/'+u.parts.length+'</span><span class="chev">›</span></summary><div class="ubody">'+(u.intro?'<p class="intro">'+u.intro+'</p>':'')+u.parts.map(function(p,i){return part(u,p,i)}).join('')+'<div class="unit-actions"><a class="btn ghost sm" href="#review" data-scope="'+u.id+'">이 유닛 단어 복습</a>'+(UNITS[ui+1]?'<button class="btn sm" type="button" data-next="'+UNITS[ui+1].id+'">다음 유닛 ›</button>':'')+'</div></div></details>'});
+$('#course-list').innerHTML=html;
+/* widgets */
+if(window.WIDGETS)WIDGETS.forEach(function(f){f()});
+/* checkboxes */
+$$('input[data-k]').forEach(function(cb){var k=cb.dataset.k;cb.checked=!!S.done[k];cb.addEventListener('change',function(){if(cb.checked){S.done[k]=1;gain(10)}else{delete S.done[k];save();dash()}units()})});
+function nDone(u){return u.parts.filter(function(p,i){return S.done[u.id+'-'+i]}).length}
+function units(){UNITS.forEach(function(u){var n=nDone(u),el=$('[data-ustat="'+u.id+'"]');el.textContent=n===u.parts.length?'완료 ✓':n+'/'+u.parts.length;el.classList.toggle('ok',n===u.parts.length)})}
+$$('[data-next]').forEach(function(b){b.addEventListener('click',function(){var d=$('#'+b.dataset.next);$$('details.unit').forEach(function(x){x.open=false});d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})})});
+$$('.dr').forEach(function(b){b.addEventListener('click',function(){var a=b.querySelector('.a');a.hidden=!a.hidden;b.classList.toggle('open',!a.hidden);if(!a.hidden)LP.speak(a.querySelector('.lo').textContent)})});
+/* unit checks */
+$$('[data-start]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.start,ui=k.split('-'),u=UNITS.filter(function(x){return x.id===ui[0]})[0],p=u.parts[+ui[1]];runCheck(b.parentNode.querySelector('.qarea'),p.qs,k);b.textContent='다시 풀기'})});
+function runCheck(box,qs,k){var i=0,sc=0,order=LP.shuffle(qs);
+function show(){var q=order[i];if(!q){var pct=Math.round(sc/order.length*100);S.quiz[k]=Math.max(S.quiz[k]||0,pct);box.innerHTML='<div class="fb '+(pct>=80?'ok':'')+'"><b>'+sc+' / '+order.length+'</b> · '+(pct>=80?'통과! 이 파트를 완료로 표시했어요.':'80% 이상이면 통과예요. 위 내용을 한 번 더 보고 다시 풀어 보세요.')+'</div>';if(pct>=80){var cb=$('input[data-k="'+k+'"]');if(!cb.checked){cb.checked=true;S.done[k]=1;gain(10);units()}}gain(sc*2);return}
+var opts=q.o.map(function(t,j){return {t:t,j:j}});if(!q.keep)opts=LP.shuffle(opts);
+box.innerHTML='<p class="small muted" style="margin:12px 0 0">'+(i+1)+' / '+order.length+'</p><p style="margin:4px 0 0;font-weight:700">'+q.q+'</p>'+(q.lo?'<p class="lo" style="font-size:24px;margin:6px 0 0">'+q.lo+'</p>':'')+'<div class="opts">'+opts.map(function(o){return '<button type="button" data-j="'+o.j+'"'+(q.loOpts?' class="lo"':'')+'>'+o.t+'</button>'}).join('')+'</div><div class="fbx"></div>';
+$$('.opts button',box).forEach(function(bt){bt.addEventListener('click',function(){if(box.dataset.lock)return;box.dataset.lock=1;var ok=+bt.dataset.j===q.a;if(ok)sc++;$$('.opts button',box).forEach(function(x){if(+x.dataset.j===q.a)x.classList.add('right')});if(!ok)bt.classList.add('wrong');
+$('.fbx',box).innerHTML='<div class="fb '+(ok?'ok':'no')+'">'+(ok?'정답! ':'오답 · ')+(q.why||'')+'</div><button class="btn sm" type="button" style="margin-top:10px">다음</button>';$('.fbx button',box).addEventListener('click',function(){delete box.dataset.lock;i++;show()})})})}
+show()}
+/* toggles */
+function tog(id,key,cls){var el=$('#'+id);el.checked=!!S[key];document.body.classList.toggle(cls,!!S[key]);el.addEventListener('change',function(){S[key]=el.checked;save();document.body.classList.toggle(cls,el.checked)})}
+tog('hideKo','hideKo','hide-ko');tog('hideRo','hideRo','hide-ro');
+$$('.dlg .ko,.readbox .ko').forEach(function(p){p.addEventListener('click',function(){p.classList.toggle('show')})});
+LP.onVoice(function(){$$('.say-t').forEach(function(el){var b=document.createElement('button');b.type='button';b.className='say';b.textContent='▶';b.setAttribute('aria-label','듣기');b.addEventListener('click',function(e){e.stopPropagation();LP.speak(el.firstChild.textContent)});el.appendChild(b)});$('#voiceNote').textContent='기기의 라오어 음성으로 ▶ 버튼을 눌러 들을 수 있어요.'});
+/* words */
+var WORDS=[];UNITS.forEach(function(u){u.parts.forEach(function(p){if(p.type==='voc')p.words.forEach(function(w,i){WORDS.push({id:u.id+'-'+WORDS.length,lo:w[0],ro:w[1],ko:w[2],unit:u.id})})})});
+/* dashboard */
+var gl=$('#goal');gl.value=String(S.goal);gl.addEventListener('change',function(){S.goal=+gl.value;save();dash()});
+function dash(){var tot=0,dn=0;UNITS.forEach(function(u){tot+=u.parts.length;dn+=nDone(u)});
+$('#sStreak').textContent=LP.streak(S.days)+'일';$('#sXp').textContent=S.xp.toLocaleString();$('#sDone').textContent=(tot?Math.round(dn/tot*100):0)+'%';
+$('#sWords').textContent=WORDS.filter(function(w){return S.srs[w.lo]&&S.srs[w.lo].b>=4}).length+' / '+WORDS.length;
+$('#pBar').style.width=(tot?dn/tot*100:0)+'%';
+var tx=S.xpDay[LP.today()]||0;$('#goalTxt').textContent=tx+' / '+S.goal+' XP'+(tx>=S.goal?' · 오늘 목표 달성!':'');$('#goalBar').style.width=Math.min(100,tx/S.goal*100)+'%';
+var nx=UNITS.filter(function(u){return nDone(u)<u.parts.length})[0];$('#nextTxt').textContent=nx?'다음: '+(nx.no||'')+' '+nx.title:'모든 유닛을 끝냈어요. 종합 연습 페이지로 넘어가세요.';boxes()}
+$('#nextBtn').addEventListener('click',function(){var nx=UNITS.filter(function(u){return nDone(u)<u.parts.length})[0];if(!nx){location.hash='#review';return}var d=$('#'+nx.id);d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})});
+/* SRS */
+var IV=[0,1,3,7,16,35],DAY=864e5,queue=[],cur=null,flip=false;
+var sc=$('#scope');sc.innerHTML='<option value="all">전체 유닛</option><option value="due">복습할 차례만</option>'+UNITS.filter(function(u){return u.parts.some(function(p){return p.type==='voc'})}).map(function(u){return '<option value="'+u.id+'">'+(u.no||'')+' '+u.title+'</option>'}).join('');
+$$('[data-scope]').forEach(function(a){a.addEventListener('click',function(){sc.value=a.dataset.scope;build()})});
+function scope(){var v=sc.value,now=Date.now();if(v==='all')return WORDS;if(v==='due')return WORDS.filter(function(w){return S.srs[w.lo]&&S.srs[w.lo].due<=now});return WORDS.filter(function(w){return w.unit===v})}
+function build(){var ws=scope(),now=Date.now();var due=ws.filter(function(w){return S.srs[w.lo]&&S.srs[w.lo].due<=now});var fresh=ws.filter(function(w){return !S.srs[w.lo]}).slice(0,12);queue=LP.shuffle(due).concat(fresh);next()}
+function next(){flip=false;$('#fcBack').hidden=true;$('#fcGrade').hidden=true;$('#fcHint').hidden=false;cur=queue.shift()||null;var rev=$('#fcRev').checked,f=$('#fcFront');
+if(!cur){f.textContent='끝!';f.classList.remove('lo');f.style.fontSize='32px';$('#fcHint').textContent='지금 복습할 카드를 모두 끝냈어요. 범위를 바꾸거나 내일 다시 오세요.';$('#fcInfo').textContent='남은 카드 0장';return}
+$('#fcHint').textContent='탭해서 뜻 확인';f.textContent=rev?cur.ko:cur.lo;f.classList.toggle('lo',!rev);f.style.fontSize=rev?'28px':'';$('#fcRo').textContent=cur.ro;var k=$('#fcKo');k.textContent=rev?cur.lo:cur.ko;k.className=rev?'lo':'';k.style.fontSize=rev?'34px':'18px';
+var st=S.srs[cur.lo];$('#fcInfo').textContent='남은 카드 '+(queue.length+1)+'장 · '+(st?'숙련 '+st.b+'단계':'새 단어')}
+$('#fcCard').addEventListener('click',function(){if(!cur||flip)return;flip=true;$('#fcBack').hidden=false;$('#fcGrade').hidden=false;$('#fcHint').hidden=true;LP.speak(cur.lo)});
+$('#fcCard').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();this.click()}});
+$$('#fcGrade button').forEach(function(b){b.addEventListener('click',function(){if(!cur)return;var g=+b.dataset.g,st=S.srs[cur.lo]||{b:0,due:0},now=Date.now();if(g===0){st.b=1;st.due=now+60e3;queue.splice(Math.min(3,queue.length),0,cur)}else if(g===1){st.b=Math.max(1,st.b);st.due=now+Math.max(.25,IV[st.b]/2)*DAY}else{st.b=Math.min(5,st.b+(g===3?2:1));st.due=now+IV[st.b]*DAY}S.srs[cur.lo]=st;gain(2);next()})});
+$('#fcRev').addEventListener('change',build);sc.addEventListener('change',build);
+function boxes(){var c=[0,0,0,0,0,0];WORDS.forEach(function(w){var s=S.srs[w.lo];c[s?s.b:0]++});$('#boxes').innerHTML=c.map(function(n,i){return '<div><b>'+n+'</b>'+i+'단계</div>'}).join('')}
+/* tabs */
+$$('.tabs button').forEach(function(b){b.addEventListener('click',function(){$$('.tabs button',b.parentNode).forEach(function(x){x.classList.toggle('on',x===b)});$$('.pane').forEach(function(p){p.classList.toggle('on',p.dataset.pane===b.dataset.tab)})})});
+LP.backup(KEY,function(){return S},function(o){S=Object.assign(S,o)});
+units();dash();build();
+})();
+
+</script>
+<script src="inapp.js"></script>
+</body>
+</html>
